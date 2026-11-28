@@ -1,0 +1,402 @@
+{
+ "model": "R2c/B1_tlacene_kolesa/magnets.py (surface-charge disc vs ideal iron half-space, image method)",
+ "calibration_catalogue_over_ideal": 0.4337,
+ "KW": [
+  0.6,
+  0.85
+ ],
+ "mu": [
+  0.25,
+  0.4
+ ],
+ "window_Nm": [
+  0.0082,
+  0.0113
+ ],
+ "clutch": {
+  "C2": {
+   "layout": "C2",
+   "magnet": "5x2 N35",
+   "magnet_source": "TME GN 55.2-ND-5-2 rated 4.5 N (model N35: 4.59 N)",
+   "pockets": 7,
+   "r_m": 6.45,
+   "skin": 0.2,
+   "spacer_allowance": 0.1,
+   "coverage": 0.834,
+   "r_eff_mm": 6.286,
+   "F_halfspace_through_skin_N": 1.59,
+   "F_per_magnet_N": [
+    0.796,
+    1.127
+   ],
+   "spacer_factor": {
+    "0.1": 0.834,
+    "0.2": 0.707
+   },
+   "note": "magnets over the DIN 125 M8 washer annulus r 4.2..8.0",
+   "cases": {
+    "low (F lo, mu 0.25)": {
+     "T_per_magnet_Nm": 0.001251,
+     "T_all_pockets_Nm": 0.00875,
+     "all_pockets_over_window_min": 1.068,
+     "magnet_counts_in_window": [
+      7
+     ],
+     "reachable": true,
+     "best_mix_bare_s01_s02": [
+      7,
+      0,
+      0,
+      0.00875
+     ],
+     "n_mixes": 3
+    },
+    "mid": {
+     "T_per_magnet_Nm": 0.001964,
+     "T_all_pockets_Nm": 0.01375,
+     "all_pockets_over_window_min": 1.677,
+     "magnet_counts_in_window": [
+      5
+     ],
+     "reachable": true,
+     "best_mix_bare_s01_s02": [
+      5,
+      0,
+      0,
+      0.00982
+     ],
+     "n_mixes": 10
+    },
+    "high (F hi, mu 0.40)": {
+     "T_per_magnet_Nm": 0.002835,
+     "T_all_pockets_Nm": 0.01984,
+     "all_pockets_over_window_min": 2.42,
+     "magnet_counts_in_window": [
+      3
+     ],
+     "reachable": true,
+     "best_mix_bare_s01_s02": [
+      1,
+      3,
+      0,
+      0.00993
+     ],
+     "n_mixes": 5
+    }
+   },
+   "reachable_all_cases": true,
+   "min_margin_low_case": 1.068
+  },
+  "C2t": {
+   "layout": "C2t",
+   "magnet": "5x3 N35",
+   "magnet_source": "3DJake N35 5x3 set of 50",
+   "pockets": 6,
+   "r_m": 6.2,
+   "skin": 0.25,
+   "spacer_allowance": 0.2,
+   "coverage": 0.86,
+   "r_eff_mm": 6.216,
+   "F_halfspace_through_skin_N": 1.954,
+   "F_per_magnet_N": [
+    1.008,
+    1.428
+   ],
+   "spacer_factor": {
+    "0.1": 0.853,
+    "0.2": 0.736
+   },
+   "note": "magnets over the DIN 125 M8 washer annulus r 4.2..8.0",
+   "cases": {
+    "low (F lo, mu 0.25)": {
+     "T_per_magnet_Nm": 0.001566,
+     "T_all_pockets_Nm": 0.0094,
+     "all_pockets_over_window_min": 1.146,
+     "magnet_counts_in_window": [
+      6
+     ],
+     "reachable": true,
+     "best_mix_bare_s01_s02": [
+      6,
+      0,
+      0,
+      0.0094
+     ],
+     "n_mixes": 12
+    },
+    "mid": {
+     "T_per_magnet_Nm": 0.00246,
+     "T_all_pockets_Nm": 0.01476,
+     "all_pockets_over_window_min": 1.8,
+     "magnet_counts_in_window": [
+      4
+     ],
+     "reachable": true,
+     "best_mix_bare_s01_s02": [
+      1,
+      0,
+      4,
+      0.0097
+     ],
+     "n_mixes": 28
+    },
+    "high (F hi, mu 0.40)": {
+     "T_per_magnet_Nm": 0.00355,
+     "T_all_pockets_Nm": 0.0213,
+     "all_pockets_over_window_min": 2.598,
+     "magnet_counts_in_window": [
+      3
+     ],
+     "reachable": true,
+     "best_mix_bare_s01_s02": [
+      2,
+      0,
+      1,
+      0.00971
+     ],
+     "n_mixes": 12
+    }
+   },
+   "reachable_all_cases": true,
+   "min_margin_low_case": 1.146
+  },
+  "C1": {
+   "layout": "C1",
+   "magnet": "5x2 N35",
+   "magnet_source": "TME GN 55.2-ND-5-2 rated 4.5 N (model N35: 4.59 N)",
+   "pockets": 7,
+   "r_m": 6.45,
+   "skin": 0.2,
+   "spacer_allowance": 0.1,
+   "coverage": 0.834,
+   "r_eff_mm": 6.286,
+   "F_halfspace_through_skin_N": 1.59,
+   "F_per_magnet_N": [
+    0.796,
+    1.127
+   ],
+   "spacer_factor": {
+    "0.1": 0.834,
+    "0.2": 0.707
+   },
+   "note": "magnets over the DIN 125 M8 washer annulus r 4.2..8.0",
+   "cases": {
+    "low (F lo, mu 0.25)": {
+     "T_per_magnet_Nm": 0.001251,
+     "T_all_pockets_Nm": 0.00875,
+     "all_pockets_over_window_min": 1.068,
+     "magnet_counts_in_window": [
+      7
+     ],
+     "reachable": true,
+     "best_mix_bare_s01_s02": [
+      7,
+      0,
+      0,
+      0.00875
+     ],
+     "n_mixes": 3
+    },
+    "mid": {
+     "T_per_magnet_Nm": 0.001964,
+     "T_all_pockets_Nm": 0.01375,
+     "all_pockets_over_window_min": 1.677,
+     "magnet_counts_in_window": [
+      5
+     ],
+     "reachable": true,
+     "best_mix_bare_s01_s02": [
+      5,
+      0,
+      0,
+      0.00982
+     ],
+     "n_mixes": 10
+    },
+    "high (F hi, mu 0.40)": {
+     "T_per_magnet_Nm": 0.002835,
+     "T_all_pockets_Nm": 0.01984,
+     "all_pockets_over_window_min": 2.42,
+     "magnet_counts_in_window": [
+      3
+     ],
+     "reachable": true,
+     "best_mix_bare_s01_s02": [
+      1,
+      3,
+      0,
+      0.00993
+     ],
+     "n_mixes": 5
+    }
+   },
+   "reachable_all_cases": true,
+   "min_margin_low_case": 1.068
+  },
+  "C3": {
+   "layout": "C3",
+   "magnet": "5x2 N35",
+   "magnet_source": "TME GN 55.2-ND-5-2 rated 4.5 N (model N35: 4.59 N)",
+   "pockets": 6,
+   "r_m": 6.75,
+   "skin": 0.2,
+   "spacer_allowance": 0.2,
+   "coverage": 0.404,
+   "r_eff_mm": 7.05,
+   "F_halfspace_through_skin_N": 0.893,
+   "F_per_magnet_N": [
+    0.217,
+    0.307
+   ],
+   "spacer_factor": {
+    "0.1": 0.866,
+    "0.2": 0.754
+   },
+   "note": "magnets over the bearing rings: inner ring + shield + outer ring land, contact ring 0.35",
+   "cases": {
+    "low (F lo, mu 0.25)": {
+     "T_per_magnet_Nm": 0.000382,
+     "T_all_pockets_Nm": 0.00229,
+     "all_pockets_over_window_min": 0.279,
+     "magnet_counts_in_window": [],
+     "reachable": false,
+     "best_mix_bare_s01_s02": null,
+     "n_mixes": 0
+    },
+    "mid": {
+     "T_per_magnet_Nm": 0.0006,
+     "T_all_pockets_Nm": 0.0036,
+     "all_pockets_over_window_min": 0.439,
+     "magnet_counts_in_window": [],
+     "reachable": false,
+     "best_mix_bare_s01_s02": null,
+     "n_mixes": 0
+    },
+    "high (F hi, mu 0.40)": {
+     "T_per_magnet_Nm": 0.000866,
+     "T_all_pockets_Nm": 0.00519,
+     "all_pockets_over_window_min": 0.633,
+     "magnet_counts_in_window": [],
+     "reachable": false,
+     "best_mix_bare_s01_s02": null,
+     "n_mixes": 0
+    }
+   },
+   "reachable_all_cases": false,
+   "min_margin_low_case": 0.279
+  }
+ },
+ "strength": {
+  "stop_contact": {
+   "area_mm2": 2.52,
+   "r_mm": 6.0,
+   "homing_at_clutch_max_0p0113Nm_MPa": 0.75,
+   "tip_push_MPa": {
+    "1 N": 3.6,
+    "3 N": 10.7,
+    "5 N": 17.8,
+    "10 N": 35.5
+   },
+   "note": "fixer B1+ had 2.7 mm2 (31.9 MPa at 10 N); clutch slips first, the stop takes only what the user pushes"
+  },
+  "rib_root_shear": {
+   "area_mm2": 19.8,
+   "tip_push_MPa": {
+    "3 N": 1.36,
+    "10 N": 4.53
+   }
+  },
+  "lug_root_shear": {
+   "area_mm2": 29.8,
+   "tip_push_MPa": {
+    "3 N": 0.9,
+    "10 N": 3.01
+   }
+  },
+  "seat_ring_bending_L5": {
+   "seat root D10/D4.6 (full couple)": 7.7,
+   "seat at the O-ring groove D7.5/D4.6 (half couple, under the 6700)": 10.1,
+   "seat at the journal D10/D7.1 (half couple)": 4.9,
+   "ring over the 694 D13.4/D11 (full couple)": 5.6,
+   "ring behind the 694 D13.4/D4.6": 3.1,
+   "old B1+ seat D10/D7 (A2 zone) for comparison": 9.7,
+   "allowable_MPa": "8.5 long-term, ~20 short-term (B1 convention; L5 = short-term abuse)"
+  },
+  "bearing_6700_L5": {
+   "F_equiv_N": 115.0,
+   "C0_est_N": 425,
+   "ratio": 0.27,
+   "note": "F ~ 2 M / Dpw (R3 convention), C0 ~ 0.5 Cr (Cr 0.73..0.93 kN)"
+  },
+  "tooth_and_shaft_line": {
+   "arm_torque_cap_Nm": 0.0113,
+   "with_static_excursion_x1p5_Nm": 0.0169,
+   "gear_tangential_force_N": 2.82,
+   "note": "unchanged vs B1+: the clutch window is the same, so the bevel teeth see the same capped load; pushes on the arm beyond the stops go into the lug, not into the gears"
+  },
+  "shaft_support": {
+   "gear_force_N": 3.29,
+   "reaction_694_N": 4.49,
+   "reaction_journal_N": 1.2,
+   "journal_length_mm": 1.2,
+   "journal_pressure_MPa": 0.143,
+   "span_mm": 10.56,
+   "gear_overhang_mm": 3.84,
+   "tilt_at_gear_mm": 0.0364,
+   "note": "694ZZ C0 ~ 0.45 kN: load ratio < 0.01; journal = steel head D7 (measured) in a printed D7.1 bore, PTFE grease; radial play 0.05 -> gear moves < 0.02 mm (mesh unaffected)"
+  },
+  "washer_bond": {
+   "area_face_mm2": 24.3,
+   "area_pocket_wall_mm2": 65.3,
+   "magnet_pull_max_N": 7.89,
+   "peel_stress_face_only_MPa": 0.324,
+   "torque_shear_MPa": 0.0244,
+   "note": "2K epoxy, allowable ~2 MPa (B1 convention)"
+  },
+  "drive_key_hex": {
+   "af": 2.95,
+   "depth": 1.8,
+   "bearing_MPa_at_0p017Nm": 1.45,
+   "torsion_MPa": 3.37,
+   "note": "printed hex key in the DIN 6912 socket 3 AF (check the socket depth >= 2.0 on the screw)"
+  },
+  "oring_retention": {
+   "circumference_mm": 27.6,
+   "radial_total_N": [
+    13.8,
+    41.5
+   ],
+   "axial_pull_off_N": [
+    2.8,
+    20.7
+   ],
+   "anti_creep_torque_Nm": 0.0138,
+   "note": "assumption (not tested): the arm must stay on when lifted by the arm and come off by hand; if too loose, print the groove 0.1 shallower; groove bottom D7.5 x 1.7 wide, O-ring 7x10x1.5"
+  },
+  "tilt_C2": {
+   "threshold_tip_N": [
+    0.27,
+    0.88
+   ],
+   "note": "tip force at which the friction face starts to open (min count x F lo .. all pockets x F hi), r_face 8.0"
+  },
+  "tilt_C2t": {
+   "threshold_tip_N": [
+    0.34,
+    0.95
+   ],
+   "note": "tip force at which the friction face starts to open (min count x F lo .. all pockets x F hi), r_face 8.0"
+  },
+  "printed_walls": {
+   "ring_over_694": 1.2,
+   "seat_at_groove": 1.45,
+   "seat_at_journal": 1.45,
+   "hub_around_6700": 1.2,
+   "washer_pocket_wall": 1.2,
+   "disc_rim": 0.6,
+   "disc_web_between_pockets": 0.5,
+   "disc_skin": 0.2,
+   "note": "rules: >= 1.2 cover / 1.6 inner shell; the ring/seat/hub walls are solid parts (not shells); disc rim / web / skin are small features of the drive disc (B1: skin 0.25, rim 0.75)"
+  }
+ }
+}

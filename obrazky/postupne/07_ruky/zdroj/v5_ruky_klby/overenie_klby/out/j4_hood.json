@@ -1,0 +1,24 @@
+{
+ "B1": {
+  "rc": 17.28,
+  "arm_top_z": -0.41,
+  "black_z_range": [
+   -34.24,
+   -0.53
+  ],
+  "black_height_from_top": 33.83,
+  "black_at_front_edge_z_min": -26.77,
+  "black_area_frac_inner": 0.442
+ },
+ "R": {
+  "rc": 17.89,
+  "arm_top_z": 0.2,
+  "black_z_range": [
+   -34.86,
+   -0.47
+  ],
+  "black_height_from_top": 35.06,
+  "black_at_front_edge_z_min": -29.82,
+  "black_area_frac_inner": 0.458
+ }
+}

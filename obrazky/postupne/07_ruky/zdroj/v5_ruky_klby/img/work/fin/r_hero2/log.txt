@@ -1,0 +1,4 @@
+[ 110.0] SHOT r01big_N3_J4 105 s
+[ 110.4] SHOT r01big_N4_J2 106 s
+[ 110.6] SHOT r01big_N1_J4+J2 105 s
+HERO DONE

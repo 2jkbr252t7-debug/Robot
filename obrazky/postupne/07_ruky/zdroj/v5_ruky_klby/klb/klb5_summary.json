@@ -1,0 +1,1621 @@
+{
+ "K0": {
+  "name_sk": "K0 – dnes: krúžok D13",
+  "idea_sk": "Dnešný stav na porovnanie: medzi trupom a rukou je vidieť len tenký čierny krúžok zo zátky.",
+  "look_sk": "",
+  "visible_sk": "čierny krúžok Ø13 v medzere 3,7",
+  "rotates_with": "trup (pevný)",
+  "shift": 0.0,
+  "arms": {
+   "B1": {
+    "dx": -1.0,
+    "robot_width": 143.6,
+    "arm_hole_r": 7.0,
+    "white_gap_rest_min_stop": [
+     3.724,
+     1.345,
+     1.317
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.724,
+     1.345,
+     1.317,
+     "T_bok_L"
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     4.55,
+     6.53,
+     1.96,
+     6.67
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "R": {
+    "dx": -1.0,
+    "robot_width": 148.6,
+    "arm_hole_r": 7.0,
+    "white_gap_rest_min_stop": [
+     3.703,
+     1.272,
+     1.089
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.703,
+     1.272,
+     1.089,
+     "T_bok_L"
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     4.99,
+     6.49,
+     1.94,
+     7.11
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N1": {
+    "dx": -1.0,
+    "robot_width": 148.4,
+    "arm_hole_r": 7.0,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.23,
+     6.85,
+     2.02,
+     7.37
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N2": {
+    "dx": -1.0,
+    "robot_width": 147.9,
+    "arm_hole_r": 7.0,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.53,
+     6.81,
+     1.98,
+     7.65
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N3": {
+    "dx": -1.0,
+    "robot_width": 146.8,
+    "arm_hole_r": 7.0,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.01,
+     6.99,
+     1.9,
+     7.15
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N4": {
+    "dx": -1.0,
+    "robot_width": 147.0,
+    "arm_hole_r": 7.0,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     4.75,
+     6.47,
+     2.08,
+     6.85
+    ],
+    "visible_len_at_r": 6.5
+   }
+  },
+  "parts": [
+   {
+    "id": "PLG_zatka_K0",
+    "name_sk": "zátka (dnešná)",
+    "role": "static",
+    "mat": "cierna",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "PLG_skrutky",
+    "name_sk": "skrutky zátky",
+    "role": "static",
+    "mat": "ocel_cierna",
+    "per_arm": false,
+    "show": true
+   }
+  ],
+  "meshes": {
+   "K0/PLG_zatka_K0": {
+    "valid": true,
+    "volume": 3051.22,
+    "bbox": [
+     38.6,
+     -10.5,
+     -30.5,
+     57.5,
+     16.5,
+     -3.5
+    ],
+    "solids": 1
+   },
+   "K0/PLG_skrutky": {
+    "valid": true,
+    "volume": 112.08,
+    "bbox": [
+     34.0,
+     -6.644,
+     -23.35,
+     46.416,
+     12.644,
+     -6.15
+    ],
+    "solids": 3
+   }
+  }
+ },
+ "J1": {
+  "name_sk": "J1 – pôvodný kĺb R08",
+  "idea_sk": "Ako na R01 a R08: z trupu vystupuje čierny prechodový krúžok 05 so skosením a na ruke je veľký čierny kryt kĺbu 04 so stupňom. Ruka je o 3 mm ďalej od trupu, takže valec je dobre vidieť.",
+  "look_sk": "výrazný čierny „krk“ ramena 9–11 mm, robot širší o 6 mm",
+  "visible_sk": "čierny valec Ø26,8 (kryt 04 + krúžok 05 s drážkou), ruka o 3 mm ďalej",
+  "rotates_with": "05 trup, 04 ruka",
+  "shift": 3.0,
+  "arms": {
+   "B1": {
+    "dx": 2.0,
+    "robot_width": 149.6,
+    "arm_hole_r": 13.6,
+    "white_gap_rest_min_stop": [
+     6.628,
+     3.923,
+     3.879
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     4.122,
+     3.923,
+     3.879,
+     "T_bok_L"
+    ],
+    "A_ARM_kryt04_J1": {
+     "T_bok_L": 1.08,
+     "PLG_zatka_J1": 0.9,
+     "PLG_skrutky": 2.484
+    },
+    "B_arm_vs_PLG_zatka_J1": 5.717,
+    "D_PLG_zatka_J1_vs_C2": [
+     [
+      "ARM_naboj",
+      7.721
+     ],
+     [
+      "ARM_rebro",
+      8.049
+     ]
+    ],
+    "D_ARM_kryt04_J1_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 43.5,
+     "tip_ok": false
+    },
+    "visible_len_front_top_bottom_back": [
+     10.45,
+     11.69,
+     6.68,
+     12.41
+    ],
+    "visible_len_at_r": 13.2
+   },
+   "R": {
+    "dx": 2.0,
+    "robot_width": 154.6,
+    "arm_hole_r": 13.6,
+    "white_gap_rest_min_stop": [
+     6.606,
+     3.946,
+     3.765
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.755,
+     3.755,
+     3.755,
+     "PLG_zatka_J1"
+    ],
+    "A_ARM_kryt04_J1": {
+     "T_bok_L": 1.08,
+     "PLG_zatka_J1": 0.9,
+     "PLG_skrutky": 2.484
+    },
+    "B_arm_vs_PLG_zatka_J1": 4.772,
+    "D_PLG_zatka_J1_vs_C2": [
+     [
+      "ARM_naboj",
+      7.721
+     ],
+     [
+      "ARM_rebro",
+      8.049
+     ]
+    ],
+    "D_ARM_kryt04_J1_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 43.5,
+     "tip_ok": false
+    },
+    "visible_len_front_top_bottom_back": [
+     14.83,
+     10.33,
+     6.66,
+     17.33
+    ],
+    "visible_len_at_r": 13.2
+   },
+   "N1": {
+    "dx": 2.0,
+    "robot_width": 154.4,
+    "arm_hole_r": 13.6,
+    "A_ARM_kryt04_J1": {
+     "T_bok_L": 1.08,
+     "PLG_zatka_J1": 0.9,
+     "PLG_skrutky": 2.484
+    },
+    "B_arm_vs_PLG_zatka_J1": 5.094,
+    "D_PLG_zatka_J1_vs_C2": [
+     [
+      "ARM_naboj",
+      7.721
+     ],
+     [
+      "ARM_rebro",
+      8.049
+     ]
+    ],
+    "D_ARM_kryt04_J1_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 43.5,
+     "tip_ok": false
+    },
+    "visible_len_front_top_bottom_back": [
+     NaN,
+     10.67,
+     6.66,
+     NaN
+    ],
+    "visible_len_at_r": 13.2
+   },
+   "N2": {
+    "dx": 2.0,
+    "robot_width": 153.9,
+    "arm_hole_r": 13.6,
+    "A_ARM_kryt04_J1": {
+     "T_bok_L": 1.08,
+     "PLG_zatka_J1": 0.9,
+     "PLG_skrutky": 2.484
+    },
+    "B_arm_vs_PLG_zatka_J1": 6.232,
+    "D_PLG_zatka_J1_vs_C2": [
+     [
+      "ARM_naboj",
+      7.721
+     ],
+     [
+      "ARM_rebro",
+      8.049
+     ]
+    ],
+    "D_ARM_kryt04_J1_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 43.5,
+     "tip_ok": false
+    },
+    "visible_len_front_top_bottom_back": [
+     NaN,
+     11.75,
+     6.68,
+     NaN
+    ],
+    "visible_len_at_r": 13.2
+   },
+   "N3": {
+    "dx": 2.0,
+    "robot_width": 152.8,
+    "arm_hole_r": 13.6,
+    "A_ARM_kryt04_J1": {
+     "T_bok_L": 1.08,
+     "PLG_zatka_J1": 0.9,
+     "PLG_skrutky": 2.484
+    },
+    "B_arm_vs_PLG_zatka_J1": 6.656,
+    "D_PLG_zatka_J1_vs_C2": [
+     [
+      "ARM_naboj",
+      7.721
+     ],
+     [
+      "ARM_rebro",
+      8.049
+     ]
+    ],
+    "D_ARM_kryt04_J1_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 43.5,
+     "tip_ok": false
+    },
+    "visible_len_front_top_bottom_back": [
+     13.85,
+     12.17,
+     6.74,
+     15.97
+    ],
+    "visible_len_at_r": 13.2
+   },
+   "N4": {
+    "dx": 2.0,
+    "robot_width": 153.0,
+    "arm_hole_r": 13.6,
+    "A_ARM_kryt04_J1": {
+     "T_bok_L": 1.08,
+     "PLG_zatka_J1": 0.9,
+     "PLG_skrutky": 2.484
+    },
+    "B_arm_vs_PLG_zatka_J1": 6.0,
+    "D_PLG_zatka_J1_vs_C2": [
+     [
+      "ARM_naboj",
+      7.721
+     ],
+     [
+      "ARM_rebro",
+      8.049
+     ]
+    ],
+    "D_ARM_kryt04_J1_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 43.5,
+     "tip_ok": false
+    },
+    "visible_len_front_top_bottom_back": [
+     13.47,
+     11.51,
+     6.82,
+     15.35
+    ],
+    "visible_len_at_r": 13.2
+   }
+  },
+  "parts": [
+   {
+    "id": "PLG_zatka_J1",
+    "name_sk": "zátka s krúžkom 05 (čierna)",
+    "role": "static",
+    "mat": "cierna",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "PLG_skrutky",
+    "name_sk": "skrutky zátky",
+    "role": "static",
+    "mat": "ocel_cierna",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "ARM_kryt04_J1",
+    "name_sk": "kryt kĺbu 04 (čierny, na ruke)",
+    "role": "rotating",
+    "mat": "cierna",
+    "per_arm": false,
+    "show": true
+   }
+  ],
+  "meshes": {
+   "J1/PLG_zatka_J1": {
+    "valid": true,
+    "volume": 3552.28,
+    "bbox": [
+     38.6,
+     -10.5,
+     -30.5,
+     57.5,
+     16.5,
+     -3.5
+    ],
+    "solids": 1
+   },
+   "J1/PLG_skrutky": {
+    "valid": true,
+    "volume": 112.08,
+    "bbox": [
+     34.0,
+     -6.644,
+     -23.35,
+     46.416,
+     12.644,
+     -6.15
+    ],
+    "solids": 3
+   },
+   "J1/ARM_kryt04_J1": {
+    "valid": true,
+    "volume": 2287.66,
+    "bbox": [
+     48.9,
+     -10.4,
+     -30.4,
+     55.0,
+     16.4,
+     -3.6
+    ],
+    "solids": 1
+   }
+  }
+ },
+ "J2": {
+  "name_sk": "J2 – disk zvonka",
+  "idea_sk": "Na vonkajšej strane ruky, presne v osi otáčania, je lesklý čierny disk Ø18 so skosenou hranou a tieňovou škárou 0,3 – ako puklica. Zakrýva unášač spojky. Ruka ostáva pri trupe.",
+  "look_sk": "čistý moderný akcent, odpovedá čiernemu rámu displeja",
+  "visible_sk": "lesklý čierny disk Ø18 na vonkajšej strane ruky",
+  "rotates_with": "ruka (disk), trup (krúžok)",
+  "shift": 0.0,
+  "arms": {
+   "B1": {
+    "dx": -1.0,
+    "robot_width": 143.6,
+    "arm_hole_r": 7.0,
+    "white_gap_rest_min_stop": [
+     3.724,
+     1.345,
+     1.317
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.724,
+     1.345,
+     1.317,
+     "T_bok_L"
+    ],
+    "D_cap_back_min_x": 62.61,
+    "D_cap_back_vs_C2_disc_back": 0.66,
+    "D_cap_outer_max_x": 67.869,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     4.55,
+     6.53,
+     1.96,
+     6.67
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "R": {
+    "dx": -1.0,
+    "robot_width": 148.6,
+    "arm_hole_r": 7.0,
+    "white_gap_rest_min_stop": [
+     3.703,
+     1.272,
+     1.089
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.703,
+     1.272,
+     1.089,
+     "T_bok_L"
+    ],
+    "D_cap_back_min_x": 64.585,
+    "D_cap_back_vs_C2_disc_back": 2.635,
+    "D_cap_outer_max_x": 70.338,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     4.99,
+     6.49,
+     1.94,
+     7.11
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N1": {
+    "dx": -1.0,
+    "robot_width": 148.4,
+    "arm_hole_r": 7.0,
+    "D_cap_back_min_x": 64.557,
+    "D_cap_back_vs_C2_disc_back": 2.607,
+    "D_cap_outer_max_x": 70.487,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.23,
+     6.85,
+     2.02,
+     7.37
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N2": {
+    "dx": -1.0,
+    "robot_width": 147.9,
+    "arm_hole_r": 7.0,
+    "D_cap_back_min_x": 63.721,
+    "D_cap_back_vs_C2_disc_back": 1.771,
+    "D_cap_outer_max_x": 70.186,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.53,
+     6.81,
+     1.98,
+     7.65
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N3": {
+    "dx": -1.0,
+    "robot_width": 146.8,
+    "arm_hole_r": 7.0,
+    "D_cap_back_min_x": 64.899,
+    "D_cap_back_vs_C2_disc_back": 2.949,
+    "D_cap_outer_max_x": 70.531,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.01,
+     6.99,
+     1.9,
+     7.15
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N4": {
+    "dx": -1.0,
+    "robot_width": 147.0,
+    "arm_hole_r": 7.0,
+    "D_cap_back_min_x": 65.028,
+    "D_cap_back_vs_C2_disc_back": 3.078,
+    "D_cap_outer_max_x": 70.188,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     4.75,
+     6.47,
+     2.08,
+     6.85
+    ],
+    "visible_len_at_r": 6.5
+   }
+  },
+  "parts": [
+   {
+    "id": "PLG_zatka_K0",
+    "name_sk": "zátka (dnešná)",
+    "role": "static",
+    "mat": "cierna",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "PLG_skrutky",
+    "name_sk": "skrutky zátky",
+    "role": "static",
+    "mat": "ocel_cierna",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "ARM_disk_J2",
+    "name_sk": "disk Ø18 (lesklá čierna)",
+    "role": "rotating",
+    "mat": "lesk",
+    "per_arm": true,
+    "show": true
+   }
+  ],
+  "meshes": {
+   "J2/PLG_zatka_K0": {
+    "valid": true,
+    "volume": 3051.22,
+    "bbox": [
+     38.6,
+     -10.5,
+     -30.5,
+     57.5,
+     16.5,
+     -3.5
+    ],
+    "solids": 1
+   },
+   "J2/PLG_skrutky": {
+    "valid": true,
+    "volume": 112.08,
+    "bbox": [
+     34.0,
+     -6.644,
+     -23.35,
+     46.416,
+     12.644,
+     -6.15
+    ],
+    "solids": 3
+   },
+   "J2/ARM_disk_J2_B1": {
+    "valid": true,
+    "volume": 516.3,
+    "bbox": [
+     62.61,
+     -6.0,
+     -26.0,
+     67.869,
+     12.0,
+     -8.0
+    ],
+    "closed": true,
+    "top_min": 64.005,
+    "top_max": 67.869,
+    "back_min": 62.61,
+    "back_at_r_max": 62.61
+   },
+   "J2/ARM_disk_J2_R": {
+    "valid": true,
+    "volume": 516.3,
+    "bbox": [
+     64.585,
+     -6.0,
+     -26.0,
+     70.338,
+     12.0,
+     -8.0
+    ],
+    "closed": true,
+    "top_min": 65.98,
+    "top_max": 70.338,
+    "back_min": 64.585,
+    "back_at_r_max": 64.585
+   },
+   "J2/ARM_disk_J2_N1": {
+    "valid": true,
+    "volume": 516.3,
+    "bbox": [
+     64.557,
+     -6.0,
+     -26.0,
+     70.487,
+     12.0,
+     -8.0
+    ],
+    "closed": true,
+    "top_min": 65.952,
+    "top_max": 70.487,
+    "back_min": 64.557,
+    "back_at_r_max": 64.557
+   },
+   "J2/ARM_disk_J2_N2": {
+    "valid": true,
+    "volume": 516.3,
+    "bbox": [
+     63.721,
+     -6.0,
+     -26.0,
+     70.186,
+     12.0,
+     -8.0
+    ],
+    "closed": true,
+    "top_min": 65.116,
+    "top_max": 70.186,
+    "back_min": 63.721,
+    "back_at_r_max": 63.721
+   },
+   "J2/ARM_disk_J2_N3": {
+    "valid": true,
+    "volume": 516.3,
+    "bbox": [
+     64.899,
+     -6.0,
+     -26.0,
+     70.531,
+     12.0,
+     -8.0
+    ],
+    "closed": true,
+    "top_min": 66.294,
+    "top_max": 70.531,
+    "back_min": 64.899,
+    "back_at_r_max": 64.899
+   },
+   "J2/ARM_disk_J2_N4": {
+    "valid": true,
+    "volume": 516.3,
+    "bbox": [
+     65.028,
+     -6.0,
+     -26.0,
+     70.188,
+     12.0,
+     -8.0
+    ],
+    "closed": true,
+    "top_min": 66.423,
+    "top_max": 70.188,
+    "back_min": 65.028,
+    "back_at_r_max": 65.028
+   }
+  }
+ },
+ "J3": {
+  "name_sk": "J3 – svetelný krúžok",
+  "idea_sk": "Tenký tyrkysový svetelný krúžok okolo kĺbu ako na ušiach. Je pevne v zátke trupu, svietia ho 4 LED na malej kruhovej doske – káble ostávajú v trupe, nič sa nekrúti.",
+  "look_sk": "svieti do medzery a na vnútornú stranu ruky; rovnaký jazyk ako uši, hruď a podstavec",
+  "visible_sk": "tyrkysový svetelný krúžok Ø21,6/24,2 okolo kĺbu, 0,6 nad trupom",
+  "rotates_with": "trup (pevný)",
+  "shift": 0.0,
+  "arms": {
+   "B1": {
+    "dx": -1.0,
+    "robot_width": 143.6,
+    "arm_hole_r": 7.0,
+    "white_gap_rest_min_stop": [
+     3.724,
+     1.345,
+     1.317
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.724,
+     1.345,
+     1.317,
+     "T_bok_L"
+    ],
+    "B_arm_vs_PLG_svetlovod_J3": 1.463,
+    "D_PLG_svetlovod_J3_vs_C2": [
+     [
+      "ARM_naboj",
+      5.152
+     ],
+     [
+      "ARM_rebro",
+      5.641
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     6.79,
+     8.07,
+     3.46,
+     8.77
+    ],
+    "visible_len_at_r": 12.4
+   },
+   "R": {
+    "dx": -1.0,
+    "robot_width": 148.6,
+    "arm_hole_r": 7.0,
+    "white_gap_rest_min_stop": [
+     3.703,
+     1.272,
+     1.089
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.703,
+     1.046,
+     1.047,
+     "PLG_svetlovod_J3"
+    ],
+    "B_arm_vs_PLG_svetlovod_J3": 1.091,
+    "D_PLG_svetlovod_J3_vs_C2": [
+     [
+      "ARM_naboj",
+      5.152
+     ],
+     [
+      "ARM_rebro",
+      5.641
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     9.51,
+     6.99,
+     3.44,
+     11.63
+    ],
+    "visible_len_at_r": 12.4
+   },
+   "N1": {
+    "dx": -1.0,
+    "robot_width": 148.4,
+    "arm_hole_r": 7.0,
+    "B_arm_vs_PLG_svetlovod_J3": 1.473,
+    "D_PLG_svetlovod_J3_vs_C2": [
+     [
+      "ARM_naboj",
+      5.152
+     ],
+     [
+      "ARM_rebro",
+      5.641
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     10.21,
+     7.33,
+     3.46,
+     12.59
+    ],
+    "visible_len_at_r": 12.4
+   },
+   "N2": {
+    "dx": -1.0,
+    "robot_width": 147.9,
+    "arm_hole_r": 7.0,
+    "B_arm_vs_PLG_svetlovod_J3": 1.994,
+    "D_PLG_svetlovod_J3_vs_C2": [
+     [
+      "ARM_naboj",
+      5.152
+     ],
+     [
+      "ARM_rebro",
+      5.641
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     NaN,
+     8.23,
+     3.46,
+     NaN
+    ],
+    "visible_len_at_r": 12.4
+   },
+   "N3": {
+    "dx": -1.0,
+    "robot_width": 146.8,
+    "arm_hole_r": 7.0,
+    "B_arm_vs_PLG_svetlovod_J3": 2.337,
+    "D_PLG_svetlovod_J3_vs_C2": [
+     [
+      "ARM_naboj",
+      5.152
+     ],
+     [
+      "ARM_rebro",
+      5.641
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     9.35,
+     8.65,
+     3.5,
+     11.43
+    ],
+    "visible_len_at_r": 12.4
+   },
+   "N4": {
+    "dx": -1.0,
+    "robot_width": 147.0,
+    "arm_hole_r": 7.0,
+    "B_arm_vs_PLG_svetlovod_J3": 1.621,
+    "D_PLG_svetlovod_J3_vs_C2": [
+     [
+      "ARM_naboj",
+      5.152
+     ],
+     [
+      "ARM_rebro",
+      5.641
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     8.65,
+     7.95,
+     3.62,
+     10.59
+    ],
+    "visible_len_at_r": 12.4
+   }
+  },
+  "parts": [
+   {
+    "id": "PLG_zatka_J3",
+    "name_sk": "zátka s drážkou pre svetlovod",
+    "role": "static",
+    "mat": "cierna",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "PLG_skrutky_J3",
+    "name_sk": "skrutky zátky (r 8,6)",
+    "role": "static",
+    "mat": "ocel_cierna",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "PLG_svetlovod_J3",
+    "name_sk": "svetelný krúžok (číra živica)",
+    "role": "static",
+    "mat": "svetlo",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "PLG_dps_J3",
+    "name_sk": "kruhová doska s 4× LED",
+    "role": "static",
+    "mat": "dps",
+    "per_arm": false,
+    "show": false
+   }
+  ],
+  "meshes": {
+   "J3/PLG_zatka_J3": {
+    "valid": true,
+    "volume": 2600.87,
+    "bbox": [
+     38.6,
+     -10.5,
+     -30.5,
+     57.5,
+     16.5,
+     -3.5
+    ],
+    "solids": 1
+   },
+   "J3/PLG_skrutky_J3": {
+    "valid": true,
+    "volume": 112.59,
+    "bbox": [
+     34.0,
+     -6.298,
+     -23.15,
+     46.405,
+     12.298,
+     -6.55
+    ],
+    "solids": 3
+   },
+   "J3/PLG_svetlovod_J3": {
+    "valid": true,
+    "volume": 416.12,
+    "bbox": [
+     41.6,
+     -9.1,
+     -29.1,
+     47.6,
+     15.1,
+     -4.9
+    ],
+    "solids": 1
+   },
+   "J3/PLG_dps_J3": {
+    "valid": true,
+    "volume": 122.75,
+    "bbox": [
+     40.75,
+     -9.2,
+     -29.2,
+     41.55,
+     15.2,
+     -4.8
+    ],
+    "solids": 1
+   }
+  }
+ },
+ "J4": {
+  "name_sk": "J4 – čierny vrch ruky (pánt)",
+  "idea_sk": "Ruka visí z čierneho „pántu“: celý zaoblený vrch ruky je čierny a od bielej ho delí jedna kruhová škára okolo osi otáčania. Čierny golier Ø22 vchádza z ruky do jamky v trupe. Tvar ruky sa nemení.",
+  "look_sk": "dvojfarebná ruka – čierny vrch ladí s čiernou špičkou a s hlavou",
+  "visible_sk": "čierny vrch ruky po kruhovú škáru R17,3 okolo osi + čierny golier Ø22 do trupu",
+  "rotates_with": "ruka",
+  "shift": 0.0,
+  "arms": {
+   "B1": {
+    "dx": -1.0,
+    "robot_width": 143.6,
+    "arm_hole_r": 11.1,
+    "white_gap_rest_min_stop": [
+     3.724,
+     1.345,
+     1.317
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.724,
+     1.345,
+     1.317,
+     "T_bok_L"
+    ],
+    "A_ARM_golier_J4": {
+     "T_bok_L": 2.996,
+     "PLG_zatka_J4": 0.88,
+     "PLG_skrutky": 0.97
+    },
+    "D_ARM_golier_J4_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.95,
+     7.21,
+     3.1,
+     7.97
+    ],
+    "visible_len_at_r": 11.0
+   },
+   "R": {
+    "dx": -1.0,
+    "robot_width": 148.6,
+    "arm_hole_r": 11.1,
+    "white_gap_rest_min_stop": [
+     3.703,
+     1.272,
+     1.089
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.703,
+     1.272,
+     1.089,
+     "T_bok_L"
+    ],
+    "A_ARM_golier_J4": {
+     "T_bok_L": 2.996,
+     "PLG_zatka_J4": 0.88,
+     "PLG_skrutky": 0.97
+    },
+    "D_ARM_golier_J4_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     7.63,
+     6.59,
+     3.08,
+     9.71
+    ],
+    "visible_len_at_r": 11.0
+   },
+   "N1": {
+    "dx": -1.0,
+    "robot_width": 148.4,
+    "arm_hole_r": 11.1,
+    "A_ARM_golier_J4": {
+     "T_bok_L": 2.996,
+     "PLG_zatka_J4": 0.88,
+     "PLG_skrutky": 0.97
+    },
+    "D_ARM_golier_J4_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     8.07,
+     6.99,
+     3.12,
+     10.25
+    ],
+    "visible_len_at_r": 11.0
+   },
+   "N2": {
+    "dx": -1.0,
+    "robot_width": 147.9,
+    "arm_hole_r": 11.1,
+    "A_ARM_golier_J4": {
+     "T_bok_L": 2.996,
+     "PLG_zatka_J4": 0.88,
+     "PLG_skrutky": 0.97
+    },
+    "D_ARM_golier_J4_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     9.39,
+     7.59,
+     3.12,
+     11.45
+    ],
+    "visible_len_at_r": 11.0
+   },
+   "N3": {
+    "dx": -1.0,
+    "robot_width": 146.8,
+    "arm_hole_r": 11.1,
+    "A_ARM_golier_J4": {
+     "T_bok_L": 2.996,
+     "PLG_zatka_J4": 0.88,
+     "PLG_skrutky": 0.97
+    },
+    "D_ARM_golier_J4_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     7.69,
+     7.97,
+     3.12,
+     9.77
+    ],
+    "visible_len_at_r": 11.0
+   },
+   "N4": {
+    "dx": -1.0,
+    "robot_width": 147.0,
+    "arm_hole_r": 11.1,
+    "A_ARM_golier_J4": {
+     "T_bok_L": 2.996,
+     "PLG_zatka_J4": 0.88,
+     "PLG_skrutky": 0.97
+    },
+    "D_ARM_golier_J4_vs_C2": [
+     [
+      "PLG_kruzok",
+      0.7
+     ],
+     [
+      "PLG_doraz",
+      0.7
+     ]
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     6.99,
+     7.23,
+     3.24,
+     8.97
+    ],
+    "visible_len_at_r": 11.0
+   }
+  },
+  "hood_r": {
+   "B1": 17.28,
+   "R": 17.89
+  },
+  "parts": [
+   {
+    "id": "PLG_zatka_J4",
+    "name_sk": "zátka s plochým vybraním pre golier",
+    "role": "static",
+    "mat": "cierna",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "PLG_skrutky",
+    "name_sk": "skrutky zátky",
+    "role": "static",
+    "mat": "ocel_cierna",
+    "per_arm": false,
+    "show": true
+   },
+   {
+    "id": "ARM_golier_J4",
+    "name_sk": "golier Ø22 (čierny, na ruke)",
+    "role": "rotating",
+    "mat": "cierna",
+    "per_arm": false,
+    "show": true
+   }
+  ],
+  "meshes": {
+   "J4/PLG_zatka_J4": {
+    "valid": true,
+    "volume": 2895.12,
+    "bbox": [
+     38.6,
+     -10.5,
+     -30.5,
+     57.5,
+     16.5,
+     -3.5
+    ],
+    "solids": 1
+   },
+   "J4/PLG_skrutky": {
+    "valid": true,
+    "volume": 108.85,
+    "bbox": [
+     34.0,
+     -6.644,
+     -23.35,
+     45.43,
+     12.644,
+     -6.15
+    ],
+    "solids": 3
+   },
+   "J4/ARM_bubon_J4_B1": {
+    "valid": true,
+    "volume": 10640.8,
+    "bbox": [
+     48.2,
+     -11.04,
+     -31.04,
+     68.501,
+     17.04,
+     -2.96
+    ],
+    "closed": true,
+    "rd": 14.04,
+    "outer_min": 60.959,
+    "outer_max": 68.501
+   },
+   "J4/ARM_bubon_J4_R": {
+    "valid": true,
+    "volume": 8554.27,
+    "bbox": [
+     48.2,
+     -8.87,
+     -28.87,
+     70.587,
+     14.87,
+     -5.13
+    ],
+    "closed": true,
+    "rd": 11.87,
+    "outer_min": 62.869,
+    "outer_max": 70.587
+   },
+   "J4/ARM_golier_J4": {
+    "valid": true,
+    "volume": 1149.04,
+    "bbox": [
+     46.4,
+     -8.0,
+     -28.0,
+     52.0,
+     14.0,
+     -6.0
+    ],
+    "solids": 1
+   }
+  }
+ },
+ "J5": {
+  "name_sk": "J5 – skrytý kĺb",
+  "idea_sk": "Opak: kĺb zmizne. Zátka je biela a v rovine trupu (len tenká tieňová škára), krčok Ø13 je biely, skrutky idú zvnútra. Ruka akoby voľne visela vedľa tela.",
+  "look_sk": "minimalistický, nič čierne medzi trupom a rukou",
+  "visible_sk": "biely krčok Ø13, biela zátka takmer v rovine trupu (0,65 pod povrchom)",
+  "rotates_with": "trup (pevný)",
+  "shift": 0.0,
+  "arms": {
+   "B1": {
+    "dx": -1.0,
+    "robot_width": 143.6,
+    "arm_hole_r": 7.0,
+    "white_gap_rest_min_stop": [
+     3.724,
+     1.345,
+     1.317
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.724,
+     1.092,
+     1.0,
+     "PLG_zatka_J5"
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     4.55,
+     6.53,
+     1.96,
+     6.67
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "R": {
+    "dx": -1.0,
+    "robot_width": 148.6,
+    "arm_hole_r": 7.0,
+    "white_gap_rest_min_stop": [
+     3.703,
+     1.272,
+     1.089
+    ],
+    "arm_vs_all_static_rest_min_stop": [
+     3.703,
+     1.234,
+     1.089,
+     "PLG_zatka_J5"
+    ],
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     4.99,
+     6.49,
+     1.94,
+     7.11
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N1": {
+    "dx": -1.0,
+    "robot_width": 148.4,
+    "arm_hole_r": 7.0,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.23,
+     6.85,
+     2.02,
+     7.37
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N2": {
+    "dx": -1.0,
+    "robot_width": 147.9,
+    "arm_hole_r": 7.0,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.53,
+     6.81,
+     1.98,
+     7.65
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N3": {
+    "dx": -1.0,
+    "robot_width": 146.8,
+    "arm_hole_r": 7.0,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     5.01,
+     6.99,
+     1.9,
+     7.15
+    ],
+    "visible_len_at_r": 6.5
+   },
+   "N4": {
+    "dx": -1.0,
+    "robot_width": 147.0,
+    "arm_hole_r": 7.0,
+    "C2_screw_tip": {
+     "std": "DIN 6912 M4x16 8.8",
+     "tip": 40.5,
+     "tip_ok": true
+    },
+    "visible_len_front_top_bottom_back": [
+     4.75,
+     6.47,
+     2.08,
+     6.85
+    ],
+    "visible_len_at_r": 6.5
+   }
+  },
+  "parts": [
+   {
+    "id": "PLG_zatka_J5",
+    "name_sk": "zátka biela, v rovine trupu",
+    "role": "static",
+    "mat": "biela",
+    "per_arm": false,
+    "show": true
+   }
+  ],
+  "meshes": {
+   "J5/PLG_zatka_J5": {
+    "valid": true,
+    "volume": 3198.58,
+    "bbox": [
+     38.6,
+     -10.5,
+     -30.5,
+     57.5,
+     16.5,
+     -3.5
+    ],
+    "solids": 1
+   }
+  }
+ }
+}

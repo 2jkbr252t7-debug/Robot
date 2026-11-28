@@ -1,0 +1,2895 @@
+[
+ {
+  "variant": "R17x26",
+  "layout": "C2",
+  "title": "C2 \u2013 1\u00d7 694 + hlava skrutky ako lo\u017eisko, podlo\u017eka M8, 7\u00d7 5x2",
+  "dx": -1.0,
+  "shift": 0.0,
+  "rigid_err": 1.3211653993039363e-14,
+  "thickness": 17.0,
+  "width": 26.0,
+  "screw_tip": 40.5,
+  "tip_ok": true,
+  "parts": {
+   "PLG_sedlo": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 51.3,
+     "r": 2.3,
+     "az": 0.0,
+     "local": [
+      -9.86,
+      2.3,
+      -15.0
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 51.3,
+     "r": 2.3
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "PLG_doraz": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 51.3,
+     "r": 5.0,
+     "az": 276.0,
+     "local": [
+      -10.91,
+      0.78,
+      -19.95
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 51.3,
+     "r": 5.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "BRG_6700_vnut": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 53.7,
+     "r": 5.0,
+     "az": 0.0,
+     "local": [
+      -7.49,
+      4.99,
+      -15.36
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 53.7,
+     "r": 5.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ORING_7x10x1p5": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 54.05,
+     "r": 3.75,
+     "az": 0.0,
+     "local": [
+      -7.16,
+      3.74,
+      -15.5
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 54.05,
+     "r": 3.75
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "M4_DIN6912_M4x16": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 51.3,
+     "r": 2.0,
+     "az": 0.0,
+     "local": [
+      -9.87,
+      2.0,
+      -15.02
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 51.3,
+     "r": 2.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_unasac": {
+    "role": "drive",
+    "wall_out": 2.235,
+    "req_out": 1.5,
+    "margin_out": 0.735,
+    "at_out": {
+     "x": 61.95,
+     "r": 9.05,
+     "az": 15.2,
+     "local": [
+      1.12,
+      8.6,
+      -14.58
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 57.65,
+     "r": 0.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_1": {
+    "role": "drive",
+    "wall_out": 3.056,
+    "req_out": 1.5,
+    "margin_out": 1.556,
+    "at_out": {
+     "x": 61.85,
+     "r": 8.95,
+     "az": 89.4,
+     "local": [
+      2.29,
+      -0.37,
+      -8.57
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.85,
+     "r": 6.92
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_2": {
+    "role": "drive",
+    "wall_out": 2.497,
+    "req_out": 1.5,
+    "margin_out": 0.997,
+    "at_out": {
+     "x": 61.85,
+     "r": 8.92,
+     "az": 144.5,
+     "local": [
+      1.43,
+      -7.52,
+      -12.62
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.85,
+     "r": 4.76
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_3": {
+    "role": "drive",
+    "wall_out": 3.024,
+    "req_out": 1.5,
+    "margin_out": 1.524,
+    "at_out": {
+     "x": 61.85,
+     "r": 8.68,
+     "az": 184.3,
+     "local": [
+      0.2,
+      -8.61,
+      -18.39
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.85,
+     "r": 4.05
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_4": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 59.85,
+     "r": 5.82,
+     "az": 267.1,
+     "local": [
+      -2.73,
+      0.01,
+      -22.59
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.85,
+     "r": 5.82
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_5": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 59.85,
+     "r": 7.86,
+     "az": 312.4,
+     "local": [
+      -2.67,
+      5.6,
+      -22.3
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.85,
+     "r": 7.86
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_6": {
+    "role": "drive",
+    "wall_out": 2.812,
+    "req_out": 1.5,
+    "margin_out": 1.312,
+    "at_out": {
+     "x": 61.85,
+     "r": 8.82,
+     "az": 353.3,
+     "local": [
+      0.31,
+      8.8,
+      -17.88
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.85,
+     "r": 8.9
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_7": {
+    "role": "drive",
+    "wall_out": 2.581,
+    "req_out": 1.5,
+    "margin_out": 1.081,
+    "at_out": {
+     "x": 61.85,
+     "r": 8.88,
+     "az": 34.3,
+     "local": [
+      1.55,
+      7.07,
+      -12.05
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.85,
+     "r": 8.55
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "BRG_6700_vonk": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 53.7,
+     "r": 5.8,
+     "az": 0.0,
+     "local": [
+      -7.48,
+      5.79,
+      -15.32
+     ]
+    },
+    "wall_in": 2.2,
+    "req_in": 1.2,
+    "margin_in": 1.0,
+    "at_in": {
+     "x": 53.7,
+     "r": 7.5
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_podlozka_M8": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 58.05,
+     "r": 4.2,
+     "az": 0.0,
+     "local": [
+      -3.24,
+      4.19,
+      -16.31
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.2,
+    "margin_in": 2.3,
+    "at_in": {
+     "x": 58.05,
+     "r": 4.2
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_naboj": {
+    "role": "arm",
+    "wall_out": 3.463,
+    "req_out": 1.2,
+    "margin_out": 2.263,
+    "at_out": {
+     "x": 59.35,
+     "r": 9.3,
+     "az": 3.7,
+     "local": [
+      -1.79,
+      9.24,
+      -15.74
+     ]
+    },
+    "wall_in": 0.157,
+    "req_in": 0.0,
+    "margin_in": 0.157,
+    "at_in": {
+     "x": 51.6,
+     "r": 7.6
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_rebro": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 51.6,
+     "r": 5.3,
+     "az": 135.0,
+     "local": [
+      -8.86,
+      -3.94,
+      -11.71
+     ]
+    },
+    "wall_in": 0.367,
+    "req_in": 0.0,
+    "margin_in": 0.367,
+    "at_in": {
+     "x": 51.6,
+     "r": 7.0
+    },
+    "points_outside": 0,
+    "ok": true
+   }
+  },
+  "pairs": {
+   "PLG_kruzok | M4_DIN6912_M4x16": {
+    "min": 0.3,
+    "at_xr": [
+     48.54,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | DRV_unasac": {
+    "min": 6.4,
+    "at_xr": [
+     51.3,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | BRG_6700_vonk": {
+    "min": 2.4,
+    "at_xr": [
+     51.3,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_podlozka_M8": {
+    "min": 6.75,
+    "at_xr": [
+     51.3,
+     4.2
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_naboj": {
+    "min": 0.424,
+    "at_xr": [
+     51.3,
+     6.7
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     51.3,
+     5.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | DRV_unasac": {
+    "min": 1.656,
+    "at_xr": [
+     56.2,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | BRG_6700_vonk": {
+    "min": 0.8,
+    "at_xr": [
+     57.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_podlozka_M8": {
+    "min": 0.35,
+    "at_xr": [
+     57.7,
+     4.21
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_naboj": {
+    "min": 2.0,
+    "at_xr": [
+     53.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     53.4,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | M4_DIN6912_M4x16": {
+    "min": 3.0,
+    "at_xr": [
+     51.3,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | DRV_unasac": {
+    "min": 5.506,
+    "at_xr": [
+     53.4,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | BRG_6700_vonk": {
+    "min": 0.3,
+    "at_xr": [
+     53.4,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_podlozka_M8": {
+    "min": 4.65,
+    "at_xr": [
+     53.4,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_naboj": {
+    "min": 0.3,
+    "at_xr": [
+     53.4,
+     6.7
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_rebro": {
+    "min": 0.509,
+    "at_swing": 130.0,
+    "kind": "3D working range"
+   },
+   "BRG_6700_vnut | M4_DIN6912_M4x16": {
+    "min": 1.5,
+    "at_xr": [
+     56.5,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | DRV_unasac": {
+    "min": 1.95,
+    "at_xr": [
+     57.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_podlozka_M8": {
+    "min": 0.35,
+    "at_xr": [
+     57.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_naboj": {
+    "min": 1.2,
+    "at_xr": [
+     53.7,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     53.7,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | M4_DIN6912_M4x16": {
+    "min": 0.886,
+    "at_xr": [
+     55.65,
+     3.75
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | DRV_unasac": {
+    "min": 3.01,
+    "at_xr": [
+     55.65,
+     3.75
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | BRG_6700_vonk": {
+    "min": 0.8,
+    "at_xr": [
+     55.65,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_podlozka_M8": {
+    "min": 2.4,
+    "at_xr": [
+     55.65,
+     4.21
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_naboj": {
+    "min": 2.03,
+    "at_xr": [
+     54.05,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_rebro": {
+    "min": 0.716,
+    "at_xr": [
+     54.05,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | BRG_6700_vonk": {
+    "min": 2.3,
+    "at_xr": [
+     56.5,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_podlozka_M8": {
+    "min": 0.7,
+    "at_xr": [
+     58.05,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_naboj": {
+    "min": 4.0,
+    "at_xr": [
+     56.5,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_rebro": {
+    "min": 3.3,
+    "at_xr": [
+     51.6,
+     2.0
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | BRG_6700_vonk": {
+    "min": 1.95,
+    "at_xr": [
+     59.65,
+     5.81
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | ARM_naboj": {
+    "min": 0.3,
+    "at_xr": [
+     59.65,
+     8.11
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | ARM_rebro": {
+    "min": 5.701,
+    "at_xr": [
+     57.65,
+     1.5
+    ],
+    "kind": "2D profile"
+   }
+  },
+  "stop": {
+   "gap_at_m45": 0.554,
+   "gap_at_130": 0.509,
+   "gap_at_stop_m51": 0.0,
+   "gap_at_stop_135p5": 0.0,
+   "ok": true
+  },
+  "fits": true,
+  "governing": {
+   "margin": -0.0,
+   "where": "pair PLG_kruzok | ARM_rebro"
+  },
+  "min_wall_outer": {
+   "margin": 0.735,
+   "part": "DRV_unasac",
+   "wall": 2.235,
+   "at": {
+    "x": 61.95,
+    "r": 9.05,
+    "az": 15.2,
+    "local": [
+     1.12,
+     8.6,
+     -14.58
+    ]
+   }
+  },
+  "min_wall_inner": {
+   "margin": 0.157,
+   "part": "ARM_naboj",
+   "wall": 0.157
+  },
+  "min_sliding": {
+   "clearance": 0.3,
+   "margin": 0.0,
+   "pair": "BRG_6700_vnut | ARM_rebro"
+  },
+  "time_s": 6.5
+ },
+ {
+  "variant": "R17x26",
+  "layout": "C2t",
+  "title": "C2t \u2013 ako C2, 6\u00d7 magnet 5x3 (viac momentu, o 1 mm hlb\u0161ie)",
+  "dx": -1.0,
+  "shift": 0.0,
+  "rigid_err": 1.3211653993039363e-14,
+  "thickness": 17.0,
+  "width": 26.0,
+  "screw_tip": 40.5,
+  "tip_ok": true,
+  "parts": {
+   "PLG_sedlo": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 51.3,
+     "r": 2.3,
+     "az": 0.0,
+     "local": [
+      -9.86,
+      2.3,
+      -15.0
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 51.3,
+     "r": 2.3
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "PLG_doraz": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 51.3,
+     "r": 5.0,
+     "az": 276.0,
+     "local": [
+      -10.91,
+      0.78,
+      -19.95
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 51.3,
+     "r": 5.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "BRG_6700_vnut": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 53.7,
+     "r": 5.0,
+     "az": 0.0,
+     "local": [
+      -7.49,
+      4.99,
+      -15.36
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 53.7,
+     "r": 5.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ORING_7x10x1p5": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 54.05,
+     "r": 3.75,
+     "az": 0.0,
+     "local": [
+      -7.16,
+      3.74,
+      -15.5
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 54.05,
+     "r": 3.75
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "M4_DIN6912_M4x16": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 51.3,
+     "r": 2.0,
+     "az": 0.0,
+     "local": [
+      -9.87,
+      2.0,
+      -15.02
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 51.3,
+     "r": 2.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_unasac": {
+    "role": "drive",
+    "wall_out": 1.457,
+    "req_out": 1.5,
+    "margin_out": -0.043,
+    "at_out": {
+     "x": 63.1,
+     "r": 8.8,
+     "az": 20.8,
+     "local": [
+      2.39,
+      8.05,
+      -14.1
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 57.65,
+     "r": 0.0
+    },
+    "points_outside": 0,
+    "ok": false
+   },
+   "DRV_magnet_5x3_1": {
+    "role": "drive",
+    "wall_out": 2.106,
+    "req_out": 1.5,
+    "margin_out": 0.606,
+    "at_out": {
+     "x": 62.9,
+     "r": 8.7,
+     "az": 89.3,
+     "local": [
+      3.27,
+      -0.35,
+      -9.03
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.9,
+     "r": 6.69
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x3_2": {
+    "role": "drive",
+    "wall_out": 1.686,
+    "req_out": 1.5,
+    "margin_out": 0.186,
+    "at_out": {
+     "x": 62.9,
+     "r": 8.7,
+     "az": 150.7,
+     "local": [
+      2.26,
+      -7.8,
+      -13.76
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.9,
+     "r": 4.22
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x3_3": {
+    "role": "drive",
+    "wall_out": 3.047,
+    "req_out": 1.5,
+    "margin_out": 1.547,
+    "at_out": {
+     "x": 62.9,
+     "r": 7.96,
+     "az": 195.5,
+     "local": [
+      0.94,
+      -7.55,
+      -20.0
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.9,
+     "r": 4.22
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x3_4": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 59.9,
+     "r": 6.69,
+     "az": 292.0,
+     "local": [
+      -2.74,
+      2.82,
+      -22.84
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.9,
+     "r": 6.69
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x3_5": {
+    "role": "drive",
+    "wall_out": 2.784,
+    "req_out": 1.5,
+    "margin_out": 1.284,
+    "at_out": {
+     "x": 62.9,
+     "r": 8.19,
+     "az": 342.2,
+     "local": [
+      1.02,
+      7.92,
+      -19.58
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.9,
+     "r": 8.46
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x3_6": {
+    "role": "drive",
+    "wall_out": 1.712,
+    "req_out": 1.5,
+    "margin_out": 0.212,
+    "at_out": {
+     "x": 62.9,
+     "r": 8.69,
+     "az": 28.0,
+     "local": [
+      2.39,
+      7.45,
+      -13.16
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 59.9,
+     "r": 8.46
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "BRG_6700_vonk": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 53.7,
+     "r": 5.8,
+     "az": 0.0,
+     "local": [
+      -7.48,
+      5.79,
+      -15.32
+     ]
+    },
+    "wall_in": 2.2,
+    "req_in": 1.2,
+    "margin_in": 1.0,
+    "at_in": {
+     "x": 53.7,
+     "r": 7.5
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_podlozka_M8": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 58.05,
+     "r": 4.2,
+     "az": 0.0,
+     "local": [
+      -3.24,
+      4.19,
+      -16.31
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.2,
+    "margin_in": 2.3,
+    "at_in": {
+     "x": 58.05,
+     "r": 4.2
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_naboj": {
+    "role": "arm",
+    "wall_out": 3.463,
+    "req_out": 1.2,
+    "margin_out": 2.263,
+    "at_out": {
+     "x": 59.35,
+     "r": 9.3,
+     "az": 3.7,
+     "local": [
+      -1.79,
+      9.24,
+      -15.74
+     ]
+    },
+    "wall_in": 0.157,
+    "req_in": 0.0,
+    "margin_in": 0.157,
+    "at_in": {
+     "x": 51.6,
+     "r": 7.6
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_rebro": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 51.6,
+     "r": 5.3,
+     "az": 135.0,
+     "local": [
+      -8.86,
+      -3.94,
+      -11.71
+     ]
+    },
+    "wall_in": 0.367,
+    "req_in": 0.0,
+    "margin_in": 0.367,
+    "at_in": {
+     "x": 51.6,
+     "r": 7.0
+    },
+    "points_outside": 0,
+    "ok": true
+   }
+  },
+  "pairs": {
+   "PLG_kruzok | M4_DIN6912_M4x16": {
+    "min": 0.3,
+    "at_xr": [
+     48.54,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | DRV_unasac": {
+    "min": 6.4,
+    "at_xr": [
+     51.3,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | BRG_6700_vonk": {
+    "min": 2.4,
+    "at_xr": [
+     51.3,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_podlozka_M8": {
+    "min": 6.75,
+    "at_xr": [
+     51.3,
+     4.2
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_naboj": {
+    "min": 0.424,
+    "at_xr": [
+     51.3,
+     6.7
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     51.3,
+     5.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | DRV_unasac": {
+    "min": 1.656,
+    "at_xr": [
+     56.2,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | BRG_6700_vonk": {
+    "min": 0.8,
+    "at_xr": [
+     57.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_podlozka_M8": {
+    "min": 0.35,
+    "at_xr": [
+     57.7,
+     4.21
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_naboj": {
+    "min": 2.0,
+    "at_xr": [
+     53.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     53.4,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | M4_DIN6912_M4x16": {
+    "min": 3.0,
+    "at_xr": [
+     51.3,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | DRV_unasac": {
+    "min": 5.506,
+    "at_xr": [
+     53.4,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | BRG_6700_vonk": {
+    "min": 0.3,
+    "at_xr": [
+     53.4,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_podlozka_M8": {
+    "min": 4.65,
+    "at_xr": [
+     53.4,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_naboj": {
+    "min": 0.3,
+    "at_xr": [
+     53.4,
+     6.7
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_rebro": {
+    "min": 0.509,
+    "at_swing": 130.0,
+    "kind": "3D working range"
+   },
+   "BRG_6700_vnut | M4_DIN6912_M4x16": {
+    "min": 1.5,
+    "at_xr": [
+     56.5,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | DRV_unasac": {
+    "min": 1.95,
+    "at_xr": [
+     57.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_podlozka_M8": {
+    "min": 0.35,
+    "at_xr": [
+     57.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_naboj": {
+    "min": 1.2,
+    "at_xr": [
+     53.7,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     53.7,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | M4_DIN6912_M4x16": {
+    "min": 0.886,
+    "at_xr": [
+     55.65,
+     3.75
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | DRV_unasac": {
+    "min": 3.01,
+    "at_xr": [
+     55.65,
+     3.75
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | BRG_6700_vonk": {
+    "min": 0.8,
+    "at_xr": [
+     55.65,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_podlozka_M8": {
+    "min": 2.4,
+    "at_xr": [
+     55.65,
+     4.21
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_naboj": {
+    "min": 2.03,
+    "at_xr": [
+     54.05,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_rebro": {
+    "min": 0.716,
+    "at_xr": [
+     54.05,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | BRG_6700_vonk": {
+    "min": 2.3,
+    "at_xr": [
+     56.5,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_podlozka_M8": {
+    "min": 0.7,
+    "at_xr": [
+     58.05,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_naboj": {
+    "min": 4.0,
+    "at_xr": [
+     56.5,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_rebro": {
+    "min": 3.3,
+    "at_xr": [
+     51.6,
+     2.0
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | BRG_6700_vonk": {
+    "min": 1.95,
+    "at_xr": [
+     59.65,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | ARM_naboj": {
+    "min": 0.3,
+    "at_xr": [
+     59.65,
+     8.11
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | ARM_rebro": {
+    "min": 5.701,
+    "at_xr": [
+     57.65,
+     1.5
+    ],
+    "kind": "2D profile"
+   }
+  },
+  "stop": {
+   "gap_at_m45": 0.554,
+   "gap_at_130": 0.509,
+   "gap_at_stop_m51": 0.0,
+   "gap_at_stop_135p5": 0.0,
+   "ok": true
+  },
+  "fits": false,
+  "governing": {
+   "margin": -0.043,
+   "where": "DRV_unasac wall_out"
+  },
+  "min_wall_outer": {
+   "margin": -0.043,
+   "part": "DRV_unasac",
+   "wall": 1.457,
+   "at": {
+    "x": 63.1,
+    "r": 8.8,
+    "az": 20.8,
+    "local": [
+     2.39,
+     8.05,
+     -14.1
+    ]
+   }
+  },
+  "min_wall_inner": {
+   "margin": 0.157,
+   "part": "ARM_naboj",
+   "wall": 0.157
+  },
+  "min_sliding": {
+   "clearance": 0.3,
+   "margin": 0.0,
+   "pair": "BRG_6700_vnut | ARM_rebro"
+  },
+  "time_s": 6.9
+ },
+ {
+  "variant": "R17x26",
+  "layout": "C1",
+  "title": "C1 \u2013 2\u00d7 694 (ako p\u00f4vodn\u00fd p\u00e1r MR74), o 1,3 mm hlb\u0161ie",
+  "dx": -1.0,
+  "shift": 0.0,
+  "rigid_err": 1.3211653993039363e-14,
+  "thickness": 17.0,
+  "width": 26.0,
+  "screw_tip": 41.5,
+  "tip_ok": true,
+  "parts": {
+   "PLG_sedlo": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 52.6,
+     "r": 2.3,
+     "az": 0.0,
+     "local": [
+      -8.59,
+      2.3,
+      -15.27
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 52.6,
+     "r": 2.3
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "PLG_doraz": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 52.6,
+     "r": 5.0,
+     "az": 276.0,
+     "local": [
+      -9.64,
+      0.78,
+      -20.22
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 52.6,
+     "r": 5.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "BRG_6700_vnut": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 55.0,
+     "r": 5.0,
+     "az": 0.0,
+     "local": [
+      -6.21,
+      4.99,
+      -15.63
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 55.0,
+     "r": 5.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ORING_7x10x1p5": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 55.35,
+     "r": 3.75,
+     "az": 0.0,
+     "local": [
+      -5.89,
+      3.74,
+      -15.77
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 55.35,
+     "r": 3.75
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "M4_DIN6912_M4x16": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 52.7,
+     "r": 2.0,
+     "az": 0.0,
+     "local": [
+      -8.5,
+      2.0,
+      -15.31
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 52.7,
+     "r": 2.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_unasac": {
+    "role": "drive",
+    "wall_out": 1.195,
+    "req_out": 1.5,
+    "margin_out": -0.305,
+    "at_out": {
+     "x": 63.25,
+     "r": 9.05,
+     "az": 18.9,
+     "local": [
+      2.5,
+      8.39,
+      -14.3
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 58.65,
+     "r": 0.0
+    },
+    "points_outside": 0,
+    "ok": false
+   },
+   "DRV_magnet_5x2_1": {
+    "role": "drive",
+    "wall_out": 1.801,
+    "req_out": 1.5,
+    "margin_out": 0.301,
+    "at_out": {
+     "x": 63.15,
+     "r": 8.95,
+     "az": 90.6,
+     "local": [
+      3.56,
+      -0.57,
+      -8.85
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 61.15,
+     "r": 6.92
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_2": {
+    "role": "drive",
+    "wall_out": 1.393,
+    "req_out": 1.5,
+    "margin_out": -0.107,
+    "at_out": {
+     "x": 63.15,
+     "r": 8.92,
+     "az": 144.5,
+     "local": [
+      2.7,
+      -7.52,
+      -12.89
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 61.15,
+     "r": 4.76
+    },
+    "points_outside": 0,
+    "ok": false
+   },
+   "DRV_magnet_5x2_3": {
+    "role": "drive",
+    "wall_out": 2.024,
+    "req_out": 1.5,
+    "margin_out": 0.524,
+    "at_out": {
+     "x": 63.15,
+     "r": 8.68,
+     "az": 184.3,
+     "local": [
+      1.48,
+      -8.61,
+      -18.66
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 61.15,
+     "r": 4.05
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_4": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 61.15,
+     "r": 5.82,
+     "az": 267.1,
+     "local": [
+      -1.46,
+      0.01,
+      -22.86
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 61.15,
+     "r": 5.82
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_5": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 61.15,
+     "r": 7.86,
+     "az": 312.4,
+     "local": [
+      -1.4,
+      5.6,
+      -22.57
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 61.15,
+     "r": 7.86
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_6": {
+    "role": "drive",
+    "wall_out": 1.82,
+    "req_out": 1.5,
+    "margin_out": 0.32,
+    "at_out": {
+     "x": 63.15,
+     "r": 8.76,
+     "az": 354.5,
+     "local": [
+      1.62,
+      8.75,
+      -17.96
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 61.15,
+     "r": 8.9
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_7": {
+    "role": "drive",
+    "wall_out": 1.449,
+    "req_out": 1.5,
+    "margin_out": -0.051,
+    "at_out": {
+     "x": 63.15,
+     "r": 8.92,
+     "az": 35.5,
+     "local": [
+      2.86,
+      6.98,
+      -12.15
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 61.15,
+     "r": 8.55
+    },
+    "points_outside": 0,
+    "ok": false
+   },
+   "BRG_6700_vonk": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 55.0,
+     "r": 5.8,
+     "az": 0.0,
+     "local": [
+      -6.21,
+      5.79,
+      -15.59
+     ]
+    },
+    "wall_in": 3.385,
+    "req_in": 1.2,
+    "margin_in": 2.185,
+    "at_in": {
+     "x": 55.0,
+     "r": 7.5
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_podlozka_M8": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 59.35,
+     "r": 4.2,
+     "az": 0.0,
+     "local": [
+      -1.97,
+      4.19,
+      -16.58
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.2,
+    "margin_in": 2.3,
+    "at_in": {
+     "x": 59.35,
+     "r": 4.2
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_naboj": {
+    "role": "arm",
+    "wall_out": 2.936,
+    "req_out": 1.2,
+    "margin_out": 1.736,
+    "at_out": {
+     "x": 60.65,
+     "r": 9.3,
+     "az": 164.6,
+     "local": [
+      -0.33,
+      -9.08,
+      -15.12
+     ]
+    },
+    "wall_in": 1.411,
+    "req_in": 0.0,
+    "margin_in": 1.411,
+    "at_in": {
+     "x": 52.9,
+     "r": 7.6
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_rebro": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 52.9,
+     "r": 5.3,
+     "az": 135.0,
+     "local": [
+      -7.59,
+      -3.94,
+      -11.99
+     ]
+    },
+    "wall_in": 1.608,
+    "req_in": 0.0,
+    "margin_in": 1.608,
+    "at_in": {
+     "x": 52.9,
+     "r": 7.0
+    },
+    "points_outside": 0,
+    "ok": true
+   }
+  },
+  "pairs": {
+   "PLG_kruzok | M4_DIN6912_M4x16": {
+    "min": 0.3,
+    "at_xr": [
+     52.54,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | DRV_unasac": {
+    "min": 6.103,
+    "at_xr": [
+     52.6,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | BRG_6700_vonk": {
+    "min": 2.4,
+    "at_xr": [
+     52.6,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_podlozka_M8": {
+    "min": 6.75,
+    "at_xr": [
+     52.6,
+     4.2
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_naboj": {
+    "min": 0.424,
+    "at_xr": [
+     52.6,
+     6.7
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     52.6,
+     5.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | DRV_unasac": {
+    "min": 1.45,
+    "at_xr": [
+     59.0,
+     3.8
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | BRG_6700_vonk": {
+    "min": 0.8,
+    "at_xr": [
+     59.0,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_podlozka_M8": {
+    "min": 0.35,
+    "at_xr": [
+     59.0,
+     4.2
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_naboj": {
+    "min": 2.0,
+    "at_xr": [
+     55.0,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     54.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | M4_DIN6912_M4x16": {
+    "min": 3.0,
+    "at_xr": [
+     52.6,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | DRV_unasac": {
+    "min": 5.278,
+    "at_xr": [
+     54.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | BRG_6700_vonk": {
+    "min": 0.3,
+    "at_xr": [
+     54.7,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_podlozka_M8": {
+    "min": 4.65,
+    "at_xr": [
+     54.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_naboj": {
+    "min": 0.3,
+    "at_xr": [
+     54.7,
+     6.7
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_rebro": {
+    "min": 0.509,
+    "at_swing": 130.0,
+    "kind": "3D working range"
+   },
+   "BRG_6700_vnut | M4_DIN6912_M4x16": {
+    "min": 1.5,
+    "at_xr": [
+     57.5,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | DRV_unasac": {
+    "min": 1.82,
+    "at_xr": [
+     59.0,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_podlozka_M8": {
+    "min": 0.35,
+    "at_xr": [
+     59.0,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_naboj": {
+    "min": 1.2,
+    "at_xr": [
+     55.0,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     55.0,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | M4_DIN6912_M4x16": {
+    "min": 0.604,
+    "at_xr": [
+     56.95,
+     3.75
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | DRV_unasac": {
+    "min": 2.82,
+    "at_xr": [
+     56.95,
+     3.75
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | BRG_6700_vonk": {
+    "min": 0.8,
+    "at_xr": [
+     56.95,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_podlozka_M8": {
+    "min": 2.4,
+    "at_xr": [
+     56.95,
+     4.21
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_naboj": {
+    "min": 2.03,
+    "at_xr": [
+     55.35,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_rebro": {
+    "min": 0.716,
+    "at_xr": [
+     55.35,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | BRG_6700_vonk": {
+    "min": 2.3,
+    "at_xr": [
+     57.5,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_podlozka_M8": {
+    "min": 0.7,
+    "at_xr": [
+     59.35,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_naboj": {
+    "min": 4.0,
+    "at_xr": [
+     57.5,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_rebro": {
+    "min": 3.3,
+    "at_xr": [
+     52.9,
+     2.0
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | BRG_6700_vonk": {
+    "min": 1.95,
+    "at_xr": [
+     60.95,
+     5.81
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | ARM_naboj": {
+    "min": 0.3,
+    "at_xr": [
+     60.95,
+     8.11
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | ARM_rebro": {
+    "min": 5.481,
+    "at_xr": [
+     58.65,
+     1.5
+    ],
+    "kind": "2D profile"
+   }
+  },
+  "stop": {
+   "gap_at_m45": 0.554,
+   "gap_at_130": 0.509,
+   "gap_at_stop_m51": 0.0,
+   "gap_at_stop_135p5": 0.0,
+   "ok": true
+  },
+  "fits": false,
+  "governing": {
+   "margin": -0.305,
+   "where": "DRV_unasac wall_out"
+  },
+  "min_wall_outer": {
+   "margin": -0.305,
+   "part": "DRV_unasac",
+   "wall": 1.195,
+   "at": {
+    "x": 63.25,
+    "r": 9.05,
+    "az": 18.9,
+    "local": [
+     2.5,
+     8.39,
+     -14.3
+    ]
+   }
+  },
+  "min_wall_inner": {
+   "margin": 1.411,
+   "part": "ARM_naboj",
+   "wall": 1.411
+  },
+  "min_sliding": {
+   "clearance": 0.3,
+   "margin": 0.0,
+   "pair": "BRG_6700_vnut | ARM_rebro"
+  },
+  "time_s": 7.2
+ },
+ {
+  "variant": "R17x26",
+  "layout": "C3",
+  "title": "C3 \u2013 bez podlo\u017eky, trenie priamo na lo\u017eisku 6700 (slab\u00e1 spojka)",
+  "dx": -1.0,
+  "shift": 0.0,
+  "rigid_err": 1.3211653993039363e-14,
+  "thickness": 17.0,
+  "width": 26.0,
+  "screw_tip": 40.5,
+  "tip_ok": true,
+  "parts": {
+   "PLG_sedlo": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 51.3,
+     "r": 2.3,
+     "az": 0.0,
+     "local": [
+      -9.86,
+      2.3,
+      -15.0
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 51.3,
+     "r": 2.3
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "PLG_doraz": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 51.3,
+     "r": 5.0,
+     "az": 276.0,
+     "local": [
+      -10.91,
+      0.78,
+      -19.95
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 51.3,
+     "r": 5.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "BRG_6700_vnut": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 53.7,
+     "r": 5.0,
+     "az": 0.0,
+     "local": [
+      -7.49,
+      4.99,
+      -15.36
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 53.7,
+     "r": 5.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ORING_7x10x1p5": {
+    "role": "static",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 54.05,
+     "r": 3.75,
+     "az": 0.0,
+     "local": [
+      -7.16,
+      3.74,
+      -15.5
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 54.05,
+     "r": 3.75
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "M4_DIN6912_M4x16": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 51.3,
+     "r": 2.0,
+     "az": 0.0,
+     "local": [
+      -9.87,
+      2.0,
+      -15.02
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 51.3,
+     "r": 2.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_unasac": {
+    "role": "drive",
+    "wall_out": 2.524,
+    "req_out": 1.5,
+    "margin_out": 1.024,
+    "at_out": {
+     "x": 60.45,
+     "r": 9.9,
+     "az": 6.9,
+     "local": [
+      -0.58,
+      9.75,
+      -15.36
+     ]
+    },
+    "wall_in": 2.945,
+    "req_in": 1.5,
+    "margin_in": 1.445,
+    "at_in": {
+     "x": 58.05,
+     "r": 9.9
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_1": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 58.25,
+     "r": 7.2,
+     "az": 69.7,
+     "local": [
+      -1.66,
+      2.14,
+      -9.85
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 58.25,
+     "r": 7.2
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_2": {
+    "role": "drive",
+    "wall_out": 3.358,
+    "req_out": 1.5,
+    "margin_out": 1.858,
+    "at_out": {
+     "x": 60.25,
+     "r": 9.21,
+     "az": 153.1,
+     "local": [
+      -0.36,
+      -8.42,
+      -13.33
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 58.25,
+     "r": 4.75
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_3": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 58.25,
+     "r": 4.75,
+     "az": 225.3,
+     "local": [
+      -3.83,
+      -3.16,
+      -20.03
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 58.25,
+     "r": 4.75
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_4": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 58.25,
+     "r": 7.2,
+     "az": 290.3,
+     "local": [
+      -4.46,
+      2.85,
+      -23.03
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 58.25,
+     "r": 7.2
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_5": {
+    "role": "drive",
+    "wall_out": 3.5,
+    "req_out": 1.5,
+    "margin_out": 2.0,
+    "at_out": {
+     "x": 58.25,
+     "r": 9.0,
+     "az": 338.0,
+     "local": [
+      -3.7,
+      8.51,
+      -19.44
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 58.25,
+     "r": 9.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "DRV_magnet_5x2_6": {
+    "role": "drive",
+    "wall_out": 3.489,
+    "req_out": 1.5,
+    "margin_out": 1.989,
+    "at_out": {
+     "x": 60.25,
+     "r": 9.18,
+     "az": 25.7,
+     "local": [
+      -0.22,
+      8.05,
+      -12.68
+     ]
+    },
+    "wall_in": 3.5,
+    "req_in": 1.5,
+    "margin_in": 2.0,
+    "at_in": {
+     "x": 58.25,
+     "r": 9.0
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "BRG_6700_vonk": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 53.7,
+     "r": 5.8,
+     "az": 0.0,
+     "local": [
+      -7.48,
+      5.79,
+      -15.32
+     ]
+    },
+    "wall_in": 2.2,
+    "req_in": 1.2,
+    "margin_in": 1.0,
+    "at_in": {
+     "x": 53.7,
+     "r": 7.5
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_naboj": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 51.6,
+     "r": 7.0,
+     "az": 0.0,
+     "local": [
+      -9.52,
+      6.99,
+      -14.83
+     ]
+    },
+    "wall_in": 0.157,
+    "req_in": 0.0,
+    "margin_in": 0.157,
+    "at_in": {
+     "x": 51.6,
+     "r": 7.6
+    },
+    "points_outside": 0,
+    "ok": true
+   },
+   "ARM_rebro": {
+    "role": "arm",
+    "wall_out": 3.5,
+    "req_out": 1.2,
+    "margin_out": 2.3,
+    "at_out": {
+     "x": 51.6,
+     "r": 5.3,
+     "az": 135.0,
+     "local": [
+      -8.86,
+      -3.94,
+      -11.71
+     ]
+    },
+    "wall_in": 0.367,
+    "req_in": 0.0,
+    "margin_in": 0.367,
+    "at_in": {
+     "x": 51.6,
+     "r": 7.0
+    },
+    "points_outside": 0,
+    "ok": true
+   }
+  },
+  "pairs": {
+   "PLG_kruzok | M4_DIN6912_M4x16": {
+    "min": 0.3,
+    "at_xr": [
+     48.54,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | DRV_unasac": {
+    "min": 6.152,
+    "at_xr": [
+     51.3,
+     2.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | BRG_6700_vonk": {
+    "min": 2.4,
+    "at_xr": [
+     51.3,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_naboj": {
+    "min": 0.424,
+    "at_xr": [
+     51.3,
+     6.7
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_kruzok | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     51.3,
+     5.3
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | DRV_unasac": {
+    "min": 0.35,
+    "at_xr": [
+     57.7,
+     3.55
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | BRG_6700_vonk": {
+    "min": 0.8,
+    "at_xr": [
+     57.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_naboj": {
+    "min": 2.0,
+    "at_xr": [
+     53.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_sedlo | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     53.4,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | M4_DIN6912_M4x16": {
+    "min": 3.0,
+    "at_xr": [
+     51.3,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | DRV_unasac": {
+    "min": 4.3,
+    "at_xr": [
+     53.4,
+     6.66
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | BRG_6700_vonk": {
+    "min": 0.3,
+    "at_xr": [
+     53.4,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_naboj": {
+    "min": 0.3,
+    "at_xr": [
+     53.4,
+     6.7
+    ],
+    "kind": "2D profile"
+   },
+   "PLG_doraz | ARM_rebro": {
+    "min": 0.509,
+    "at_swing": 130.0,
+    "kind": "3D working range"
+   },
+   "BRG_6700_vnut | M4_DIN6912_M4x16": {
+    "min": 1.5,
+    "at_xr": [
+     56.5,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | DRV_unasac": {
+    "min": 0.35,
+    "at_xr": [
+     57.7,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_naboj": {
+    "min": 1.2,
+    "at_xr": [
+     53.7,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "BRG_6700_vnut | ARM_rebro": {
+    "min": 0.3,
+    "at_xr": [
+     53.7,
+     5.8
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | M4_DIN6912_M4x16": {
+    "min": 0.886,
+    "at_xr": [
+     55.65,
+     3.75
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | DRV_unasac": {
+    "min": 2.4,
+    "at_xr": [
+     55.65,
+     3.75
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | BRG_6700_vonk": {
+    "min": 0.8,
+    "at_xr": [
+     55.65,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_naboj": {
+    "min": 2.03,
+    "at_xr": [
+     54.05,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "ORING_7x10x1p5 | ARM_rebro": {
+    "min": 0.716,
+    "at_xr": [
+     54.05,
+     5.0
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | BRG_6700_vonk": {
+    "min": 2.3,
+    "at_xr": [
+     56.5,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_naboj": {
+    "min": 4.0,
+    "at_xr": [
+     56.5,
+     3.5
+    ],
+    "kind": "2D profile"
+   },
+   "M4_DIN6912_M4x16 | ARM_rebro": {
+    "min": 3.3,
+    "at_xr": [
+     51.6,
+     2.0
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | ARM_naboj": {
+    "min": 0.304,
+    "at_xr": [
+     57.7,
+     7.45
+    ],
+    "kind": "2D profile"
+   },
+   "DRV_unasac | ARM_rebro": {
+    "min": 4.3,
+    "at_xr": [
+     57.7,
+     6.65
+    ],
+    "kind": "2D profile"
+   }
+  },
+  "stop": {
+   "gap_at_m45": 0.554,
+   "gap_at_130": 0.509,
+   "gap_at_stop_m51": 0.0,
+   "gap_at_stop_135p5": 0.0,
+   "ok": true
+  },
+  "fits": true,
+  "governing": {
+   "margin": -0.0,
+   "where": "pair PLG_kruzok | ARM_rebro"
+  },
+  "min_wall_outer": {
+   "margin": 1.024,
+   "part": "DRV_unasac",
+   "wall": 2.524,
+   "at": {
+    "x": 60.45,
+    "r": 9.9,
+    "az": 6.9,
+    "local": [
+     -0.58,
+     9.75,
+     -15.36
+    ]
+   }
+  },
+  "min_wall_inner": {
+   "margin": 0.157,
+   "part": "ARM_naboj",
+   "wall": 0.157
+  },
+  "min_sliding": {
+   "clearance": 0.3,
+   "margin": 0.0,
+   "pair": "BRG_6700_vnut | ARM_rebro"
+  },
+  "time_s": 6.1
+ }
+]

@@ -1,0 +1,3164 @@
+{
+ "J2": {
+  "B1": {
+   "name": "J2 \u2013 disk zvonka",
+   "arm": "B1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 143.6,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_cap_back_min_x": 62.61,
+   "D_cap_back_vs_C2_disc_back": 0.66,
+   "D_cap_outer_max_x": 67.869,
+   "C_sweep_all_static": {
+    "rest": 3.724,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 1.345,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.24,
+      3.0,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 270.0
+    },
+    "at_135": 1.345,
+    "at_140_5": 1.317
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.724,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 1.345,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.24,
+      3.0,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 270.0
+    },
+    "at_135": 1.345,
+    "at_140_5": 1.317
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.14,
+     "length": 4.55
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.64,
+     "length": 6.53
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.2,
+     "length": 1.96
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.0,
+     "length": 6.67
+    }
+   }
+  },
+  "R": {
+   "name": "J2 \u2013 disk zvonka",
+   "arm": "R",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 148.6,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_cap_back_min_x": 64.585,
+   "D_cap_back_vs_C2_disc_back": 2.635,
+   "D_cap_outer_max_x": 70.338,
+   "C_sweep_all_static": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.272,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      48.78,
+      7.26,
+      -30.33
+     ],
+     "r": 14.0,
+     "az": 287.7
+    },
+    "at_135": 1.272,
+    "at_140_5": 1.089
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.272,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      48.78,
+      7.26,
+      -30.33
+     ],
+     "r": 14.0,
+     "az": 287.7
+    },
+    "at_135": 1.272,
+    "at_140_5": 1.089
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.58,
+     "length": 4.99
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.6,
+     "length": 6.49
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.18,
+     "length": 1.94
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.44,
+     "length": 7.11
+    }
+   }
+  },
+  "N1": {
+   "name": "J2 \u2013 disk zvonka",
+   "arm": "N1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 148.4,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_cap_back_min_x": 64.557,
+   "D_cap_back_vs_C2_disc_back": 2.607,
+   "D_cap_outer_max_x": 70.487,
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.82,
+     "length": 5.23
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.96,
+     "length": 6.85
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.26,
+     "length": 2.02
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.7,
+     "length": 7.37
+    }
+   }
+  },
+  "N2": {
+   "name": "J2 \u2013 disk zvonka",
+   "arm": "N2",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 147.9,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_cap_back_min_x": 63.721,
+   "D_cap_back_vs_C2_disc_back": 1.771,
+   "D_cap_outer_max_x": 70.186,
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 51.12,
+     "length": 5.53
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.92,
+     "length": 6.81
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.22,
+     "length": 1.98
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.98,
+     "length": 7.65
+    }
+   }
+  },
+  "N3": {
+   "name": "J2 \u2013 disk zvonka",
+   "arm": "N3",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 146.8,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_cap_back_min_x": 64.899,
+   "D_cap_back_vs_C2_disc_back": 2.949,
+   "D_cap_outer_max_x": 70.531,
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.6,
+     "length": 5.01
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 49.1,
+     "length": 6.99
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.14,
+     "length": 1.9
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.48,
+     "length": 7.15
+    }
+   }
+  },
+  "N4": {
+   "name": "J2 \u2013 disk zvonka",
+   "arm": "N4",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 147.0,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_cap_back_min_x": 65.028,
+   "D_cap_back_vs_C2_disc_back": 3.078,
+   "D_cap_outer_max_x": 70.188,
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.34,
+     "length": 4.75
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.58,
+     "length": 6.47
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.32,
+     "length": 2.08
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.18,
+     "length": 6.85
+    }
+   }
+  }
+ },
+ "J3": {
+  "B1": {
+   "name": "J3 \u2013 sveteln\u00fd kr\u00fa\u017eok",
+   "arm": "B1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 143.6,
+   "B_arm_vs_PLG_svetlovod_J3": {
+    "min": 1.463,
+    "at": {
+     "xyz": [
+      48.97,
+      8.0,
+      -7.73
+     ],
+     "r": 10.53,
+     "az": 61.7
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_PLG_svetlovod_J3_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 5.152,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 5.641,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vonk",
+     "role": "arm",
+     "dist": 7.044,
+     "ok": true
+    }
+   ],
+   "C_sweep_all_static": {
+    "rest": 3.724,
+    "rest_part": "PLG_svetlovod_J3",
+    "rest_at": {
+     "xyz": [
+      45.45,
+      -3.91,
+      -8.7
+     ],
+     "r": 10.8,
+     "az": 129.8
+    },
+    "min_m45_135": 1.345,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.24,
+      3.0,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 270.0
+    },
+    "at_135": 1.345,
+    "at_140_5": 1.317
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.724,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 1.345,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.24,
+      3.0,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 270.0
+    },
+    "at_135": 1.345,
+    "at_140_5": 1.317
+   },
+   "E_visible_at_r": 12.4,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 52.38,
+     "length": 6.79
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 50.18,
+     "length": 8.07
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.7,
+     "length": 3.46
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 52.1,
+     "length": 8.77
+    }
+   }
+  },
+  "R": {
+   "name": "J3 \u2013 sveteln\u00fd kr\u00fa\u017eok",
+   "arm": "R",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 148.6,
+   "B_arm_vs_PLG_svetlovod_J3": {
+    "min": 1.091,
+    "at": {
+     "xyz": [
+      48.67,
+      3.67,
+      -6.17
+     ],
+     "r": 10.85,
+     "az": 86.4
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_PLG_svetlovod_J3_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 5.152,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 5.641,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vonk",
+     "role": "arm",
+     "dist": 7.044,
+     "ok": true
+    }
+   ],
+   "C_sweep_all_static": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.046,
+    "min_angle": 133.0,
+    "min_part": "PLG_svetlovod_J3",
+    "min_at": {
+     "xyz": [
+      47.6,
+      10.52,
+      -24.75
+     ],
+     "r": 10.8,
+     "az": 314.1
+    },
+    "at_135": 1.047,
+    "at_140_5": 1.047
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.272,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      48.78,
+      7.26,
+      -30.33
+     ],
+     "r": 14.0,
+     "az": 287.7
+    },
+    "at_135": 1.272,
+    "at_140_5": 1.089
+   },
+   "E_visible_at_r": 12.4,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 55.1,
+     "length": 9.51
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 49.1,
+     "length": 6.99
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.68,
+     "length": 3.44
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 54.96,
+     "length": 11.63
+    }
+   }
+  },
+  "N1": {
+   "name": "J3 \u2013 sveteln\u00fd kr\u00fa\u017eok",
+   "arm": "N1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 148.4,
+   "B_arm_vs_PLG_svetlovod_J3": {
+    "min": 1.473,
+    "at": {
+     "xyz": [
+      49.05,
+      3.6,
+      -6.18
+     ],
+     "r": 10.83,
+     "az": 86.8
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_PLG_svetlovod_J3_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 5.152,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 5.641,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vonk",
+     "role": "arm",
+     "dist": 7.044,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 12.4,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 55.8,
+     "length": 10.21
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 49.44,
+     "length": 7.33
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.7,
+     "length": 3.46
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 55.92,
+     "length": 12.59
+    }
+   }
+  },
+  "N2": {
+   "name": "J3 \u2013 sveteln\u00fd kr\u00fa\u017eok",
+   "arm": "N2",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 147.9,
+   "B_arm_vs_PLG_svetlovod_J3": {
+    "min": 1.994,
+    "at": {
+     "xyz": [
+      49.48,
+      3.58,
+      -6.61
+     ],
+     "r": 10.4,
+     "az": 86.8
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_PLG_svetlovod_J3_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 5.152,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 5.641,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vonk",
+     "role": "arm",
+     "dist": 7.044,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 12.4,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": NaN,
+     "length": NaN
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 50.34,
+     "length": 8.23
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.7,
+     "length": 3.46
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": NaN,
+     "length": NaN
+    }
+   }
+  },
+  "N3": {
+   "name": "J3 \u2013 sveteln\u00fd kr\u00fa\u017eok",
+   "arm": "N3",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 146.8,
+   "B_arm_vs_PLG_svetlovod_J3": {
+    "min": 2.337,
+    "at": {
+     "xyz": [
+      49.8,
+      3.63,
+      -6.76
+     ],
+     "r": 10.26,
+     "az": 86.5
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_PLG_svetlovod_J3_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 5.152,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 5.641,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vonk",
+     "role": "arm",
+     "dist": 7.044,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 12.4,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 54.94,
+     "length": 9.35
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 50.76,
+     "length": 8.65
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.74,
+     "length": 3.5
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 54.76,
+     "length": 11.43
+    }
+   }
+  },
+  "N4": {
+   "name": "J3 \u2013 sveteln\u00fd kr\u00fa\u017eok",
+   "arm": "N4",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 147.0,
+   "B_arm_vs_PLG_svetlovod_J3": {
+    "min": 1.621,
+    "at": {
+     "xyz": [
+      49.12,
+      5.9,
+      -6.92
+     ],
+     "r": 10.49,
+     "az": 73.9
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_PLG_svetlovod_J3_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 5.152,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 5.641,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vonk",
+     "role": "arm",
+     "dist": 7.044,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 12.4,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 54.24,
+     "length": 8.65
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 50.06,
+     "length": 7.95
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.86,
+     "length": 3.62
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 53.92,
+     "length": 10.59
+    }
+   }
+  }
+ },
+ "J4": {
+  "B1": {
+   "name": "J4 \u2013 \u010dierny vrch ruky (p\u00e1nt)",
+   "arm": "B1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 11.1,
+   "robot_width": 143.6,
+   "A_ARM_golier_J4": {
+    "T_bok_L": {
+     "min": 2.996,
+     "at": {
+      "xyz": [
+       49.17,
+       1.38,
+       -30.9
+      ],
+      "r": 14.0,
+      "az": 263.3
+     }
+    },
+    "PLG_zatka_J4": {
+     "min": 0.88,
+     "at": {
+      "xyz": [
+       46.98,
+       1.56,
+       -23.36
+      ],
+      "r": 6.52,
+      "az": 257.2
+     }
+    },
+    "PLG_skrutky": {
+     "min": 0.97,
+     "at": {
+      "xyz": [
+       45.43,
+       10.7,
+       -19.65
+      ],
+      "r": 8.15,
+      "az": 341.0
+     }
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_ARM_golier_J4_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.9,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "C_sweep_all_static": {
+    "rest": 3.724,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 1.345,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.24,
+      3.0,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 270.0
+    },
+    "at_135": 1.345,
+    "at_140_5": 1.317
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.724,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 1.345,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.24,
+      3.0,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 270.0
+    },
+    "at_135": 1.345,
+    "at_140_5": 1.317
+   },
+   "E_visible_at_r": 11.0,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 51.54,
+     "length": 5.95
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 49.32,
+     "length": 7.21
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.34,
+     "length": 3.1
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 51.3,
+     "length": 7.97
+    }
+   }
+  },
+  "R": {
+   "name": "J4 \u2013 \u010dierny vrch ruky (p\u00e1nt)",
+   "arm": "R",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 11.1,
+   "robot_width": 148.6,
+   "A_ARM_golier_J4": {
+    "T_bok_L": {
+     "min": 2.996,
+     "at": {
+      "xyz": [
+       49.17,
+       1.38,
+       -30.9
+      ],
+      "r": 14.0,
+      "az": 263.3
+     }
+    },
+    "PLG_zatka_J4": {
+     "min": 0.88,
+     "at": {
+      "xyz": [
+       46.98,
+       1.56,
+       -23.36
+      ],
+      "r": 6.52,
+      "az": 257.2
+     }
+    },
+    "PLG_skrutky": {
+     "min": 0.97,
+     "at": {
+      "xyz": [
+       45.43,
+       10.7,
+       -19.65
+      ],
+      "r": 8.15,
+      "az": 341.0
+     }
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_ARM_golier_J4_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.9,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "C_sweep_all_static": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.272,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      48.78,
+      7.26,
+      -30.33
+     ],
+     "r": 14.0,
+     "az": 287.7
+    },
+    "at_135": 1.272,
+    "at_140_5": 1.089
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.272,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      48.78,
+      7.26,
+      -30.33
+     ],
+     "r": 14.0,
+     "az": 287.7
+    },
+    "at_135": 1.272,
+    "at_140_5": 1.089
+   },
+   "E_visible_at_r": 11.0,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 53.22,
+     "length": 7.63
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.7,
+     "length": 6.59
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.32,
+     "length": 3.08
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 53.04,
+     "length": 9.71
+    }
+   }
+  },
+  "N1": {
+   "name": "J4 \u2013 \u010dierny vrch ruky (p\u00e1nt)",
+   "arm": "N1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 11.1,
+   "robot_width": 148.4,
+   "A_ARM_golier_J4": {
+    "T_bok_L": {
+     "min": 2.996,
+     "at": {
+      "xyz": [
+       49.17,
+       1.38,
+       -30.9
+      ],
+      "r": 14.0,
+      "az": 263.3
+     }
+    },
+    "PLG_zatka_J4": {
+     "min": 0.88,
+     "at": {
+      "xyz": [
+       46.98,
+       1.56,
+       -23.36
+      ],
+      "r": 6.52,
+      "az": 257.2
+     }
+    },
+    "PLG_skrutky": {
+     "min": 0.97,
+     "at": {
+      "xyz": [
+       45.43,
+       10.7,
+       -19.65
+      ],
+      "r": 8.15,
+      "az": 341.0
+     }
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_ARM_golier_J4_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.9,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 11.0,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 53.66,
+     "length": 8.07
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 49.1,
+     "length": 6.99
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.36,
+     "length": 3.12
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 53.58,
+     "length": 10.25
+    }
+   }
+  },
+  "N2": {
+   "name": "J4 \u2013 \u010dierny vrch ruky (p\u00e1nt)",
+   "arm": "N2",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 11.1,
+   "robot_width": 147.9,
+   "A_ARM_golier_J4": {
+    "T_bok_L": {
+     "min": 2.996,
+     "at": {
+      "xyz": [
+       49.17,
+       1.38,
+       -30.9
+      ],
+      "r": 14.0,
+      "az": 263.3
+     }
+    },
+    "PLG_zatka_J4": {
+     "min": 0.88,
+     "at": {
+      "xyz": [
+       46.98,
+       1.56,
+       -23.36
+      ],
+      "r": 6.52,
+      "az": 257.2
+     }
+    },
+    "PLG_skrutky": {
+     "min": 0.97,
+     "at": {
+      "xyz": [
+       45.43,
+       10.7,
+       -19.65
+      ],
+      "r": 8.15,
+      "az": 341.0
+     }
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_ARM_golier_J4_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.9,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 11.0,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 54.98,
+     "length": 9.39
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 49.7,
+     "length": 7.59
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.36,
+     "length": 3.12
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 54.78,
+     "length": 11.45
+    }
+   }
+  },
+  "N3": {
+   "name": "J4 \u2013 \u010dierny vrch ruky (p\u00e1nt)",
+   "arm": "N3",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 11.1,
+   "robot_width": 146.8,
+   "A_ARM_golier_J4": {
+    "T_bok_L": {
+     "min": 2.996,
+     "at": {
+      "xyz": [
+       49.17,
+       1.38,
+       -30.9
+      ],
+      "r": 14.0,
+      "az": 263.3
+     }
+    },
+    "PLG_zatka_J4": {
+     "min": 0.88,
+     "at": {
+      "xyz": [
+       46.98,
+       1.56,
+       -23.36
+      ],
+      "r": 6.52,
+      "az": 257.2
+     }
+    },
+    "PLG_skrutky": {
+     "min": 0.97,
+     "at": {
+      "xyz": [
+       45.43,
+       10.7,
+       -19.65
+      ],
+      "r": 8.15,
+      "az": 341.0
+     }
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_ARM_golier_J4_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.9,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 11.0,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 53.28,
+     "length": 7.69
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 50.08,
+     "length": 7.97
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.36,
+     "length": 3.12
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 53.1,
+     "length": 9.77
+    }
+   }
+  },
+  "N4": {
+   "name": "J4 \u2013 \u010dierny vrch ruky (p\u00e1nt)",
+   "arm": "N4",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 11.1,
+   "robot_width": 147.0,
+   "A_ARM_golier_J4": {
+    "T_bok_L": {
+     "min": 2.996,
+     "at": {
+      "xyz": [
+       49.17,
+       1.38,
+       -30.9
+      ],
+      "r": 14.0,
+      "az": 263.3
+     }
+    },
+    "PLG_zatka_J4": {
+     "min": 0.88,
+     "at": {
+      "xyz": [
+       46.98,
+       1.56,
+       -23.36
+      ],
+      "r": 6.52,
+      "az": 257.2
+     }
+    },
+    "PLG_skrutky": {
+     "min": 0.97,
+     "at": {
+      "xyz": [
+       45.43,
+       10.7,
+       -19.65
+      ],
+      "r": 8.15,
+      "az": 341.0
+     }
+    }
+   },
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "D_ARM_golier_J4_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.9,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 11.0,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 52.58,
+     "length": 6.99
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 49.34,
+     "length": 7.23
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 52.48,
+     "length": 3.24
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 52.3,
+     "length": 8.97
+    }
+   }
+  }
+ },
+ "J5": {
+  "B1": {
+   "name": "J5 \u2013 skryt\u00fd k\u013ab",
+   "arm": "B1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 143.6,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "C_sweep_all_static": {
+    "rest": 3.724,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 1.092,
+    "min_angle": 135.0,
+    "min_part": "PLG_zatka_J5",
+    "min_at": {
+     "xyz": [
+      47.87,
+      4.17,
+      -27.14
+     ],
+     "r": 10.21,
+     "az": 276.6
+    },
+    "at_135": 1.092,
+    "at_140_5": 1.0
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.724,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 1.345,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.24,
+      3.0,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 270.0
+    },
+    "at_135": 1.345,
+    "at_140_5": 1.317
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.14,
+     "length": 4.55
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.64,
+     "length": 6.53
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.2,
+     "length": 1.96
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.0,
+     "length": 6.67
+    }
+   }
+  },
+  "R": {
+   "name": "J5 \u2013 skryt\u00fd k\u013ab",
+   "arm": "R",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 148.6,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "C_sweep_all_static": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.234,
+    "min_angle": 135.0,
+    "min_part": "PLG_zatka_J5",
+    "min_at": {
+     "xyz": [
+      47.61,
+      6.58,
+      -26.84
+     ],
+     "r": 10.47,
+     "az": 290.0
+    },
+    "at_135": 1.234,
+    "at_140_5": 1.089
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.272,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      48.78,
+      7.26,
+      -30.33
+     ],
+     "r": 14.0,
+     "az": 287.7
+    },
+    "at_135": 1.272,
+    "at_140_5": 1.089
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.58,
+     "length": 4.99
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.6,
+     "length": 6.49
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.18,
+     "length": 1.94
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.44,
+     "length": 7.11
+    }
+   }
+  },
+  "N1": {
+   "name": "J5 \u2013 skryt\u00fd k\u013ab",
+   "arm": "N1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 148.4,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.82,
+     "length": 5.23
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.96,
+     "length": 6.85
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.26,
+     "length": 2.02
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.7,
+     "length": 7.37
+    }
+   }
+  },
+  "N2": {
+   "name": "J5 \u2013 skryt\u00fd k\u013ab",
+   "arm": "N2",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 147.9,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 51.12,
+     "length": 5.53
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.92,
+     "length": 6.81
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.22,
+     "length": 1.98
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.98,
+     "length": 7.65
+    }
+   }
+  },
+  "N3": {
+   "name": "J5 \u2013 skryt\u00fd k\u013ab",
+   "arm": "N3",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 146.8,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.6,
+     "length": 5.01
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 49.1,
+     "length": 6.99
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.14,
+     "length": 1.9
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.48,
+     "length": 7.15
+    }
+   }
+  },
+  "N4": {
+   "name": "J5 \u2013 skryt\u00fd k\u013ab",
+   "arm": "N4",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 147.0,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.34,
+     "length": 4.75
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.58,
+     "length": 6.47
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.32,
+     "length": 2.08
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.18,
+     "length": 6.85
+    }
+   }
+  }
+ },
+ "K0": {
+  "B1": {
+   "name": "K0 \u2013 dnes: kr\u00fa\u017eok D13",
+   "arm": "B1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 143.6,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "C_sweep_all_static": {
+    "rest": 3.724,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 1.345,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.24,
+      3.0,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 270.0
+    },
+    "at_135": 1.345,
+    "at_140_5": 1.317
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.724,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 1.345,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.24,
+      3.0,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 270.0
+    },
+    "at_135": 1.345,
+    "at_140_5": 1.317
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.14,
+     "length": 4.55
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.64,
+     "length": 6.53
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.2,
+     "length": 1.96
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.0,
+     "length": 6.67
+    }
+   }
+  },
+  "R": {
+   "name": "K0 \u2013 dnes: kr\u00fa\u017eok D13",
+   "arm": "R",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 148.6,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "C_sweep_all_static": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.272,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      48.78,
+      7.26,
+      -30.33
+     ],
+     "r": 14.0,
+     "az": 287.7
+    },
+    "at_135": 1.272,
+    "at_140_5": 1.089
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 3.703,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 1.272,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      48.78,
+      7.26,
+      -30.33
+     ],
+     "r": 14.0,
+     "az": 287.7
+    },
+    "at_135": 1.272,
+    "at_140_5": 1.089
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.58,
+     "length": 4.99
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.6,
+     "length": 6.49
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.18,
+     "length": 1.94
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.44,
+     "length": 7.11
+    }
+   }
+  },
+  "N1": {
+   "name": "K0 \u2013 dnes: kr\u00fa\u017eok D13",
+   "arm": "N1",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 148.4,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.82,
+     "length": 5.23
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.96,
+     "length": 6.85
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.26,
+     "length": 2.02
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.7,
+     "length": 7.37
+    }
+   }
+  },
+  "N2": {
+   "name": "K0 \u2013 dnes: kr\u00fa\u017eok D13",
+   "arm": "N2",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 147.9,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 51.12,
+     "length": 5.53
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.92,
+     "length": 6.81
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.22,
+     "length": 1.98
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.98,
+     "length": 7.65
+    }
+   }
+  },
+  "N3": {
+   "name": "K0 \u2013 dnes: kr\u00fa\u017eok D13",
+   "arm": "N3",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 146.8,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.6,
+     "length": 5.01
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 49.1,
+     "length": 6.99
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.14,
+     "length": 1.9
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.48,
+     "length": 7.15
+    }
+   }
+  },
+  "N4": {
+   "name": "K0 \u2013 dnes: kr\u00fa\u017eok D13",
+   "arm": "N4",
+   "dx": -1.0,
+   "shift": 0.0,
+   "arm_hole_r": 7.0,
+   "robot_width": 147.0,
+   "D_C2_shift": 0.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 40.5,
+    "tip_ok": true
+   },
+   "E_visible_at_r": 6.5,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 50.34,
+     "length": 4.75
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 48.58,
+     "length": 6.47
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 51.32,
+     "length": 2.08
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 50.18,
+     "length": 6.85
+    }
+   }
+  }
+ },
+ "J1": {
+  "B1": {
+   "name": "J1 \u2013 p\u00f4vodn\u00fd k\u013ab R08",
+   "arm": "B1",
+   "dx": 2.0,
+   "shift": 3.0,
+   "arm_hole_r": 13.6,
+   "robot_width": 149.6,
+   "A_ARM_kryt04_J1": {
+    "T_bok_L": {
+     "min": 1.08,
+     "at": {
+      "xyz": [
+       49.26,
+       1.49,
+       -30.92
+      ],
+      "r": 14.0,
+      "az": 263.8
+     }
+    },
+    "PLG_zatka_J1": {
+     "min": 0.9,
+     "at": {
+      "xyz": [
+       52.5,
+       1.55,
+       -23.34
+      ],
+      "r": 6.5,
+      "az": 257.1
+     }
+    },
+    "PLG_skrutky": {
+     "min": 2.484,
+     "at": {
+      "xyz": [
+       46.42,
+       -5.91,
+       -20.03
+      ],
+      "r": 9.41,
+      "az": 198.8
+     }
+    }
+   },
+   "B_arm_vs_PLG_zatka_J1": {
+    "min": 5.717,
+    "at": {
+     "xyz": [
+      53.62,
+      -5.18,
+      -6.13
+     ],
+     "r": 13.61,
+     "az": 127.0
+    }
+   },
+   "D_C2_shift": 3.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 43.5,
+    "tip_ok": false
+   },
+   "D_PLG_zatka_J1_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 7.721,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 8.049,
+     "ok": true
+    },
+    {
+     "part": "M4_DIN6912_M4x16",
+     "role": "drive",
+     "dist": 9.4,
+     "ok": true
+    }
+   ],
+   "D_ARM_kryt04_J1_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.997,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "C_sweep_all_static": {
+    "rest": 4.122,
+    "rest_part": "PLG_zatka_J1",
+    "rest_at": {
+     "xyz": [
+      47.99,
+      8.48,
+      -6.77
+     ],
+     "r": 11.61,
+     "az": 61.8
+    },
+    "min_m45_135": 3.923,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.22,
+      3.32,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 271.3
+    },
+    "at_135": 3.923,
+    "at_140_5": 3.879
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 6.628,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.06,
+      -30.86
+     ],
+     "r": 14.0,
+     "az": 262.0
+    },
+    "min_m45_135": 3.923,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      49.22,
+      3.32,
+      -31.0
+     ],
+     "r": 14.0,
+     "az": 271.3
+    },
+    "at_135": 3.923,
+    "at_140_5": 3.879
+   },
+   "E_visible_at_r": 13.2,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 56.04,
+     "length": 10.45
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 53.8,
+     "length": 11.69
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 55.92,
+     "length": 6.68
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 55.74,
+     "length": 12.41
+    }
+   }
+  },
+  "R": {
+   "name": "J1 \u2013 p\u00f4vodn\u00fd k\u013ab R08",
+   "arm": "R",
+   "dx": 2.0,
+   "shift": 3.0,
+   "arm_hole_r": 13.6,
+   "robot_width": 154.6,
+   "A_ARM_kryt04_J1": {
+    "T_bok_L": {
+     "min": 1.08,
+     "at": {
+      "xyz": [
+       49.26,
+       1.49,
+       -30.92
+      ],
+      "r": 14.0,
+      "az": 263.8
+     }
+    },
+    "PLG_zatka_J1": {
+     "min": 0.9,
+     "at": {
+      "xyz": [
+       52.5,
+       1.55,
+       -23.34
+      ],
+      "r": 6.5,
+      "az": 257.1
+     }
+    },
+    "PLG_skrutky": {
+     "min": 2.484,
+     "at": {
+      "xyz": [
+       46.42,
+       -5.91,
+       -20.03
+      ],
+      "r": 9.41,
+      "az": 198.8
+     }
+    }
+   },
+   "B_arm_vs_PLG_zatka_J1": {
+    "min": 4.772,
+    "at": {
+     "xyz": [
+      52.66,
+      4.39,
+      -3.47
+     ],
+     "r": 13.6,
+     "az": 84.1
+    }
+   },
+   "D_C2_shift": 3.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 43.5,
+    "tip_ok": false
+   },
+   "D_PLG_zatka_J1_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 7.721,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 8.049,
+     "ok": true
+    },
+    {
+     "part": "M4_DIN6912_M4x16",
+     "role": "drive",
+     "dist": 9.4,
+     "ok": true
+    }
+   ],
+   "D_ARM_kryt04_J1_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.997,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "C_sweep_all_static": {
+    "rest": 3.755,
+    "rest_part": "PLG_zatka_J1",
+    "rest_at": {
+     "xyz": [
+      48.0,
+      3.7,
+      -5.37
+     ],
+     "r": 11.65,
+     "az": 86.6
+    },
+    "min_m45_135": 3.755,
+    "min_angle": 99.0,
+    "min_part": "PLG_zatka_J1",
+    "min_at": {
+     "xyz": [
+      48.0,
+      14.36,
+      -19.6
+     ],
+     "r": 11.65,
+     "az": 347.1
+    },
+    "at_135": 3.755,
+    "at_140_5": 3.755
+   },
+   "C_sweep_white_T_bok_L": {
+    "rest": 6.606,
+    "rest_part": "T_bok_L",
+    "rest_at": {
+     "xyz": [
+      49.26,
+      1.7,
+      -30.94
+     ],
+     "r": 14.0,
+     "az": 264.7
+    },
+    "min_m45_135": 3.946,
+    "min_angle": 135.0,
+    "min_part": "T_bok_L",
+    "min_at": {
+     "xyz": [
+      48.85,
+      6.83,
+      -30.47
+     ],
+     "r": 14.0,
+     "az": 285.9
+    },
+    "at_135": 3.946,
+    "at_140_5": 3.765
+   },
+   "E_visible_at_r": 13.2,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 60.42,
+     "length": 14.83
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 52.44,
+     "length": 10.33
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 55.9,
+     "length": 6.66
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 60.66,
+     "length": 17.33
+    }
+   }
+  },
+  "N1": {
+   "name": "J1 \u2013 p\u00f4vodn\u00fd k\u013ab R08",
+   "arm": "N1",
+   "dx": 2.0,
+   "shift": 3.0,
+   "arm_hole_r": 13.6,
+   "robot_width": 154.4,
+   "A_ARM_kryt04_J1": {
+    "T_bok_L": {
+     "min": 1.08,
+     "at": {
+      "xyz": [
+       49.26,
+       1.49,
+       -30.92
+      ],
+      "r": 14.0,
+      "az": 263.8
+     }
+    },
+    "PLG_zatka_J1": {
+     "min": 0.9,
+     "at": {
+      "xyz": [
+       52.5,
+       1.55,
+       -23.34
+      ],
+      "r": 6.5,
+      "az": 257.1
+     }
+    },
+    "PLG_skrutky": {
+     "min": 2.484,
+     "at": {
+      "xyz": [
+       46.42,
+       -5.91,
+       -20.03
+      ],
+      "r": 9.41,
+      "az": 198.8
+     }
+    }
+   },
+   "B_arm_vs_PLG_zatka_J1": {
+    "min": 5.094,
+    "at": {
+     "xyz": [
+      52.99,
+      4.22,
+      -3.45
+     ],
+     "r": 13.6,
+     "az": 84.9
+    }
+   },
+   "D_C2_shift": 3.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 43.5,
+    "tip_ok": false
+   },
+   "D_PLG_zatka_J1_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 7.721,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 8.049,
+     "ok": true
+    },
+    {
+     "part": "M4_DIN6912_M4x16",
+     "role": "drive",
+     "dist": 9.4,
+     "ok": true
+    }
+   ],
+   "D_ARM_kryt04_J1_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.997,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 13.2,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": NaN,
+     "length": NaN
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 52.78,
+     "length": 10.67
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 55.9,
+     "length": 6.66
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": NaN,
+     "length": NaN
+    }
+   }
+  },
+  "N2": {
+   "name": "J1 \u2013 p\u00f4vodn\u00fd k\u013ab R08",
+   "arm": "N2",
+   "dx": 2.0,
+   "shift": 3.0,
+   "arm_hole_r": 13.6,
+   "robot_width": 153.9,
+   "A_ARM_kryt04_J1": {
+    "T_bok_L": {
+     "min": 1.08,
+     "at": {
+      "xyz": [
+       49.26,
+       1.49,
+       -30.92
+      ],
+      "r": 14.0,
+      "az": 263.8
+     }
+    },
+    "PLG_zatka_J1": {
+     "min": 0.9,
+     "at": {
+      "xyz": [
+       52.5,
+       1.55,
+       -23.34
+      ],
+      "r": 6.5,
+      "az": 257.1
+     }
+    },
+    "PLG_skrutky": {
+     "min": 2.484,
+     "at": {
+      "xyz": [
+       46.42,
+       -5.91,
+       -20.03
+      ],
+      "r": 9.41,
+      "az": 198.8
+     }
+    }
+   },
+   "B_arm_vs_PLG_zatka_J1": {
+    "min": 6.232,
+    "at": {
+     "xyz": [
+      54.14,
+      3.73,
+      -3.41
+     ],
+     "r": 13.61,
+     "az": 86.9
+    }
+   },
+   "D_C2_shift": 3.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 43.5,
+    "tip_ok": false
+   },
+   "D_PLG_zatka_J1_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 7.721,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 8.049,
+     "ok": true
+    },
+    {
+     "part": "M4_DIN6912_M4x16",
+     "role": "drive",
+     "dist": 9.4,
+     "ok": true
+    }
+   ],
+   "D_ARM_kryt04_J1_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.997,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 13.2,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": NaN,
+     "length": NaN
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 53.86,
+     "length": 11.75
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 55.92,
+     "length": 6.68
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": NaN,
+     "length": NaN
+    }
+   }
+  },
+  "N3": {
+   "name": "J1 \u2013 p\u00f4vodn\u00fd k\u013ab R08",
+   "arm": "N3",
+   "dx": 2.0,
+   "shift": 3.0,
+   "arm_hole_r": 13.6,
+   "robot_width": 152.8,
+   "A_ARM_kryt04_J1": {
+    "T_bok_L": {
+     "min": 1.08,
+     "at": {
+      "xyz": [
+       49.26,
+       1.49,
+       -30.92
+      ],
+      "r": 14.0,
+      "az": 263.8
+     }
+    },
+    "PLG_zatka_J1": {
+     "min": 0.9,
+     "at": {
+      "xyz": [
+       52.5,
+       1.55,
+       -23.34
+      ],
+      "r": 6.5,
+      "az": 257.1
+     }
+    },
+    "PLG_skrutky": {
+     "min": 2.484,
+     "at": {
+      "xyz": [
+       46.42,
+       -5.91,
+       -20.03
+      ],
+      "r": 9.41,
+      "az": 198.8
+     }
+    }
+   },
+   "B_arm_vs_PLG_zatka_J1": {
+    "min": 6.656,
+    "at": {
+     "xyz": [
+      54.57,
+      4.08,
+      -3.44
+     ],
+     "r": 13.6,
+     "az": 85.4
+    }
+   },
+   "D_C2_shift": 3.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 43.5,
+    "tip_ok": false
+   },
+   "D_PLG_zatka_J1_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 7.721,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 8.049,
+     "ok": true
+    },
+    {
+     "part": "M4_DIN6912_M4x16",
+     "role": "drive",
+     "dist": 9.4,
+     "ok": true
+    }
+   ],
+   "D_ARM_kryt04_J1_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.997,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 13.2,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 59.44,
+     "length": 13.85
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 54.28,
+     "length": 12.17
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 55.98,
+     "length": 6.74
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 59.3,
+     "length": 15.97
+    }
+   }
+  },
+  "N4": {
+   "name": "J1 \u2013 p\u00f4vodn\u00fd k\u013ab R08",
+   "arm": "N4",
+   "dx": 2.0,
+   "shift": 3.0,
+   "arm_hole_r": 13.6,
+   "robot_width": 153.0,
+   "A_ARM_kryt04_J1": {
+    "T_bok_L": {
+     "min": 1.08,
+     "at": {
+      "xyz": [
+       49.26,
+       1.49,
+       -30.92
+      ],
+      "r": 14.0,
+      "az": 263.8
+     }
+    },
+    "PLG_zatka_J1": {
+     "min": 0.9,
+     "at": {
+      "xyz": [
+       52.5,
+       1.55,
+       -23.34
+      ],
+      "r": 6.5,
+      "az": 257.1
+     }
+    },
+    "PLG_skrutky": {
+     "min": 2.484,
+     "at": {
+      "xyz": [
+       46.42,
+       -5.91,
+       -20.03
+      ],
+      "r": 9.41,
+      "az": 198.8
+     }
+    }
+   },
+   "B_arm_vs_PLG_zatka_J1": {
+    "min": 6.0,
+    "at": {
+     "xyz": [
+      53.91,
+      0.73,
+      -3.59
+     ],
+     "r": 13.6,
+     "az": 99.6
+    }
+   },
+   "D_C2_shift": 3.0,
+   "D_C2_screw_tip": {
+    "std": "DIN 6912 M4x16 8.8",
+    "tip": 43.5,
+    "tip_ok": false
+   },
+   "D_PLG_zatka_J1_vs_C2": [
+    {
+     "part": "ARM_naboj",
+     "role": "arm",
+     "dist": 7.721,
+     "ok": true
+    },
+    {
+     "part": "ARM_rebro",
+     "role": "arm",
+     "dist": 8.049,
+     "ok": true
+    },
+    {
+     "part": "M4_DIN6912_M4x16",
+     "role": "drive",
+     "dist": 9.4,
+     "ok": true
+    }
+   ],
+   "D_ARM_kryt04_J1_vs_C2": [
+    {
+     "part": "PLG_kruzok",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "PLG_doraz",
+     "role": "static",
+     "dist": 0.7,
+     "ok": true
+    },
+    {
+     "part": "BRG_694_A1",
+     "role": "torso",
+     "dist": 1.997,
+     "ok": true
+    },
+    {
+     "part": "BRG_6700_vnut",
+     "role": "static",
+     "dist": 2.335,
+     "ok": true
+    }
+   ],
+   "E_visible_at_r": 13.2,
+   "E_visible": {
+    "vpredu": {
+     "torso_rim_x": 45.59,
+     "arm_face_x": 59.06,
+     "length": 13.47
+    },
+    "hore": {
+     "torso_rim_x": 42.11,
+     "arm_face_x": 53.62,
+     "length": 11.51
+    },
+    "dole": {
+     "torso_rim_x": 49.24,
+     "arm_face_x": 56.06,
+     "length": 6.82
+    },
+    "vzadu": {
+     "torso_rim_x": 43.33,
+     "arm_face_x": 58.68,
+     "length": 15.35
+    }
+   }
+  }
+ }
+}

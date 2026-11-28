@@ -1,0 +1,50 @@
+{
+ "J1": {
+  "mesh_vs_profile_max": 0.004,
+  "T_bok_L": {
+   "min": 1.08,
+   "at_x": 49.26,
+   "at_r": 14.0,
+   "az": 263.6,
+   "inside": 0
+  },
+  "PLG_zatka_J1": {
+   "min": 0.898,
+   "at_x": 52.44,
+   "at_r": 6.5,
+   "az": 282.9,
+   "inside": 0
+  },
+  "PLG_skrutky": {
+   "min": 2.484,
+   "at_x": 46.42,
+   "at_r": 10.04,
+   "az": 219.2,
+   "inside": 0
+  }
+ },
+ "J4": {
+  "mesh_vs_profile_max": 0.003,
+  "T_bok_L": {
+   "min": 2.996,
+   "at_x": 49.24,
+   "at_r": 14.0,
+   "az": 260.7,
+   "inside": 0
+  },
+  "PLG_zatka_J4": {
+   "min": 0.678,
+   "at_x": 46.81,
+   "at_r": 6.72,
+   "az": 264.0,
+   "inside": 0
+  },
+  "PLG_skrutky": {
+   "min": 0.97,
+   "at_x": 45.43,
+   "at_r": 9.85,
+   "az": 329.3,
+   "inside": 0
+  }
+ }
+}

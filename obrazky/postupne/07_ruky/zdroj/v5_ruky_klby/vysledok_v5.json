@@ -1,0 +1,571 @@
+{
+  "summary": "NOVA mini: rounder (not flat) arm proposals incl. originals, a compact stock-part joint stack, more distinctive shoulder-joint concepts, verified, big comparison images",
+  "agentCount": 7,
+  "logs": [
+    "ruky: P 23.02x33.56, B1 16.11x30.9, N1 18.4x26.9, N2 18.4x24.4, N3 19x27.6, N4 18.6x27.2; kĺby: J1, J2, J3, J4, J5; kompaktný kĺb: 16.9x24"
+  ],
+  "result": {
+    "shape": {
+      "module": "/tmp/claude-0/gapwf/fin/R5/tvar/variants_c.py",
+      "variants": [
+        {
+          "id": "P",
+          "name_sk": "P – pôvodná (T3)",
+          "idea_sk": "Pôvodná ruka podľa R02, schválená skôr. Plná a oblá, ale robot pôsobil široko.",
+          "thickness_max": 23.02,
+          "width_max": 33.56,
+          "ratio_t_w": 0.686,
+          "gap_rest": 3.702,
+          "gap_min_swing": 1.001,
+          "arm_dx": -1,
+          "robot_width": 155.34,
+          "params": "reference = R3 variants.py '0' (delegated; asserted identical section/rows/half rows/inside/tip/placement) | gap +140.5: 0.862 (below the 0.9 homing rule) | joint room: max coaxial disc r with 1.2 wall 15.25 | fit M1 FITS (ARM_naboj cover wall 1.36/1.2), M2b FITS (DRV 3.5/3.13)"
+        },
+        {
+          "id": "B1",
+          "name_sk": "B1 – squircle",
+          "idea_sk": "Tvoja posledná voľba. Moderná mäkká hrana, no spredu je ruka plochá ako doska.",
+          "thickness_max": 16.11,
+          "width_max": 30.9,
+          "ratio_t_w": 0.521,
+          "gap_rest": 3.724,
+          "gap_min_swing": 1.345,
+          "arm_dx": -1,
+          "robot_width": 143.61,
+          "params": "reference = R4 variants_b.py 'B1' (delegated; asserted identical) | gap +140.5: 1.317 | room r 14.0 | fit M1 NO (DRV -2.27, hub -3.5), M2b FITS (DRV wall out/in 2.20/2.43, req 1.5)"
+        },
+        {
+          "id": "N1",
+          "name_sk": "N1 – menší kamienok",
+          "idea_sk": "Pôvodný kamienok zmenšený na 80 %: ten istý charakter, oblý prierez, šev na obvode.",
+          "thickness_max": 18.4,
+          "width_max": 26.9,
+          "ratio_t_w": 0.684,
+          "gap_rest": 3.715,
+          "gap_min_swing": 1.773,
+          "arm_dx": -1,
+          "robot_width": 148.37,
+          "params": "W=('b',0.40,2.1,2.6,0.12,26.9) T=('b',0.34,2.3,2.7,0.24,18.4) FI 0.5 (cover/inner at joint 9.19/9.19) NI=NO=2.3 UTIP 0.86 XIN 0 | gap +140.5: 1.551 (min at 135) | room r 11.5 (r 9.5 fits x 53.95..64.25) | fit M1 NO: DRV_unasac wall -0.99 (req 1.5), ARM_naboj -3.39 (req 1.2); M2b NO: DRV disc r13 wall -0.12 (req 1.5), magnets 5x1 ~1.18-1.24 (req 1.5), M12 washer 0.97 (req 1.2)"
+        },
+        {
+          "id": "N2",
+          "name_sk": "N2 – oblý valček",
+          "idea_sk": "Najoblejší prierez (takmer elipsa), rovnomerné telo a guľaté konce ako tabletka.",
+          "thickness_max": 18.4,
+          "width_max": 24.4,
+          "ratio_t_w": 0.754,
+          "gap_rest": 3.718,
+          "gap_min_swing": 2.244,
+          "arm_dx": -1,
+          "robot_width": 147.87,
+          "params": "W=('f',0.30,3.2,2.0,3.6,2.0,0.16,24.4) T=('f',0.28,3.2,2.0,3.6,2.0,0.26,18.4) FI 0.5 (9.2/9.2) NI=NO=2.05 UTIP 0.85 XIN 0 | gap +140.5: 2.135 | room r 10.75 (tightest; r 9.5 fits x 55.05..63.1) | fit M1 NO: DRV -1.80, hub -3.5; M2b NO: DRV -0.84 (req 1.5), 2030 pts outside"
+        },
+        {
+          "id": "N3",
+          "name_sk": "N3 – vajíčko",
+          "idea_sk": "Vajíčko ako R02 / R11: plný oblý vrch pri kĺbe, štíhlejší koniec so špičkou.",
+          "thickness_max": 19,
+          "width_max": 27.6,
+          "ratio_t_w": 0.688,
+          "gap_rest": 3.706,
+          "gap_min_swing": 2.339,
+          "arm_dx": -0.9,
+          "robot_width": 146.83,
+          "params": "W=('f',0.30,2.5,2.0,2.5,2.0,0.30,27.6) T=('f',0.27,2.5,2.0,2.5,2.0,0.34,19.0) FI 0.52 (cover/inner at joint 9.12/9.88) NI=NO=2.15 UTIP 0.84 XIN +0.10 (shell 0.10 mm outward in local x, DXA stays -1.0 -> equivalent dx about -0.90) | gap +140.5: 2.262 | room r 12.5 (most; r 9.5 fits x 53.85..64.8) | fit M1 NO: DRV -0.54, hub -2.92; M2b NO but closest: DRV wall out/in 0.78/0.71 (req 1.5), no points outside"
+        },
+        {
+          "id": "N4",
+          "name_sk": "N4 – plný squircle",
+          "idea_sk": "Reč B1 (mäkký hranol, vrch ako oblúk okolo kĺbu), ale hrubšia a užšia – už nie plochá.",
+          "thickness_max": 18.6,
+          "width_max": 27.2,
+          "ratio_t_w": 0.684,
+          "gap_rest": 3.706,
+          "gap_min_swing": 1.593,
+          "arm_dx": -0.82,
+          "robot_width": 146.99,
+          "params": "W=('f',0.225,2.4,2.0,3.4,2.0,0.09,27.2) T=('f',0.21,2.9,2.0,2.8,2.0,0.26,18.6) FI 0.52 (cover/inner at joint 8.84/9.58) NI=(2.6,2.4,0.10,0.85) NO=(3.2,2.4,0.10,0.85) UTIP 0.85 XIN +0.18 (equivalent dx about -0.82) | gap +140.5: 1.512 | room r 12.25 (r 9.5 fits x 53.4..65.1) | fit M1 NO: DRV -0.10, hub -2.37; M2b NO: DRV wall out/in 0.58/0.56 (req 1.5), no points outside"
+        }
+      ],
+      "previews": [
+        "/tmp/claude-0/gapwf/fin/R5/img/out/v5_ruky_plnsie.png",
+        "/tmp/claude-0/gapwf/fin/R5/img/prev/final_front_lavaruka.png",
+        "/tmp/claude-0/gapwf/fin/R5/img/prev/final_r01.png",
+        "/tmp/claude-0/gapwf/fin/R5/img/prev/final_hero.png",
+        "/tmp/claude-0/gapwf/fin/R5/img/prev/final_ruka_samotna_1.png",
+        "/tmp/claude-0/gapwf/fin/R5/img/prev/final_ruka_samotna_2.png",
+        "/tmp/claude-0/gapwf/fin/R5/img/prev/prof_final.png",
+        "/tmp/claude-0/gapwf/fin/R5/img/work/r"
+      ],
+      "notes": "I picked four new arm shapes, N1–N4. All are thicker than B1 (18.4–19.0 vs 16.1) and narrower front-to-back (24.4–27.6 vs 30.9), so the section is round (ratio 0.68–0.75) instead of flat (B1 0.52). The variants_c.py self-test passes: P and B1 are delegated and assert identical to R3 '0' and R4 'B1'. My P and B1 gap numbers match the earlier runs (P 3.702 / 1.001 / 0.862, B1 3.724 / 1.345 / 1.317).\n\n**Gaps** (full chk_c.py run, same method as chk_b.py 'rec1'; numbers in tvar/out/chk_final.json and nums_c.json):\n- **At rest:** 3.71–3.72 for all four, so the 3.70 is kept.\n- **Over −45..+135:** minimum is N1 1.77, N2 2.24, N3 2.34, N4 1.59. The minimum always occurs at 135°, at the top inner-back of the arm (u about 0.04) facing the socket rim.\n- **At +140.5:** N1 1.55, N2 2.14, N3 2.26, N4 1.51. All are at least 0.9 and all are at or above B1's 1.32. P is 0.86.\n\n**Placement:**\n- Length 72, splay 12, swing 3 and the attachment are unchanged. DXA is −1.0 for all four.\n- The inner face on the centre line at u 0.41 (the point that faces the socket rim at rest) equals T3's inner face. N3 and N4 shift only the shell outward by XIN 0.10 / 0.18 mm in local x (equivalent dx about −0.90 / −0.82) to hold the 3.70 rest gap.\n- Robot width over the arms is N1 148.4, N2 147.9, N3 146.8, N4 147.0 (B1 143.6, P 155.3, base 146). The arms stick out 0.4–1.2 mm per side past the base; versus B1 that costs 3.2–4.8 mm.\n\n**fit.py:** I ran M1 and M2b with the variant's dx. Neither fits any N, as expected, because both need a disc of r 11–13 and a width of about 30. Drive-hub wall out/in, required 1.5:\n- **M1:** N1 −0.99, N2 −1.80, N3 −0.54, N4 −0.10. The ARM_naboj r 12.7 wall is −2.4 to −3.5 (required 1.2).\n- **M2b:** N1 −0.12, N2 −0.84, N3 0.78/0.71, N4 0.58/0.56. N3 and N4 have no points outside the arm.\n- Full per-part walls are in tvar/out/fit_<v>.json.\n\n**Room for the compact joint stack** (largest coaxial disc that fits with a 1.2 wall, room_c.py):\n- N1 r 11.5, N2 r 10.75, N3 r 12.5, N4 r 12.25 (B1 14.0).\n- At r 9.5 the usable world-x range is N1 53.95–64.25, N2 55.05–63.1, N3 53.85–64.8, N4 53.4–65.1.\n- N2 is the tightest, so a 6700ZZ (D15) stack needs a housing radius of 10 or less there. The other agent's checker can use variants_c.py directly; its API matches variants.py and variants_b.py, plus arm_dx(vid) and half_widths().\n\n**Shapes:**\n- **N1 menší kamienok:** the T3 bump profiles at 80 % section, seam on the equator (cover 9.2), slightly rounder top.\n- **N2 oblý valček:** an almost elliptic section (n 2.05), even body, round end domes.\n- **N3 vajíčko:** R02/R11 egg; full round top at the joint, tapering to a smaller round tip; seam on the rim.\n- **N4 plný squircle:** B1's edge language (outer exponent 3.2, top arc around the joint) on a fuller section.\n- **X1 fazuľka (dropped):** the lower arm curled 3.4 mm toward the torso. In the front view it read as a drooping banana. It does give the narrowest robot (144.6), so it stays in VARIANTS for the record.\n\n**Against R01:**\n- From the front all four are clearly fuller than B1. The silhouette at the axis is 18.8–19.4 wide vs 16.5 for B1 and 23.5 for P, and the shading reads as a round body, not a plate.\n- None reaches the big P-sized presence of R01's arms. In the R01-angle view the narrower front-to-back width makes the outer face look leaner than B1. N1 and N4 come closest; N2 reads slimmest from the side and risks looking finger-like.\n- My recommendation: N4 first (the B1 the user liked, now full), N3 second (most elegant, narrowest robot, most joint room, largest swing gaps).\n\n**Renders** are 800–900 px, 40 samples, 3 threads, with the current v3 plug (D13 ring) as the joint. The draft sheet is in Slovak with short texts and a one-line tip.\n- Scripts: img/work/scene_r5.py (adds an 'afront' shot, the left-arm close-up from the front), render_final.sh, render_afront.sh, sheet_c.py (`/opt/venv/cad/bin/python -B sheet_c.py r ../out/v5_ruky_plnsie.png`).\n- Raw renders are in img/work/r: frontw_*, afront_*, r01_*, hero_* (left arm 90°) and look_zvonka/spredu/zhora_* for P, B1, N1–N4.\n- Numbers come from tvar: chk_c.py (add --fast for iterations), room_c.py, fitall_c.sh, nums_c.py, look_nums.py; prof_c.py makes the line drawings.\n\nNothing was written outside /tmp/claude-0/gapwf/fin/R5."
+    },
+    "mech": {
+      "stack": "CHOSEN = C2 (stack.py build('C2')). Frame B, LEFT arm at rest, arm dx -1.0 (the stack moves with the arm: shift = dx+1, allowed -0.5..+1.0 by the screw-tip window). The right side is the mirror x -> -x.\n\nFunction is the same as B1+/M2b, rebuilt only from in-stock parts.\n\nShaft support (replaces the MR74 pair):\n- A1 = one 694ZZ 4x11x4 in a new D11 bore in the plug at x 44.54..48.54. It goes in from the cavity side against the outboard shoulder at 48.54, outer ring epoxied in the bore, inner ring epoxied on the M4 thread.\n- A2 = the smooth steel head (D7) of the DIN 6912 M4x16 8.8 arm shaft. It runs in a printed D7.1 journal bore at the seat end, x 56.2..57.7 (journal length 1.2), with PTFE grease. Print the bore at the measured head diameter +0.05..0.1.\n- Screw tip at x 40.5, so it still covers the whole bore of the 18T bevel gear (41.84..44.24). Head at x 56.5..59.3.\n- The screw is held axially by the epoxied 694. The fixer's C-shim is no longer needed.\n\nPlug ring and stop:\n- Ring r 6.7 (D13.4) from the plug face 45.756 to 51.3.\n- Hidden two-sided stop: plug lug r 5.0..6.7, x 51.3..53.4, 83.5 deg at az 276.0..359.5. Arm rib r 5.3..7.0, x 51.6..53.4, 90 deg at az 135..225 at rest.\n- Contact at -51.0 / +135.5. Gap 0.554 at -45 and 0.509 at +130. Contact face 2.52 mm2.\n\nArm bearing and retention:\n- 6700ZZ 10x15x4 at x 53.7..57.7. Inner ring is a slip fit on the D10 seat (51.3..57.7). Outer ring is epoxied in the arm hub bore D15, inserted from outboard against the r 7.0..7.5 shoulder.\n- Arm retention: a 7x10x1.5 NBR O-ring in a seat groove (D7.5, x 54.0..55.7) under the 6700 inner ring. It holds the arm on (pull-off by hand, about 3-20 N estimated) and stops inner-ring creep.\n- The arm runs freely on the 6700. Nothing rubs between arm and plug except the stop contact.\n\nClutch:\n- DIN 125 M8 washer 8.4x16x1.6, ZINC-PLATED steel (not stainless), bonded in a D16.2 pocket of the arm hub. Washer x 58.05..59.65, 0.35 above the 6700 so it clears the static inner ring. It is the friction partner.\n- Printed drive disc (DRV_unasac): face on the washer at 59.65, r 9.6, back face 61.95 with a 0.55x45 deg back-edge chamfer.\n- It keys into the 3 AF screw socket with a 2.95 AF x 1.8 hex key and floats axially; its own magnets pull it onto the washer.\n- 7 open pockets D5.1 x 2.1 at r 6.45, skin 0.20, for NdFeB 5x2 N35 axial magnets with alternating poles. Tune with 3..7 magnets plus printed 0.1 spacers.\n- The arm's outer cover sits 0.3 above the disc and keeps it captive.\n\nRemoval: take off the cover (magnet posts), lift the disc off (magnets), pull the arm off the seat (O-ring).\n\nCompared layouts (all checked with fit_c.py):\n- C2t: same as C2 with 6x 5x3 N35 (3DJake) at r 6.2, skin 0.25, disc r 9.35, back 63.1. More torque margin and balanced counts 2/3/4/6, but 1.05 deeper. For arms >= ~17.5-18 thick.\n- C1: second 694ZZ instead of the head journal (the 694 pair fills the ring to 52.54). Everything outboard sits 1.3 deeper (disc back 63.25).\n- C3: no washer; the disc runs directly on the 6700 outer ring land (contact ring plus relief over the static inner ring). It is 1.5 shallower, but the magnets only see the thin bearing rings: the maximum slip torque is 2.3-5.2 mN.m, below the 8.2 window minimum in every case. Rejected.\n\nPick C2: shallowest layout that reaches the torque window, radius <= 9.6.",
+      "parts": [
+        {
+          "name": "6700ZZ (61700 2Z) arm bearing",
+          "kind": "bought",
+          "size": "10x15x4, 1 per arm, x 53.7..57.7",
+          "source": "loziska-policka.cz 6700 2Z FBJ, 320 pcs in stock, 31 Kc"
+        },
+        {
+          "name": "694ZZ shaft bearing A1 (replaces MR74 A1)",
+          "kind": "bought",
+          "size": "4x11x4, 1 per arm, x 44.54..48.54 in a D11 plug bore",
+          "source": "Hadex 694ZZ 335 pcs 11 Kc / loziska-policka 694 2Z 136 pcs"
+        },
+        {
+          "name": "DIN 6912 M4x16 8.8 arm shaft; head = journal A2 (replaces MR74 A2)",
+          "kind": "bought",
+          "size": "low head D7 x 2.8, socket 3 AF; tip x 40.5, head x 56.5..59.3",
+          "source": "LaskaKit, 2910 pcs (DIN 912 M4 NOT in stock)"
+        },
+        {
+          "name": "DIN 125 M8 washer = friction partner",
+          "kind": "bought",
+          "size": "8.4x16x1.6 ZINC-PLATED steel (not stainless), x 58.05..59.65",
+          "source": "Bauhaus Profi Depot DIN 125 8.4 x 1.6 zinc, 100 pcs"
+        },
+        {
+          "name": "NdFeB disc magnets 5x2 N35 axial (clutch)",
+          "kind": "bought",
+          "size": "5x2; 7 pockets, use 3..7 per coin test (+ spare)",
+          "source": "TME GN 55.2-ND-5-2 (4.5 N, 72 pcs) or Eclipse N804 (10 pcs)"
+        },
+        {
+          "name": "alt. C2t: NdFeB 5x3 N35",
+          "kind": "bought (option)",
+          "size": "5x3; 6 pockets, use 2/3/4/6",
+          "source": "3DJake N35 5x3 set of 50, 4.67 EUR"
+        },
+        {
+          "name": "O-ring NBR 7x10x1.5 (arm axial retention, anti-creep)",
+          "kind": "bought",
+          "size": "ID 7, CS 1.5, in seat groove D7.5 x 1.7 (17 % squeeze)",
+          "source": "Hadex V500 kit (419 pcs, 32 sizes 3x6x1.5..50x57x3.5) - confirm the size is in the kit; fallback 6x9x1.5 / 8x11x1.5"
+        },
+        {
+          "name": "2K epoxy + PTFE grease",
+          "kind": "bought",
+          "size": "694 in bore + on thread, 6700 in hub, washer in pocket; grease on the journal",
+          "source": "UHU Plus Endfest / Loctite EA 3430; Synco Lube (3DJake)"
+        },
+        {
+          "name": "PLG_zatka (plug, black resin)",
+          "kind": "printed",
+          "size": "body r 13.5 / neck r 11 unchanged; new D11 bore, ring D13.4 to x 51.3, seat D10 x 51.3..57.7 with O-ring groove + D7.1 journal, stop lug r 5.0..6.7 x 51.3..53.4 83.5 deg",
+          "source": "stl/C2/PRINT_PLG_zatka.stl"
+        },
+        {
+          "name": "ARM_naboj_rebro (arm hub + stop rib)",
+          "kind": "printed",
+          "size": "hole r 7.0, bore D15 wall 1.2 (to r 8.7), washer pocket D16.2 (wall to r 9.3), rib r 5.3..7.0 x 51.6..53.4 90 deg; glued into / printed with A_vnut",
+          "source": "stl/C2/PRINT_ARM_naboj_rebro.stl"
+        },
+        {
+          "name": "DRV_unasac (drive disc)",
+          "kind": "printed",
+          "size": "r 9.6, x 57.65..61.95, 7 pockets D5.1x2.1 at r 6.45, skin 0.20, hex key 2.95 AF x 1.8, back chamfer 0.55",
+          "source": "stl/C2/PRINT_DRV_unasac.stl"
+        },
+        {
+          "name": "tuning spacers",
+          "kind": "printed",
+          "size": "D5.0 x 0.1 discs between skin and magnet",
+          "source": "print as needed"
+        }
+      ],
+      "envelope": "Requirement on the arm's OUTER surface along any line || X at radius r from the shoulder axis (frame B, left, at rest, arm dx -1). It is the outermost part plus 0.3 sliding plus 1.2 cover wall. Source: stack.envelope(); the real check is fit_c.py with true Euclidean distances.\n\nC2 (chosen):\n- r 0..9.0: x >= 63.45 (drive disc back 61.95 + 1.5)\n- r 9.25: x >= 63.25\n- r 9.5: x >= 63.0\n- disc rim reaches r 9.6 on its face side (x <= 61.4)\n- printed arm hub (r <= 9.3, x <= 59.35) needs only 1.2 -> 60.55; on the inner-half side of the seam it only has to be inside the arm.\n- Inner side: arm inner surface <= 52.5 at r 7.0..7.5 (6700 outer ring, 1.2 wall); <= 56.85..58.15 at r 8..9.6 (easily met).\n- Static/drive parts at r < 6.7 sit in the arm hole and the plug ring passes through the hole.\n- Depth: 16.7 mm from the torso surface (46.756) and 13.8 mm from today's arm inner skin on the axis (49.66).\n- Radius: everything within r 9.6; at the plug face only the r 6.7 ring.\n\nOther layouts:\n- C2t: r 0..8.75 x >= 64.6; r 9.0 64.4; r 9.25 64.15 (disc r 9.35).\n- C1: r 0..9.0 x >= 64.75; r 9.25 64.55; r 9.5 64.3.\n- C3: r 0..9.75 x >= 61.95, but its torque is too low.\n\nOld M2b for comparison: 64.4 at r <= 4.7 and 61.35 out to r 13, so it needed width >= 30.4.\n\nDiagrams: out/rez_C2.png and out/rez_C2t.png (half-section with the required envelope and the minimum outer skin over the whole circumference for B1, B, 17x24 and 18x26).",
+      "min_thickness": 16.9,
+      "min_width": 24,
+      "checker": "/tmp/claude-0/gapwf/fin/R5/mech/fit_c.py — same interface and method as R3/mech/fit.py.\n\nUsage: /opt/venv/cad/bin/python fit_c.py <variant_module.py> <variant_id> [C2|C2t|C1|C3|all] [--dx -1.0] [--shift S] [--json out.json] [--quiet]\nThe layout defaults to C2; the stack moves with the arm, shift = dx + 1.\n\nWhat it checks:\n- Euclidean wall to the outer and inner arm skin from a dense ray-bisection surface cloud. Requirements: arm parts 1.2 to the cover side (printed hub only has to be inside the arm), bought arm parts 1.2/1.2, drive/static parts 1.5/1.5; parts inside the r 6.7 hole are exempt from the inner rule.\n- 2-D (x, r) sliding clearance >= 0.3 for every pair that moves against another (designed contacts listed in stack.py).\n- 3-D rib/lug clearance over the working range -45..+130.\n- Stop contact at -51.0 / +135.5, plus gaps >= 0.3 at -45 / +130.\n- Magnets contained in the disc, screw tip in x 40.0..41.5.\n\nOutput: fits YES/NO, governing spot, min_wall_outer / min_wall_inner / min_sliding.\n\nHelpers:\n- stack.py: parametric part list, envelope(), --stl export.\n- standin_round.py: round stand-ins 'R<T>x<W>[n<n>]'.\n- minthk_c.py: T x W grid giving the minimum thickness/width and the cover-magnet post clearance.\n- calc_c.py: clutch window and strength.\n- summarize_c.py: writes out/summary_c.json (everything, machine readable).\n\nSTL: stl/<layout>/*.stl (checker solids) and stl/<layout>/PRINT_*.stl (printable plug, hub+rib, disc); stl/index.json records validity, volumes and bounding boxes. All 86 solids are valid.",
+      "fit_table": "Outer-wall margin in mm (>= 0 fits; drive parts need 1.5 to the outer skin). Every fitting run also passes the inner wall, the 0.3 sliding clearance and the stop check.\n\n| arm | T x W | C2 (chosen) | C2t | C1 | C3 (weak clutch) |\n|---|---|---|---|---|---|\n| 0 (T3) | 23.0 x 33.6 | YES +2.00 | YES +2.00 | YES +2.00 | YES +2.00 |\n| A | 18.6 x 31.9 | YES +2.00 | YES +1.99 | YES +1.78 | YES +2.00 |\n| B | 15.5 x 30.2 | YES +0.01 | no -1.04 | no -1.25 | YES +1.25 |\n| C | 12.5 x 28.5 | no -2.90 | no -3.97 | no -4.17 | no -1.64 |\n| B0 | 15.5 x 30.2 | YES +0.01 | no -1.04 | no -1.25 | YES +1.25 |\n| B1 | 16.1 x 30.9 | YES +0.59 | no -0.43 | no -0.64 | YES +1.71 |\n| B2 | 16.2 x 31.2 | YES +0.63 | no -0.38 | no -0.60 | YES +1.74 |\n| B3 | 16.0 x 31.0 | YES +0.55 | no -0.49 | no -0.70 | YES +1.70 |\n| round 16x24 | 16 x 24 | no -0.42 | no -1.16 | no -1.42 | no -0.13 |\n| round 17x24 | 17 x 24 | YES +0.04 | no -0.45 | no -0.72 | YES +0.17 |\n| round 18x24 | 18 x 24 | YES +0.37 | YES +0.07 | no -0.23 | YES +0.34 |\n| round 17x26 | 17 x 26 | YES +0.73 | no -0.04 | no -0.30 | YES +1.02 |\n| round 18x26 | 18 x 26 | YES +1.20 | YES +0.69 | YES +0.41 | YES +1.28 |\n| round 19x26 | 19 x 26 | YES +1.50 | YES +1.22 | YES +0.93 | YES +1.41 |\n| round 20x28 | 20 x 28 | YES +2.00 | YES +2.00 | YES +2.00 | YES +2.00 |\n\nDetail:\n- Governing spot is always the drive disc's back outer corner: in narrow arms in the fore-aft direction (az ~5-15 / ~165), in flat B arms upward toward the top dome (az ~87).\n- For B1, C2 has: outer wall 2.10 (margin +0.59), inner +0.13 (hub), min sliding 0.30, stop gaps 0.554 / 0.509, contact 0 at -51 / +135.5.\n\nMinimum thickness for C2 (round stand-in grid, inner face fixed):\n| width W | 24 | 26 | 28 | 30 |\n|---|---|---|---|---|\n| min thickness T | 16.9 | 16.0 | 15.65 | 15.5 |\n- C2t: W 24 needs T 17.9, W 26 needs 17.1, W 28 needs 16.7.\n\nMinimum width for C2:\n| thickness T | 17 | 18 | 20 |\n|---|---|---|---|\n| min width W | 23.9 | 23.6 | 23.4 |\n- The arm width at the axis level is about 0.99 x the maximum width.\n- At W 22 the stop lug at the inner face also breaks out, so W >= 24 is the practical limit.\n\nMoving the arm outward does not help, because the stack moves with the arm; it only lengthens the ring and costs 2 x dx of robot width.\n\nCover-magnet posts (D3x2 in post r 2.2, 3.5 inside the outline) clear the joint by >= 0.3 from:\n| arm | 17x24 | 18x26 | 20x28 | B1 |\n|---|---|---|---|---|\n| posts OK from u | 0.36 | 0.35 | 0.33 | 0.27 |\n| clearance at u 0.38 | 1.52 | 2.17 | 2.87 | 3.80 |",
+      "strength_function": "Torque window 0.0082-0.0113 N.m at the arm, from calc_c.py with the unchanged B1 magnet model (R2c/B1_tlacene_kolesa/magnets.py, calibrated to 4.9 N for 5x2 N38, image method).\nAssumptions: washer coverage 0.834, KW 0.6-0.85, mu 0.25-0.40, friction radius 6.29.\n\nC2, 7x 5x2 N35 at r 6.45, skin 0.20:\n- Force per magnet 0.80-1.13 N. A 0.1 spacer multiplies it by 0.834.\n- Per magnet: low 1.25 / mid 1.96 / high 2.84 mN.m.\n- All 7 magnets: 8.75 / 13.75 / 19.84 mN.m.\n- Window reached in every case: low needs all 7 (8.75), mid 5 (9.82), high 3 (8.5) or 1 bare + 3 on 0.1 spacers (9.93).\n- The pessimistic corner has only 1.07x headroom over the window minimum.\n\nC2t, 6x 5x3 N35 at r 6.2, skin 0.25:\n- Per magnet: 1.57 / 2.46 / 3.55 mN.m.\n- Counts 6 / 4 / 3; low-case headroom 1.15x.\n\nC3: at most 2.3-5.2 mN.m, which cannot reach the window.\n\nThe clutch window is the same as the fixer's, so the coin test stays: 2 EUR + 2 c must hold, 2 EUR + 50 c must slip, at R 55 on the arm axis with the arm horizontal. Re-derive the arm's own torque (assumed 0.0016-0.0022 N.m) for the new arm mass.\n\nStrength:\n- Gear teeth: unchanged. The clutch caps arm torque at 0.0113 N.m (0.017 with a static-friction excursion), so the 18T gear sees at most 2.8 N tangential. Pushes past the stops go into the lug, not the gears.\n- Stop contact 2.52 mm2 at r 6.0:\n\n  | load | stress (MPa) |\n  |---|---|\n  | homing at clutch max | 0.75 |\n  | tip push 1 N | 3.6 |\n  | tip push 3 N | 10.7 |\n  | tip push 10 N | 35.5 (fixer had 31.9 with 2.7 mm2) |\n\n  Rib root shear 1.4 / 4.5 MPa and lug root 0.9 / 3.0 MPa at 3 / 10 N.\n- Bending under the L5 0.72 N.m couple (B1 convention, allowable 8.5 long-term / ~20 short-term):\n\n  | section | stress (MPa) |\n  |---|---|\n  | seat root D10/D4.6 | 7.7 |\n  | seat at O-ring groove D7.5/D4.6 (half couple) | 10.1 |\n  | seat at journal D10/D7.1 | 4.9 |\n  | ring over the 694, D13.4/D11 | 5.6 |\n  | old B1+ seat in the A2 zone (comparison) | 9.7 |\n\n  The groove section is above 8.5 MPa, but acceptable for a short-term abuse load.\n- 6700 under L5: F/C0 0.27.\n- Shaft supports: 694 about 4.5 N; head journal 1.2 N, i.e. 0.14 MPa on 1.2 mm length; span 10.6 mm. With 0.1 diametral play the gear moves at most 0.036 mm.\n- Washer bond: 24 mm2 face plus 65 mm2 pocket wall; peel 0.32 MPa at the 7.9 N maximum magnet pull; torque shear 0.02 MPa.\n- Hex key 2.95 AF x 1.8 at 0.017 N.m: 1.45 MPa bearing, 3.4 MPa torsion.\n- O-ring: radial 14-41 N, axial pull-off about 3-21 N (estimate), anti-creep >= 0.014 N.m.\n- Tilt threshold (judge method): the friction face starts to open at 0.27-0.88 N at the tip (B1+ about 0.8-1.25); no structural effect.\n- Printed walls:\n\n  | wall | thickness (mm) |\n  |---|---|\n  | ring over the 694 | 1.2 |\n  | seat at groove / at journal | 1.45 / 1.45 |\n  | hub around the 6700 | 1.2 |\n  | washer pocket wall | 1.2 |\n  | disc skin | 0.20 |\n  | disc web between pockets | 0.50 |\n  | disc rim | 0.60 |\n\n  The disc features are small but are features of a small solid part, not shells (B1 used skin 0.25 / rim 0.75).\n\nPLUG CHANGES:\n- Body, neck r 11, cavity r 6.9, 6 o'clock slot and the three M2 countersunk screws at r 9 are unchanged. The plug still fits the r 14 socket with 0.5 radial gap.\n- The 694 bore wall to the M2 countersinks is 1.55.\n- MR74 pair: the D7 bore x 44.54..55.1 becomes:\n  - A1: 694ZZ in a D11 bore x 44.54..48.54, shoulder at 48.54, then a D4.6 clearance bore;\n  - A2: the DIN 6912 head as a journal in a D7.1 printed bore x 56.2..57.7.\n- Ring r 6.5 -> 6.7 (D13 -> D13.4), now ending at 51.3 (was 52.5).\n- Seat D10 now at x 51.3..57.7 (was 52.5..59.5), with the O-ring groove D7.5 x 54.0..55.7.\n- Stop lug now r 5.0..6.7 x 51.3..53.4 (was r 5.0..7.0 x 52.5..54.8), same 83.5 deg at az 276..359.5.\n- Arm hole stays r 7.0 (0.3 to the ring); make it r 7.5 if the ring stays visible (0.8 visible-gap rule).\n- Right plug is the mirror.",
+      "risks": "1. Magnet force uncertainty. With the B1 model the pessimistic corner (KW 0.6, mu 0.25) reaches the window minimum with only 1.07x headroom (all 7 magnets). TME rates the 5x2 at 4.5 N against B1's 4.9 N calibration (the model's N35 value of 4.59 N is already used). If the coin test shows too little torque even with 7 magnets: print the disc with a 0.15 skin (about +10%), or switch to C2t (6x 5x3, 1.15x, but needs T >= ~17.9 at W 24).\n2. Small margins at the limit: B/B0 +0.01, round 17x24 +0.04. The shape designer should keep T >= 17 at W 24, or W >= 26 at T 16. Arms of T 18 x W 26 or thicker have >= 1.2 margin.\n3. DIN 6912 head: check k 2.8, D7 and the hex depth below the key guide on the actual LaskaKit screw. The journal bore must be printed at the measured head D + 0.05..0.1 (coupons). If the hex is shallower than 1.8, shorten the key (torque is still fine).\n4. O-ring 7x10x1.5 is assumed to be in the Hadex MAR-POL kit (32 sizes from 3x6x1.5), not confirmed by size. The 3-21 N retention is a handbook estimate; test that the arm stays on when the robot is lifted by the arm and comes off by hand, and tune the groove depth by ±0.1.\n5. One 694 plus a plain journal replaces two ball bearings. Loads are tiny (journal 0.14 MPa), but it is a steel-on-resin sliding journal: grease it with PTFE and check wear/play after the homing cycles.\n6. Washer must be zinc-plated steel. Bauhaus also sells stainless DIN 125 M8, which is non-magnetic and would make the clutch slip at almost zero torque.\n7. Stop contact is 2.52 mm2 (35.5 MPa at a 10 N tip push vs the fixer's 31.9). Lengthening the rib by 0.2 adds 0.2 mm of depth.\n8. The ring-to-hole gap is 0.3. If the ring stays visible the arm hole needs r 7.5 (0.8 rule); the final joint exterior concept decides.\n9. The seat section at the O-ring groove sees 10.1 MPa under the L5 abuse load (short-term allowable ~20, long-term 8.5).\n10. The friction face opens at a lower tip side-force than B1+ (0.27-0.88 N vs ~0.8-1.25). During such a push the clutch torque drops; this is not structural.\n11. Coin-test values must be recomputed for the new arm mass and CG.\n12. C1 and C3 are comparisons only. C3 cannot reach the window; C1 only fits arms >= ~18 x 26.\n13. Not checked here (other tasks): the arm shells' arm-torso gap, the cover posts' own design, and the visual joint exterior. The plug STL body is rebuilt from the fixer's numbers (the M2 countersinks are simplified, the pegs are not modelled)."
+    },
+    "joint": {
+      "module": "/tmp/claude-0/gapwf/fin/R5/klb/klb5.py",
+      "meshes_dir": "/tmp/claude-0/gapwf/fin/R5/klb/stl",
+      "variants": [
+        {
+          "id": "J1",
+          "name_sk": "J1 – pôvodný kĺb R08",
+          "idea_sk": "Ako na R01 a R08: z trupu vystupuje čierny prechodový krúžok 05 so skosením a na ruke je veľký čierny kryt kĺbu 04 so stupňom. Spolu pôsobia ako jeden čierny valec Ø26,8 s drážkou. Ruka je o 3 mm ďalej od trupu, takže valec je dobre vidieť.",
+          "look_sk": "najbližšie k R01 / R08 – výrazný čierny „krk“ ramena, viditeľný 9–12 mm",
+          "visible_size": "čierny valec Ø26,8 = kryt 04 (Ø26,8 s lemom Ø24,4, od x 48,9) + krúžok 05 (Ø26,8, skosenie 0,8, koniec x 48,0), škára 0,9. Viditeľná dĺžka na B1 vpredu / hore / dole / vzadu 10,5 / 11,7 / 6,7 / 12,4 mm (dnes K0: 4,6 / 6,5 / 2,0 / 6,7).",
+          "clearances": "B1 (dx +2,0): biela medzera ruka–trup 6,63 v pokoji / 3,92 pri −45..135° / 3,88 pri doraze +140,5; ruka – krúžok 05 4,12 (pevný diel, nezávislé od polohy ≥ 5,7). Kryt 04 (točí sa) – T_bok_L 1,08, – zátka s krúžkom 05 0,90, – skrutky zátky 2,48 (pravidlo ≥ 0,8 ok). Oblá ruka R: 6,61 / 3,95 / 3,77, ruka – 05 3,76. N1–N4: kryt 04 rovnako 1,08 / 0,90, ruka – 05 ≥ 5,1. Voči stacku C2: kryt 04 – PLG_kruzok / PLG_doraz 0,70 (≥ 0,3 ok).",
+          "extra_parts": "Zátka a krúžok 05 vytlačené spolu (čierna živica). Kryt 04 je čierny výtlačok, lepí sa do otvoru D27,4 vo vnútornej polovici ruky a na náboj. Stack C2 sa posunie o +3,0, takže hrot M4 skončí na x 43,5 (povolené 40,0–41,5). Treba dlhšiu skrutku: DIN 6912 M4x20 s podložkou 0,5 (sklad neoverený) – rieši mech agent.",
+          "consequences": "Robot je širší o 6 mm: B1 149,6 a oblá ruka 154,6 (podstavec má 146). S posunom ruky len 2,0 by mal B1 147,6. Otvor v ruke sa zväčší z D14 na D27,4. Vytlačiť znova treba zátku. Biela medzera sa zväčší.",
+          "arm_dx": 2,
+          "rotates_with": "krúžok 05 + zátka s trupom, kryt 04 s rukou"
+        },
+        {
+          "id": "J2",
+          "name_sk": "J2 – disk zvonka",
+          "idea_sk": "Na vonkajšej strane ruky, presne v osi otáčania, je lesklý čierny disk Ø18 so skosenou hranou a tieňovou škárou 0,3 – ako puklica. Zakrýva unášač spojky. Ruka ostáva pri trupe.",
+          "look_sk": "čistý moderný akcent, ladí s lesklým čiernym rámom displeja; najviac ho vidno šikmo spredu a zboku",
+          "visible_size": "Disk Ø18 × 1,8: okraj 0,25 nad krytom, stred +0,75, skosenie 0,45, škára 0,3 (vybranie Ø18,6). Obrys je valec r 9 okolo osi X, vrch sleduje kryt ruky. Spredu ostáva dnešný krúžok Ø13 v medzere 3,7.",
+          "clearances": "Biela medzera ako dnes: B1 3,72 / 1,35 / 1,32, oblá R 3,70 / 1,27 / 1,09. Disk je pevne na ruke. Vôľa od zadnej plochy disku k unášaču spojky C2 (x 61,95): B1 0,66, R 2,64, N1 2,61, N2 1,77, N3 2,95, N4 3,08 (≥ 0,3 ok). Disk siaha najďalej na x 67,9 (B1), šírku robota nemení.",
+          "extra_parts": "Disk Ø18 z čiernej živice (lesklý lak alebo leštenie) a vybranie Ø18,6 vo vonkajšom kryte A_vonk. Drží 3 zaskakovacími háčikmi alebo je zalepený. Kupovaný diel netreba.",
+          "consequences": "Zátka ani mechanika sa nemenia. Vonkajší kryt dostane otvor Ø18,6 a disk tam tvorí stenu nad unášačom. Na B1 je pod diskom len 0,66 mm k unášaču, preto mech nesmie unášač predĺžiť. Dá sa skombinovať s J3 alebo J4.",
+          "arm_dx": -1,
+          "rotates_with": "disk s rukou, krúžok Ø13 so zátkou (trup)"
+        },
+        {
+          "id": "J3",
+          "name_sk": "J3 – svetelný krúžok",
+          "idea_sk": "Tenký tyrkysový svetelný krúžok okolo kĺbu, ako na ušiach. Je pevne v zátke trupu a svietia ho 4 LED na malej kruhovej doske – káble ostávajú v trupe, nič sa nekrúti.",
+          "look_sk": "zhoduje sa so svetielkami na ušiach, hrudi a podstavci; tyrkysovo podsvieti aj vnútornú stranu ruky",
+          "visible_size": "Krúžok Ø21,6 / 24,2 (stena 1,3) z číreho materiálu, 0,6 nad povrchom trupu, nanajvýš po x 47,6. Dole, kde sa trup vydúva, ostáva v jamke. Vnútri je dnešný čierny krúžok Ø13.",
+          "clearances": "Krúžok je pevný a rotačne súmerný, takže vôľa ku krúžku nezávisí od polohy ruky: B1 1,46, R 1,09, N1 1,47, N2 1,99, N3 2,34, N4 1,62 (≥ 1,0 ok). Celý pohyb −45..135° / doraz +140,5: B1 1,35 / 1,32 (rozhoduje trup), R 1,05 / 1,05 (rozhoduje krúžok). Biela medzera ako dnes.",
+          "extra_parts": "Číry krúžok (číra živica, zmatnená) a kruhová doska DPS OD 24,4 / ID 20 / 0,8 mm s 3 výrezmi pre skrutky zátky. Na doske sú 4× WS2812B-2020 – ten istý typ ako E13 na hrudi; sklad sa v tomto kole neoveroval, náhrada SK6805-2427. Ďalej 3 vodiče AWG30 (5V, GND, DATA).",
+          "consequences": "Zátka sa vytlačí znova: drážka pre krúžok r 10,7..12,2, vrecko pre DPS (x 40,75..41,55, vonkajšia stena 1,2), kanálik Ø1,6 pre vodiče na 6 hodinách a dole čelo zarovnané na x 47,5. Skrutky zátky sa posunú z r 9 na r 8,6. Vodiče idú zo zátky rovno do trupu k reťazi LED na hrudi; pravá strana je zrkadlová a dáta idú v reťazi. Odber ~50 mA pri 20 % jase.",
+          "arm_dx": -1,
+          "rotates_with": "nič – krúžok, DPS aj zátka sú pevne v trupe"
+        },
+        {
+          "id": "J4",
+          "name_sk": "J4 – čierny pánt",
+          "idea_sk": "Ruka visí z čierneho pántu: celý zaoblený vrch vnútornej polovice ruky (pri trupe) je čierny a od bielej ho delí jedna kruhová škára okolo osi otáčania. Čierny golier Ø22 vchádza z ruky do jamky v trupe. Biely vonkajší kryt aj tvar ruky ostávajú.",
+          "look_sk": "dvojfarebný vrch ruky ako na R01/R02 – čierny kĺb je vidieť spredu aj šikmo, zboku je ruka biela; ladí s čiernou špičkou ruky",
+          "visible_size": "Čierny vrch vnútornej polovice siaha po kruhovú škáru 0,5 s polomerom 17,3 (B1) / 17,9 (oblá ruka) okolo osi. Spredu je čierny asi horných 20 mm vnútornej polovice. K tomu čierny golier Ø22 v medzere. Viditeľná dĺžka na B1 vpredu / hore / dole 6,0 / 7,2 / 3,1 mm.",
+          "clearances": "Povrch ruky sa nemení, takže medzera čierneho aj bieleho dielu k trupu je ako dnes: B1 3,72 / 1,35 / 1,32, R 3,70 / 1,27 / 1,09 (≥ 0,8 ok). Golier Ø22 (točí sa, rotačne súmerný): k zátke 0,88, ku skrutkám 0,97, k T_bok_L 3,00 (≥ 0,8 ok). Golier – PLG_kruzok C2 0,70 (≥ 0,3 ok). Na N1–N4 rovnaké hodnoty.",
+          "extra_parts": "Čierny vrch vnútornej polovice (A_vnut_vrch), golier Ø22 a náboj ruky sú jeden čierny výtlačok. Biela vnútorná polovica bez vrchu sa k nemu pripojí na kruhovej škáre (lepenie alebo 2× M2 z existujúcej sady). Kupovaný diel netreba.",
+          "consequences": "Vnútorná polovica ruky má 2 diely (čierny + biely). Otvor v ruke sa zväčší z D14 na D22,2. Zátka dostane ploché vybranie r 6,5..11,9 s dnom na x 45,5 a skrutky zátky sa zapustia na dno. Tvar ruky, medzera ani šírka robota (B1 143,6 / oblá 148,6) sa nemenia. Plná verzia J4k (čierne koleso cez celú hrúbku ruky) bola vyradená, lebo pôsobí ťažko.",
+          "arm_dx": -1,
+          "rotates_with": "čierny vrch aj golier s rukou; zátka s trupom"
+        },
+        {
+          "id": "J5",
+          "name_sk": "J5 – skrytý kĺb",
+          "idea_sk": "Opak: kĺb zmizne. Zátka je biela, skoro v rovine trupu (len tenká tieňová škára), krčok Ø13 je biely a skrutky idú zvnútra. Ruka akoby voľne visela vedľa tela.",
+          "look_sk": "minimalistický, medzi trupom a rukou nie je nič čierne",
+          "visible_size": "Biela zátka Ø27 je 0,65 pod povrchom trupu, k jamke má tieňovú škáru 0,5. V medzere 3,7 je biely krčok Ø13.",
+          "clearances": "Ruka – trup 3,72 / 1,35 / 1,32 (B1). Ruka – biela zátka 1,09 pri 135° a 1,00 pri doraze +140,5 (≥ 1,0 / ≥ 0,9 ok). Oblá R: 1,23 / 1,09. Pri zátke iba 0,3 pod povrchom by vyšlo len 0,66 pri doraze, preto je hĺbka 0,65.",
+          "extra_parts": "Biela zátka (biela živica) a 3× mosadzná vložka M2 (Hadex) v zátke. Skrutky M2 zo sady idú zvnútra trupu cez lem T_bok_L.",
+          "consequences": "Na čele nie sú vidieť skrutky. Zátku aj ruku však vyberieš len po otvorení trupu. Inak sa nič nemení: šírka B1 143,6, oblá ruka 148,6.",
+          "arm_dx": -1,
+          "rotates_with": "trup (pevný) – točí sa len skrytý náboj v ruke"
+        }
+      ],
+      "previews": [
+        "/tmp/claude-0/gapwf/fin/R5/klb/prev/nahlad_klb5_B1.png",
+        "/tmp/claude-0/gapwf/fin/R5/klb/prev/nahlad_klb5_R.png",
+        "/tmp/claude-0/gapwf/fin/R5/klb/prev/m_final_detail.png",
+        "/tmp/claude-0/gapwf/fin/R5/klb/prev/p500",
+        "/tmp/claude-0/gapwf/fin/R5/klb/prev/old_J4k_koleso_J1v1"
+      ],
+      "notes": "Five new joint looks (J1–J5) are modelled and clearance-checked on arm B1 and on the round stand-in R. All rules pass, and J1 is the only look that costs anything big: robot width and a longer M4 screw. Today's joint is kept as K0 for comparison.\n\nMy ranking:\n1. J4 \"čierny pánt\" – reads most like R01/R02 at robot scale, with no width or gap cost.\n2. J3 \"svetelný krúžok\" – real character, matches the ear rings; the cyan light also washes the inner face of the arm.\n3. J2 \"disk zvonka\" – a clean accent that can be added to J3 or J4. J3 + J4 cannot be combined: J4's collar r ≤ 11 overlaps J3's ring r 10.8–12.1.\n4. J1 – the literal R08 cylinder, but the robot gets wider than the base.\n5. J5 – the minimal option.\n\n**Files**\n- Module: /tmp/claude-0/gapwf/fin/R5/klb/klb5.py (numpy only; tested from both the CAD python and Blender).\n  - `VARIANTS`, `VIDS` = J1..J5, `ALL` = K0 + VIDS.\n  - `variant(jid, arm)` resolves STL paths per arm and returns `dx`, `arm_hole_r`, `arm_mods` and `hide` (replaces the scene's v2 'zatka' and 'zatka_skrutky').\n  - `arm_dx(jid, arm)` is absolute, as in R3 variants.to_world: today −1.0, J1 +2.0. The `arm_dx` values in my output are B1's absolute dx.\n  - Parts carry role static/rotating, mat ('cierna', 'biela', 'lesk', 'svetlo', 'ocel_cierna', 'dps'), stl, per_arm, show, and profile() as (x, r) for solids of revolution.\n  - Pose rotating parts with `swing_matrix(deg)`; for the right side use `mirror_matrix`.\n- Arm dispatcher: /tmp/claude-0/gapwf/fin/R5/klb/arms5.py.\n  - 'B1' = R4 variants_b.\n  - 'R' = R3 \"0\" with ki = ko = kw = 0.8 (18.4 × 26.8).\n  - 'P' = the original T3 arm.\n  - 'N1'..'N4' come from a frozen copy of the shape agent's module (work/snap/variants_c_snap.py), so later edits there do not change these results.\n- Meshes: /tmp/claude-0/gapwf/fin/R5/klb/stl/<J>/, plus step/<J>/ for the build123d solids. Built by build_klb5.py; all solids are valid and the numpy meshes are closed and consistently oriented (build_klb5.json).\n  - J2 disk exists per arm (B1, R, N1–N4); run `build_klb5.py J2 --arms X` for other arms.\n  - Render meshes of the changed arm shells: J2/A_vonk_render_<arm>.stl (cover with pocket), J4/A_vnut_render_<arm>.stl (white blade) and J4/A_vnut_vrch_render_<arm>.stl (black top).\n  - J4k (black wheel through the whole arm thickness) is kept for the record only; it looked too heavy.\n- Checks: chk_klb5.py writes chk_klb5.json; klb5_summary.json is the condensed version.\n  - The method reproduces the shape sheets for K0: B1 3.72 / 1.35 / 1.32.\n  - Full swing sweep −45..+140.5 was run for B1 and R. N1–N4 have only the position-independent (x, r) rows.\n- Render: work/scene_klb5.py (copy of the R4 v3 scene with arms5).\n  - Shots: kfront, kp34, kp34r (raised 90°), kside, r01, front.\n  - The script cuts the J2 pocket and the J4 hood into the arm itself; `--export 1` writes the changed shells.\n  - Previews are 500 px / 16 samples, 72 images in prev/p500, named <shot>_<arm>_<J>.png. Labelled sheets: nahlad_klb5_B1.png and nahlad_klb5_R.png (Slovak).\n\n**What I changed while iterating**\n- J3: the first version was a tall glowing tube. Its top now follows the torso surface 0.6 proud, like the ear ring, and is capped at x 47.6. Ring and PCB were shrunk so the plug walls are ≥ 1.2.\n- J4: the full-thickness black wheel was too heavy, and blacking out both arm halves too much. The final version blackens only the inner half inside one circle around the pivot.\n- J1: ring 05 now has the same Ø26.8 as cover 04, so the two read as one grooved cylinder.\n- J5: the plug face had to go from 0.3 to 0.65 below the torso; at 0.3 the arm came within 0.66 of it at the +140.5 stop.\n\n**Open points for the others**\n- J1 moves the C2 stack +3, so the M4 tip lands at x 43.5. It needs a 3 mm longer screw; DIN 6912 M4x20 stock is not verified, so the mech agent has to decide. A shift of 2.0 would make B1 147.6 wide instead of 149.6.\n- J2 on B1 leaves only 0.66 between the cap and the C2 clutch disc back.\n- J3: WS2812B-2020 is the chest LED from SPEC E13, but its stock was not checked in this round.\n- All plugs here use the v2 recipe (ring r 6.5, screws at r 9). Every check against the current C2 stack (PLG_kruzok r 6.7, frozen copy in work/snap/stack_snap.py) passes with ≥ 0.3.\n- The head, neck, torso exterior and base are unchanged; only the plug and the arm side of the joint change."
+    },
+    "verS": {
+      "checked": [
+        {
+          "id": "P",
+          "ok": true,
+          "numbers": "Own checks: thickness 23.021 x width 33.557, ratio 0.686. Identical to R3 '0': 0.0 deviation in section, profile, pebble_rows, both half_rows, tip plane, to_world/to_local (both arms); 0 inside_local mismatches on 400k random points, also at inset 1.2. Gap with real meshes (T_bok_L.stl white + R2c zatka.stl black plug face, exact point-triangle distance): white rest 3.702, min -45..135 1.001 @135 (socket rim), +140.5 0.861; plug face rest 4.06, min 1.48. Robot width 155.34. Euclidean joint room r >= 15.0. Front silhouette at z -17: 23.51.",
+          "joint_fits": "kompaktný C2: áno, stena disku >= 3,5 (rezerva +2,0); C2t, C1 a C3 tiež áno | M1: áno (náboj 1,36 / 1,2) | M2b: áno (unášač 3,5 / 3,13)",
+          "problems": "Matches the claim. Known (and claimed): +140.5 = 0.86, below the 0.9 homing rule. Reference only."
+        },
+        {
+          "id": "B1",
+          "ok": true,
+          "numbers": "Own checks: 16.108 x 30.900, ratio 0.521. Identical to R4 'B1' (all API functions incl. half_widths: 0.0 deviation, 0 inside mismatches). Mesh gap: white rest 3.724, min 1.345 @135 (rim), +140.5 1.315; plug face rest 4.07, min 1.435. Width 143.61. Room r 14.0. Silhouette at the axis 16.44.",
+          "joint_fits": "kompaktný C2: áno, stena disku 2,10 (rezerva +0,59); C2t / C1 nie; C3 áno | M1: nie (unášač -2,27) | M2b: áno (unášač 2,20 / 2,43)",
+          "problems": "None. Posts OK at the standard 3.5 inset (pocket back 1.79 / 1.67)."
+        },
+        {
+          "id": "N1",
+          "ok": true,
+          "numbers": "Own checks: 18.400 x 26.900, ratio 0.684, T@0.22 18.38, W@0.22 25.82. Inner face at u 0.41 = T3 (-11.029). Mesh gap: white rest 3.715, min 1.773 @135 (rim, u 0.04), +140.5 1.551; plug face rest 4.16, min 2.02, +140.5 1.88. Width 148.37 (+1.18 per side over the base). Euclidean room r 11.5; x 53.95..64.25 at r 9.5. Silhouette 18.83.",
+          "joint_fits": "kompaktný C2: áno, stena disku 2,93 (rezerva +1,43), aj C2t (+1,04), C1 (+0,75), C3 | M1: nie (unášač -0,99, náboj -3,39) | M2b: nie (unášač -0,12; podložka M12 von 0,97 / dnu 0,37)",
+          "problems": "Smooth, no creases. Black tip OK (min wedge 42.8 deg, cap 9.1, about 10 % of the area). Cover-magnet posts: at the standard 3.5 inset the inner-half pocket back wall is 1.55 (< 1.6). An inset of 3.6 gives 1.65, and C2 clearance at u 0.38 is still 2.4. C2 posts clear the joint from u 0.34. The claim omits the M12 inner wall of 0.37; otherwise every number matches."
+        },
+        {
+          "id": "N2",
+          "ok": false,
+          "numbers": "Own checks: 18.400 x 24.400, ratio 0.754. Inner face at u 0.41 = T3. Mesh gap: white rest 3.718, min 2.612, +140.5 2.421; plug face rest 4.14, min 2.273 @135 (plug face r 7.7, arm u 0.11), +140.5 2.177. So the governing minimum is the black plug face, not the rim. rec1 (2.244 / 2.135) is slightly conservative. Width 147.87. Room r 10.75; x 55.05..63.1 at r 9.5. Silhouette 18.79.",
+          "joint_fits": "kompaktný C2: NIE (fit_c) – zarážka PLG_doraz vytŕča 0,19 mm z obrysu ruky pri otvore; tlačený náboj ARM_naboj je 0,38 mm nad vnútornou plochou (fit_c to nehlási); disk sám stena 2,06 (+0,56). S posunom stacku +0,2: fit_c áno (stena 1,96), náboj ešte 0,22 mm von → orezať na plochu | C1: nie (-0,13) | M1: nie (-1,80) | M2b: nie (-0,84)",
+          "problems": "The compact stack does not fit as specified (shift 0). The arm's inner skin at the hole edge (r 7.0) reaches x 51.64, but the stop lug starts at x 51.3 and the hub at 51.6. fit_c silently accepts printed arm parts that stick out on the inner side, so it misses the hub. Posts need a 3.8 inset (pocket back wall 1.40 at 3.5, below 1.6). The narrowest section. Smooth; black tip OK (43.3 deg)."
+        },
+        {
+          "id": "N3",
+          "ok": true,
+          "numbers": "Own checks: 19.000 x 27.600, ratio 0.688. Inner face at u 0.41 = T3 + 0.10 (XIN), arm_dx stays -1.0. Mesh gap: white rest 3.778, min 2.736, +140.5 2.589; plug face rest 4.01, min 2.364 @135 (plug face r 7.7, arm u 0.12), +140.5 2.288. The rec1 rest value of 3.706 comes from the disc centre (r about 1), which is inside the arm hole / ring, so it is an artefact. Width 146.83 (+0.41 per side). Room r 12.5; x 53.85..64.8. Silhouette 19.39.",
+          "joint_fits": "kompaktný C2: áno, stena disku 3,67 (fit_c >= 3,5, rezerva +2,0), aj pri posune stacku +0,1; C2t áno (+1,52), C1 áno (+1,26) | M1: nie (-0,54) | M2b: nie (unášač 0,78 / 0,71)",
+          "problems": "Posts need a 3.7 inset (inner pocket back wall 1.49 at 3.5); C2 clearance 2.25 at u 0.38. Smallest black tip (380 mm2, cap 9.5, min wedge 40.8 deg): still OK. The egg's lower part narrows to W 8.8 at u 0.95, which is inside the black tip. Smooth."
+        },
+        {
+          "id": "N4",
+          "ok": false,
+          "numbers": "Own checks: 18.600 x 27.200, ratio 0.684. Inner face at u 0.41 = T3 + 0.18 (XIN), arm_dx -1.0. Mesh gap: white rest 3.870, min 1.847 @135 (rim), +140.5 1.747; plug face rest 4.04, min 1.629 @135 (plug face r 10, arm u 0.10), +140.5 1.538. rec1 gives 3.706 / 1.593 / 1.512 (conservative; its rest value comes from the disc centre artefact). Width 146.99 (+0.49 per side). Room r 12.25; x 53.35..65.1. Silhouette 18.85.",
+          "joint_fits": "kompaktný C2: NIE pri shift 0 (fit_c) – zarážka PLG_doraz vytŕča 0,07 mm z obrysu (XIN posunul škrupinu o 0,18, stack nie); disk stena 3,94. S posunom stacku o XIN (+0,18, hrot skrutky 40,68): áno, stena >= 3,5, nič nevytŕča | C1: áno (+1,62) | M1: nie (-0,10) | M2b: nie (0,58 / 0,56)",
+          "problems": "Interface mismatch: XIN moved only the shell, but the C2 stack follows arm_dx. Fix: build the stack at shift = XIN (verified YES), or use C1. Posts OK at 3.5 (pocket back 1.82 / 1.71; clear from u 0.34). Smooth; black tip OK (41.8 deg)."
+        }
+      ],
+      "fixes_applied": [
+        "None. variants_c.py has no errors (self-test plus my own identity checks pass), so it was not edited and no .bak was made. The problems found are interfaces with the compact stack and post details; they are reported, not patched."
+      ],
+      "summary": "I reproduced most of the shape claims with my own scripts, but two of the four new arms (N2 and N4, including the recommended N4) fail the compact-joint checker as specified. N1 and N3 fit it.\n\n**What matches the claims**\n- **Size:** thickness, width, ratio, robot width and front silhouette all match for P, B1 and N1–N4.\n- **References:** P is identical to R3 '0' and B1 to R4 'B1' (zero deviation; no mismatches on 400k random points).\n- **Joint room:** my Euclidean 1.2-wall check gives the same disc radii and x ranges (N1 11.5, N2 10.75, N3 12.5, N4 12.25, B1 14.0).\n- **Gaps:** I recomputed them with the real torso meshes (T_bok_L.stl plus the rendered black plug, exact point-to-triangle distance). The rest gap is at least 3.70 for every arm. Over the swing the minimum is N1 1.77, N2 2.27, N3 2.36, N4 1.63; at +140.5 it is N1 1.55, N2 2.18, N3 2.29, N4 1.54. The claimed numbers are equal to or slightly more conservative than mine, so all gap rules are met.\n- **Shape quality:**\n  - **Smooth surfaces:** no creases, and every section exponent is at least 2.05.\n  - **Black tip:** fine on all arms (cap 9.1–9.5, edge angle at least 40.8°).\n  - **Printable walls:** the halves are hollow wherever they need to be.\n- **Old joints:** M1 and M2b fit none of the N arms, as claimed.\n\n**Corrections to the claims**\n- **Where the gap minimum is:** for N2, N3 and N4 the closest point over the swing is the black plug face (about r 8–10 from the axis), not the socket rim.\n- **N3/N4 rest gap:** the claimed 3.706 comes from the centre of the plug disc in the old model, which in reality is inside the arm's hole. The real white gap is 3.78 (N3) and 3.87 (N4).\n- **N1 M2b:** the claim leaves out the M12 washer's inner wall of 0.37.\n\n**Compact joint (C2), run for each shape — the new finding**\n- **N1:** fits, disc wall 2.93.\n- **N3:** fits, disc wall 3.67; C2t and C1 also fit.\n- **N4: does not fit as specified.** The hidden stop lug sticks 0.07 mm out of the arm at the hole edge. The cause is that XIN moved only the shell outward by 0.18 mm, but the joint stack did not move with it. I tested the fix: with the stack moved by the same 0.18 it fits, disc wall at least 3.5. C1 also fits as is.\n- **N2: does not fit.** The stop lug sticks out 0.19 mm. The arm's printed hub also sits 0.38 mm proud of the inner face, which the checker misses because it lets printed arm parts stick out on the inner side. With the stack moved out 0.2 the checker says it fits (wall 1.96), but the hub still needs trimming by 0.22 mm.\n\n**Cover-magnet posts:** with the standard 3.5 mm inset, N1, N2 and N3 leave too little wall behind the magnet on the inner half (1.55 / 1.40 / 1.49; 1.6 is required). Insets of 3.6 / 3.8 / 3.7 fix this and still clear the joint. N4 is fine at 3.5.\n\n**Side finding for the joint agent:** the printable plug R5/mech/stl/C2/PRINT_PLG_zatka.stl has a flat face at x 45.756. The real face follows the torso minus 1.0 mm, so the flat one would stand 3.37 mm proud at the top of the socket and sit 3.43 mm deep at the bottom.\n\nI did not edit variants_c.py: nothing in it is wrong; the failures are at the interface with the joint stack. My scripts and results are in /tmp/claude-0/gapwf/fin/R5/overenie_ruky/ (v1_dims_refs.py, v2_gap_mesh.py, v3_smooth.py, v4_tip_posts.py, v5_post_inset.py, v6_room_look.py, v7_disc_wall.py, run_fits.sh) with outputs in its out/ folder."
+    },
+    "verJ": {
+      "checked": [
+        {
+          "id": "J1",
+          "ok": false,
+          "numbers": "I verified these with my own scripts. Rotating cover 04, (x,r) distance on the mesh (pose-independent): T_bok_L 1.08, plug + ring 05 0.90 (seam 48.0 -> 48.9), plug screws 2.48. All meet the >= 0.8 rule. Arm sweep -51..140.5 deg in 1-deg steps. White gap arm-torso, rest / min(-45..135) / +140.5: B1 6.73 / 4.39 / 4.37 and R 6.71 / 4.22 / 4.02. The claimed 6.63/3.92/3.88 and 6.61/3.95/3.77 are conservative. Arm to plug+05 is >= 5.44 on B1 and >= 4.47 on R. Robot width is 149.6 (B1) and 154.6 (R). fit_c C2 at dx +2: FITS NO on both B1 and R, only because the screw tip is at 43.5. Visible lengths reproduce: 10.44 / 11.69 / 6.67 / 12.40.",
+          "joint_fits": "Cover 04 does not seat in the arm. Its back end is at x 55.0, but the arm's inner skin at r 13.4 lies further out at most azimuths. On B1 the cover stops before the skin at 110 of 180 azimuths (whole lower half plus front and back), leaving an open slit into the hollow arm of up to 1.67 mm (section out/rez_J1_B1_front.png). On R, N1, N2 and N4 the D26.8 cover is wider than the arm at axis height (fore-aft +-13.3 / 13.0 / 12.2 mm), so the D27.4 opening breaks through the arm's front and back edges, with slits up to 6.6-7.1 mm. The renders hide this because the arm is drawn as a closed solid. The cover also overlaps the shifted C2 hub ARM_naboj by 0.4 mm (x 54.6..55.0). Against M2b: 0.8 / 0.86, OK.",
+          "problems": "1) The claim 'back end >= 1.5 inside the arm' is false: open slits or edge breakout on every arm (see joint_fits). It needs a back end contoured to the inner skin, or a smaller diameter (about <= 22-23 for R and N arms). 2) Shifting the C2 stack +3 puts the screw tip at 43.5. DIN 6912 M4x20 is not in the verified stock list (only M4x16), and with a 0.5 washer the tip would sit exactly on the 40.0 limit. 3) Robot is 149.6 / 154.6 wide against a 146 base; the arms overhang the base outline. 4) The hub or cover must be trimmed by 0.4 mm."
+        },
+        {
+          "id": "J2",
+          "ok": true,
+          "numbers": "Cap back to C2 clutch disc back: B1 0.66, R 2.64, N1 2.61, N2 1.77, N3 2.95, N4 3.08 (all >= 0.3). Cap to M2b drive on B1: 0.69. Cap minimum thickness 1.395 at the chamfered rim (>= 1.2). Cap reaches x 67.87 against the arm's maximum of 71.8, so robot width is unchanged (143.6 / 148.6). Static parts are the same as K0, so the sweep equals K0: B1 3.72 / 1.35 / 1.32, R 3.70 / 1.27 / 1.09.",
+          "joint_fits": "The C2 stack is unchanged (fit_c B1/R FITS YES). The 0.66 gap on B1 holds only if mech does not lengthen the clutch disc.",
+          "problems": "Conditional OK. The D18.6 pocket goes right through the 1.2 cover wall: the cap's back sits 0.35 below the cover's inner skin, and the 0.3 shadow gap runs all round. So there is no ledge and no bonding face, and 'zalepený' (glued) is impossible as modelled. The 3 snap hooks are not modelled, and on B1 they would have to fit in the 0.66 above the clutch disc. It needs an inner ledge ring (about r 8.3..9.3, >= 0.3 above the disc) or modelled hooks."
+        },
+        {
+          "id": "J3",
+          "ok": false,
+          "numbers": "Clearances pass. Light ring to arm, exact over all poses: B1 1.385, R 1.046, N1 1.43, N2 1.92, N3 2.26, N4 1.54. These are about 0.05-0.08 below the claim because the ring mesh has a sharp corner at x 47.6, but all are >= 1.0; R is marginal. Sweep: B1 white 3.72 / 1.35 / 1.32, plug 1.40, ring 1.385. R: white 1.27 / 1.09, ring 1.046 at 130-140.5 deg.",
+          "joint_fits": "Collides with the drive at 6 o'clock (section out/rez_J3_6hod.png). The ring PCB penetrates the column tongue (stlp, part of T_spodok): 97 of 305 sampled points are inside. It is 0.25 from the rotating vertical drive shaft (< 0.3) and 0.33 from bearing B1. The D1.6 wire channel axis passes 0.01 from the vertical shaft axis, so the wires would run through the rotating shaft. The channel also lies in the plug's gear slot, where there is no plug material at all. No feasible wire route to the torso is modelled: behind the plug are the T_bok_L lip (r 11.25-14, x 39.1-40.6) and the column boss.",
+          "problems": "1) Not printable as one part. The PCB pocket (x 40.70-41.60) plus the ring slot (r 10.7-12.2, open to the face) leave only a 0.10 mm skin (x 40.6-40.7). The outer sleeve r 12.3-13.5 hangs on that skin alone and is cut open at 6 o'clock. 2) Thin walls: screw hole to PCB pocket 0.20, countersink to ring slot 0.48-1.0 (< 1.2). 3) The PCB cannot be assembled: it is trapped in a closed cavity, and the r 10-12.2 board does not pass through the r 10.7-12.2 slot. 4) No room for the LEDs: a WS2812B-2020 (2.0x2.0x0.84) on the PCB face overlaps both the plug and the ring base (ring at x 41.6 against PCB face 41.55, gap 0.05), and it is wider than the 1.3 ring, so it would give 4 hotspots. 5) Plug screws moved to r 8.6, but the column brass inserts stay at r 9.0, a 0.4 misalignment. That forces a T_spodok change, which the claim does not mention. 6) Light leaks: the pocket and ring are open into the gear slot and the torso interior. The 0.1 skin sits directly against the white T_bok_L lip, and the ring sides light the white socket wall, giving a risk of cyan glow through the white shell. 7) WS2812B-2020 stock is not checked, and the ring PCB is a custom fabricated board, not a stock part."
+        },
+        {
+          "id": "J4",
+          "ok": true,
+          "numbers": "Collar (rotating, mesh): T_bok_L 3.00, screws 0.97, plug 0.68 after my fix. The 0.68 is hidden inside the pocket at r 6.72 against the collar bore 7.4, so the sliding >= 0.3 rule applies. Collar to C2 PLG_kruzok 0.70. Collar to M2b 0.80 / 0.86. Sweep, same as K0: B1 3.72 / 1.35 / 1.32, R 3.70 / 1.27 / 1.09. Arm to J4 plug: B1 >= 1.56 (140.5: 1.50), R >= 1.66. Width 143.6 / 148.6. Hood radius rc: B1 17.28, R 17.89. Visible collar length reproduces: 5.94 / 7.21 / 3.10.",
+          "joint_fits": "Fixed by me: the plug pocket r_in was 6.52, which would shave 0.18 off the C2 ring PLG_kruzok and stop lug PLG_doraz (both r 6.7). Now 6.72; fit_c C2 B1/R FITS YES. The collar back end (x 52.0) does not reach the inner shell on the lower side: slit <= 0.37 on B1 (az 196-338), <= 1.41 on R, <= 3.2 on N2. Since collar and black top are one print, the collar must be extended or fused to the shell. The collar overlaps the C2 hub by 0.4; that is the same print, so OK.",
+          "problems": "Conditional OK. 1) The black top and white blade meet only across an open 0.5 seam. 'Lepenie alebo 2x M2' (glue or 2x M2) needs an internal lap or flange, which is not modelled. That flange is the load path from the hub in the black part to the white blade. 2) Claim text understates the black area: it reaches 26.8 mm down at the front edge and 34 mm in total, about 44 % of the inner half, not 'horných 20 mm' (the top 20 mm). 3) The 8 o'clock plug screw sits 0.99 deeper and needs a 1 mm shorter screw. 4) The pocket is now r 6.72-11.9, not 6.5-11.9."
+        },
+        {
+          "id": "J5",
+          "ok": false,
+          "numbers": "Arm to white plug: B1 1.092 at 135 and 1.000 at the +140.5 stop; R 1.234 / 1.099. This matches the claim; both are on the limit but pass (>= 1.0 / >= 0.9). White gap same as K0. Width 143.6 / 148.6.",
+          "joint_fits": "No stack change: C2 fits.",
+          "problems": "1) The M2 insert holes (D3.2 at r 9, x 38-42.6) sit in the plug neck r 11 and next to the cavity r 6.8. That leaves walls of 0.40 mm to the outside and 0.60 to the cavity (< 1.2), so the neck would crack. The C2 plug (neck 11, cavity 6.9) has the same problem. 2) 'Skrutky ... cez lem T_bok_L' (screws through the T_bok_L lip) is wrong: there is no T_bok_L material at r 9 (the lip is r >= 11.25). Behind the inserts is the column (stlp, part of T_spodok), whose blind insert holes would have to become through-holes, with screw heads at x < 34.4 inside the torso. 'Inak sa nič nemení' (nothing else changes) is therefore false. 3) Heat-set inserts do not melt into thermoset resin, so they must be epoxied."
+        }
+      ],
+      "fixes_applied": [
+        "J4 plug pocket inner radius changed from 6.52 to 6.72 in /tmp/claude-0/gapwf/fin/R5/klb/klb5.py (J4H pocket r_in, plus the docstring) so the pocket no longer cuts the C2 PLG_kruzok / PLG_doraz (r 6.7). Rebuilt with build_klb5.py J4: stl/J4/PLG_zatka_J4.stl and step are valid, volume 2895.12 -> 2898.70. Backups: klb5.py.bak, build_klb5.json.bak, stl/J4/*.stl.bak, step/J4/*.step.bak. chk_klb5.json and klb5_summary.json were not re-run; the collar-to-plug value there is still 0.88, the new value is 0.68 (hidden, sliding rule)."
+      ],
+      "summary": "I would not show J1, J3 or J5 to the user as buildable in their current form. J2 and J4 are OK, each with one open detail.\n\nI checked everything with my own scripts, sampling the real meshes and using the analytic arm. My baseline reproduces the shape sheets for today's joint (K0): B1 3.724 / 1.345 / 1.315 and R 3.703 / 1.271 / 1.089. Every clearance number in the five claims holds or is conservative, including J5 at exactly 1.000 at the stop and J3 at 1.046 on the round arm R. The failures are in fit, printability and packaging, not in clearances.\n\n- **J1:** the D26.8 cover does not seat in the arm. On B1 it ends before the arm's inner skin at 110 of 180 azimuths, leaving a slit into the hollow arm of up to 1.67 mm. On R and N1/N2/N4 it is wider than the arm, so the D27.4 opening breaks through the arm edges. The renders hide this because the arm is drawn solid. It also needs an M4x20 that is not in the verified stock list, and the robot becomes 149.6 / 154.6 wide on a 146 base.\n- **J3:** cannot be built as modelled. The ring board hits the column tongue (part of T_spodok), the wire channel runs through the rotating vertical drive shaft, and the plug's outer sleeve hangs on a 0.10 mm skin. The board is trapped in a closed cavity, the LEDs have no room, and the plug screws move to r 8.6 while the column inserts stay at r 9.0. Light would leak into the torso, and the custom ring board and its LEDs are not stock parts.\n- **J5:** the insert walls are 0.4 / 0.6 mm. The screws cannot go through the T_bok_L lip because it has no material at r 9; they would have to go through the column, which also has to change.\n- **J2:** clearances are fine. The cap sits in a through-hole with no ledge, so gluing is impossible as modelled and the snap hooks don't exist yet.\n- **J4:** after my fix, clearances and the C2 stack fit. The collar has to be extended to the inner shell, which is easy because it is the same print. The seam between the black top and the white blade has no lap or flange modelled.\n\nI made one fix. The J4 plug pocket inner radius was 6.52, which would have shaved 0.18 mm off the C2 ring and stop lug (both r 6.7); it is now 6.72 and the J4 plug is rebuilt, with .bak copies kept. I did not re-run the joint agent's own checks after it, so their files still show 0.88 for collar-to-plug; the new value is 0.68, hidden inside the pocket. J2 has no separate sweep because its static parts equal K0.\n\nScripts are in /tmp/claude-0/gapwf/fin/R5/overenie_klby/:\n- vc.py\n- chk_sweep.py\n- chk_print.py\n- chk_seat2.py\n- chk_j2.py\n- chk_j3b.py\n- chk_j4.py\n- chk_stack.py\n- chk_s2.py\n- chk_screws.py\n- chk_xr_arms.py\n- chk_vis.py\n- section_img.py\n\nResults:\n- /tmp/claude-0/gapwf/fin/R5/overenie_klby/out/overenie_summary.json\n- /tmp/claude-0/gapwf/fin/R5/overenie_klby/out3/sweep_<J>_<arm>.json\n\nSection images:\n- /tmp/claude-0/gapwf/fin/R5/overenie_klby/out/rez_J1_B1_front.png\n- /tmp/claude-0/gapwf/fin/R5/overenie_klby/out/rez_J3_6hod.png"
+    },
+    "img": {
+      "images": [
+        {
+          "path": "/tmp/claude-0/gapwf/fin/R5/img/final/v5_ruky.png",
+          "title_sk": "NOVA mini · ruky: plnšie, nie ploché, nie široké",
+          "content": "2400x2047. Six columns: P (original T3), B1 (the user's last pick), N1–N4 (new, rounder). Every arm has today's thin K0 joint and each row uses one scale. Rows: 1) upper robot from the front (ortho, top of the base faded); 2) 3/4 upper robot with the head turned 20° and the left arm raised 90°; 3) the arm alone from the outer side and the front; 4) the arm from above, which shows the cross-section (flat B1 vs round N). Under each column: thickness × width and robot width (P 155.3 in red), then a badge with the verifier's verdict: P orange 'ide, ale široká' (155 mm, homing stop gap 0.86 < 0.9); B1 green, flat (ratio 0.52); N1 green, C2 fits; N2 orange (stack +0.2 and the hub trimmed); N3 green (most joint room of the new arms); N4 orange (stack +0.18, verified)."
+        },
+        {
+          "path": "/tmp/claude-0/gapwf/fin/R5/img/final/v5_klby.png",
+          "title_sk": "NOVA mini · kĺb ramena: 5 nových nápadov",
+          "content": "2400x2112. Six columns, all on arm B1: K0 (today) and J1 cylinder like R08, J2 outer disc, J3 light ring, J4 black hinge, J5 hidden joint. Rows use the same camera across columns: front shoulder close-up (kfront), 3/4 with the arm hanging (kp34), 3/4 with the arm raised 90° (kp34r), and a small whole robot (R01 camera, shown as a photo tile). Under each column: what you see, robot width (J1 149.6 in red), and a badge from the joint verification: K0 grey (today); J1 red (cover does not seat in the arm, robot 150 mm); J2 orange (needs a ledge under the disc); J3 red (board and wires hit the drive); J4 orange (extend the collar, lap the seam); J5 red (insert walls 0.4 mm)."
+        },
+        {
+          "path": "/tmp/claude-0/gapwf/fin/R5/img/final/v5_kombinacie.png",
+          "title_sk": "NOVA mini · 3 kombinácie na výber (tvar + kĺb)",
+          "content": "2400x1839. Three cards, each with a large 3/4 hero render from the R01 camera (1000x1200 render, arms hanging, head turned 15°, studio gradient tile with floor shadow), a small front view of the whole robot, a close-up of the left shoulder cropped from the hero render, two numbers and a badge. 1) 'Vajíčko + čierny pánt' N3 + J4, marked 'môj tip': arm 19.0 × 27.6, robot 146.8; orange, 2 fixes (extend the collar to the arm wall, lap the seam). 2) 'Plný squircle + disk' N4 + J2: 18.6 × 27.2, robot 147.0; orange, 2 fixes (stack +0.18, ledge under the disc). 3) 'Kamienok + pánt + disk' N1 + J4 + J2: 18.4 × 26.9, robot 148.4; orange, 3 fixes. Only combinations whose parts passed verification are shown (no J1, J3, J5, P, B1)."
+        }
+      ],
+      "recommendation_sk": "Odporúčam N3 – vajíčko s kĺbom J4 – čierny pánt. Ruka je plná a oblá (19 × 27,6 mm namiesto plochej 16 × 31 mm), čierny vrch ruky s golierom pôsobí ako čierny kĺb na R01 a robot ostane úzky (146,8 mm, podstavec má 146 mm). Cena je viac práce v CAD, nie nákup: vnútorná polovica ruky sa rozdelí na čierny vrch a bielu časť, golier treba v tlači predĺžiť až po stenu ruky a šev dostane prekrytie na lepenie. Ak chceš ostať pri čistej reči B1, N4 s lesklým diskom J2 je modernejšia a pokojnejšia na pohľad, ale kĺb v ruke sa musí posunúť o 0,18 mm a pod disk treba doplniť osadenie. Kĺby J1 (valec ako R08), J3 (svetelný krúžok) a J5 (skrytý) sa v tejto podobe vyrobiť nedajú: J1 by robota rozšíril na 150 mm a jeho kryt nesedí v ruke, J3 naráža na pohon a J5 má steny 0,4 mm; pôvodná P pôsobí široko (155 mm) a B1 ostáva plochá.",
+      "scripts_dir": "/tmp/claude-0/gapwf/fin/R5/img/work/fin",
+      "notes": "Everything was written only inside /tmp/claude-0/gapwf/fin/R5 (img/work/fin and img/final).\n\n**Pipeline**\n- scene_v3_fin.py is an unchanged copy of R5/klb/work/scene_v3_k5.py: the approved v3 materials, lights and cameras. Its arm dispatcher is R5/klb/arms5.py. Its N1–N4 snapshot is byte-identical to R5/tvar/variants_c.py (checked with diff).\n- scene_fin.py is the joint agent's scene_klb5.py with these additions:\n  - new shots: fup (front of the upper robot), hup (3/4 upper robot, arm raised) and armlook (the shape agent's arm-alone views);\n  - parameters for camera target, direction, span and aspect;\n  - joint combinations such as 'J4+J2': the first joint supplies the plug, the second adds its arm-side parts and arm changes.\n- render_all.sh does every render: 48 samples, 3 threads, 1000 px or less, exposure −0.3 as on the earlier sheets. About 21 min in total (17:55–18:16). Renders are in img/work/fin/r/ with *_cam.json camera files.\n- sheets_fin.py builds the three sheets: `/opt/venv/cad/bin/python -B sheets_fin.py r <out_dir> [ruky|klby|komb]`.\n- Sheets are 2400 px wide so the columns stay big. Every render is at most 1000 px. I read all three sheets and the zoomed crops; there are no overlaps, clipping or missing diacritics. Font size is reduced automatically where a column idea is too long (J1).\n- Previews (8–12 samples, at most 400 px) are in img/work/fin/prev*/.\n\n**Where the badges come from**\n- Arms: overenie_ruky (variants_c.py itself is fine; failures are at the interface with the C2 stack).\n  - N2 and N4 are orange because their fixes are known: N4 stack shift +0.18 (verified); N2 stack shift +0.2 plus hub trim 0.22.\n  - N1 and N3 are green, but their cover-magnet post inset must change from 3.5 to 3.6 (N1) and 3.7 (N3). Too small for the badge; please carry it into CAD.\n  - P is orange: the arm-to-torso gap at the +140.5° homing stop is 0.86, below the 0.9 rule, and the robot is 155 mm wide.\n- Joints: overenie_klby. J1, J3 and J5 are red; J2 and J4 are conditional (orange). The J4 renders use the verifier's fixed plug (pocket r_in 6.72).\n\n**Combinations not checked by a verifier**\n- The verifier swept J4 only on B1 and on the round stand-in R; the joint agent says N1–N4 give the same values.\n- My own quick check with arms5:\n  - The D22 collar circle (r 11) lies inside the silhouette of every N arm.\n  - To meet the inner skin, the collar (same print as the black top and the hub) must reach x ≈ 53.7 on N1, 53.5 on N3 and 52.9 on N4. N2 would need 55.0, so it was left out of the combinations.\n  - Hood seam radius: N1 17.4, N3 17.0, N4 17.1.\n- J4+J2 together is assumed to work because the two touch different parts (J4: inner half and plug; J2: outer cover). No sweep was run for the pair.\n- With the N4 stack shifted +0.18, the J2 cap-to-clutch-disc gap is about 2.9 (3.08 − 0.18). That is an estimate, not a check.\n\n**What the renders hide**\n- Arms are drawn as closed solids. So the J1 slits and edge breakout, and the J4 collar slit, are invisible in the pictures; the badges state them instead.\n- J3 glow strength is the default 2.0."
+    },
+    "rev": {
+      "ok": true,
+      "fixed": [
+        "v5_kombinacie.png: in all three hero renders the base touched the bottom edge of the tile, so the robot looked cropped (span 1.10, target z -12.25). I re-rendered the three heroes at 1000x1200 px and 48 samples with target (6,-4,-19) and span 1.16. Same R01 camera direction, head turned 15°, arms hanging. They now have floor below the base and headroom above, like R01. The left-shoulder detail crop follows the new camera json. I also wrote the new framing into render_all.sh (backup render_all.sh.bak). The old heroes are in r/bak_hero/.",
+        "v5_klby.png: the three close-up rows (kfront / kp34 / kp34r) were transparent renders cut hard at the frame edges, so torso and arm ended in straight lines on the white card. They are now rounded photo tiles with the studio gradient, inset 10 px, the same style as the 'celý robot' row. Each row still uses one camera and one scale across columns.",
+        "v5_klby.png: J1's subtitle was shrunk to a smaller font to fit. I shortened it to 'čierny valec, ruka o 3 mm ďalej', so all column subtitles now use the same 18 px size.",
+        "v5_ruky.png: the P badge line 'robot 155 mm, doraz 0,86 < 0,9' was cryptic. It now reads '155 mm, pri doraze medzera len 0,86 mm'.",
+        "All three fixed sheets are written to /tmp/claude-0/gapwf/fin/R5/img/final/ (v5_ruky 2400x2047, v5_klby 2400x2041, v5_kombinacie 2400x1839) and I Read each one again. The originals are backed up in /tmp/claude-0/gapwf/fin/R5/img/final_bak_pred_rev/ and the script in work/fin/sheets_fin.py.bak.",
+        "Checked and found correct, so not changed: every number on all three sheets matches the data (thickness × width, robot width, J1 149,6 and P 155,3 in red). The badges match both verifications (P orange; B1/N1/N3 green; N2/N4 orange with the verified stack shift; K0 grey; J1/J3/J5 red; J2/J4 orange). Slovak spelling and diacritics are correct everywhere, including the „…“ quotes. Head, neck, torso and base are visible and the same in every render. Labels never cover the robot.",
+        "Same scale per row, measured on the renders: rows 1 and 2 of v5_ruky use one camera (front ortho 170 mm, and one 3/4 camera). Robot width measured from the pixels: P 155.4, B1 143.9, N1 148.1, N2 148.1, N3 146.9, N4 146.9, which matches the claims. The arm-alone and top-view rows are 12 px/mm. Measured sections: P 23.2×33.7, B1 16.3×31.1, N1 18.6×27.0, N2 18.6×24.5, N3 19.1×27.8, N4 18.8×27.3 (anti-aliasing adds about 0.1–0.2), which matches the stated sizes and ratios."
+      ],
+      "remaining": [
+        "v5_ruky.png: in rows 1–2 (front and 3/4 robot) the four new arms N1–N4 look almost the same, because their thickness only ranges from 18.4 to 19.0 mm. They only clearly differ in rows 3–4 (outer side and top view): N2 is the narrowest, N3 the egg taper, N4 the squircle top view. N1 and N4 are also similar from the outer side. This comes from the shapes, not the layout. A caption or an outline overlay could point the eye to rows 3–4.",
+        "v5_kombinacie.png card 1 (N3 + J4): the 'detail ľavého ramena' looks at the left arm from outside, so it shows the black collar but hardly the black top of the inner half, which is J4's main feature. The two-tone hinge is clearly visible on the right arm in the big hero. I kept the left shoulder in all three cards for consistency. If wanted, card 1 could crop the right shoulder instead.",
+        "Small details the badges leave out (verification details, not shown so the text stays short): N1, N2 and N3 need the cover-magnet posts inset 3.6, 3.8 and 3.7 mm (wall behind the magnet 1.55, 1.40 and 1.49 at 3.5). J4 needs a 1 mm shorter plug screw at 8 o'clock. The J1 renders show the arm as a closed solid, which hides the slits the verifier found (J1 is red anyway).",
+        "Colour thresholds for robot width differ between sheets: red above 150 on v5_ruky, above 146 on v5_klby. Nothing on screen contradicts itself (only P 155,3 and J1 149,6 are red), but N1 at 148,4 is black while J1 at 149,6 is red."
+      ]
+    }
+  },
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Návrhy"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 2,
+      "title": "Overenie"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 3,
+      "title": "Obrázky"
+    },
+    {
+      "type": "workflow_phase",
+      "index": 4,
+      "title": "Kontrola"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "návrh: guľatejšie ruky",
+      "phaseIndex": 1,
+      "phaseTitle": "Návrhy",
+      "agentId": "a36e457bb7d8bfb95",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795876586034,
+      "queuedAt": 1795876586003,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "/tmp/claude-0/gapwf/fin/R5/tvar/variants_c.py",
+      "promptPreview": "PROJECT: NOVA mini desktop robot. User language Slovak; every text on images in Slovak WITH diacritics. The user is a hobbyist who judges by LOOK: modern, clean, beautiful, like the target image R01. Be visual; keep text on images short.\nFrame B: mm, Z up, FRONT = -Y, robot LEFT = +X. Shoulder axis parallel to X through (y 3.0, z -17.0). Torso surface on the axis x 46.756. Left side values; right …",
+      "promptFramed": true,
+      "lastProgressAt": 1795879425232,
+      "tokens": 415444,
+      "toolCalls": 158,
+      "durationMs": 2839197,
+      "resultPreview": "{\"module\":\"/tmp/claude-0/gapwf/fin/R5/tvar/variants_c.py\",\"variants\":[{\"id\":\"P\",\"name_sk\":\"P – pôvodná (T3)\",\"idea_sk\":\"Pôvodná ruka podľa R02, schválená skôr. Plná a oblá, ale robot pôsobil široko.\",\"thickness_max\":23.02,\"width_max\":33.56,\"ratio_t_w\":0.686,\"gap_rest\":3.702,\"gap_min_swing\":1.001,\"arm_dx\":-1,\"robot_width\":155.34,\"params\":\"reference = R3 variants.py '0' (delegated; asserted identica…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "kĺb: kompaktný zo skladových dielov",
+      "phaseIndex": 1,
+      "phaseTitle": "Návrhy",
+      "agentId": "ab6782a119e52c6d2",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795876586034,
+      "queuedAt": 1795876586003,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "CHOSEN = C2 (stack.py build('C2')). Frame B, LEFT arm at re…",
+      "promptPreview": "PROJECT: NOVA mini desktop robot. User language Slovak; every text on images in Slovak WITH diacritics. The user is a hobbyist who judges by LOOK: modern, clean, beautiful, like the target image R01. Be visual; keep text on images short.\nFrame B: mm, Z up, FRONT = -Y, robot LEFT = +X. Shoulder axis parallel to X through (y 3.0, z -17.0). Torso surface on the axis x 46.756. Left side values; right …",
+      "promptFramed": true,
+      "lastProgressAt": 1795880170445,
+      "tokens": 523097,
+      "toolCalls": 102,
+      "durationMs": 3584405,
+      "resultPreview": "{\"stack\":\"CHOSEN = C2 (stack.py build('C2')). Frame B, LEFT arm at rest, arm dx -1.0 (the stack moves with the arm: shift = dx+1, allowed -0.5..+1.0 by the screw-tip window). The right side is the mirror x -> -x.\\n\\nFunction is the same as B1+/M2b, rebuilt only from in-stock parts.\\n\\nShaft support (replaces the MR74 pair):\\n- A1 = one 694ZZ 4x11x4 in a new D11 bore in the plug at x 44.54..48.54. …"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "návrh: výraznejšie kĺby",
+      "phaseIndex": 1,
+      "phaseTitle": "Návrhy",
+      "agentId": "a2452ad913cbd8388",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795879425316,
+      "queuedAt": 1795876586004,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "/tmp/claude-0/gapwf/fin/R5/klb/klb5.py",
+      "promptPreview": "PROJECT: NOVA mini desktop robot. User language Slovak; every text on images in Slovak WITH diacritics. The user is a hobbyist who judges by LOOK: modern, clean, beautiful, like the target image R01. Be visual; keep text on images short.\nFrame B: mm, Z up, FRONT = -Y, robot LEFT = +X. Shoulder axis parallel to X through (y 3.0, z -17.0). Torso surface on the axis x 46.756. Left side values; right …",
+      "promptFramed": true,
+      "lastProgressAt": 1795883584212,
+      "tokens": 473721,
+      "toolCalls": 100,
+      "durationMs": 4158896,
+      "resultPreview": "{\"module\":\"/tmp/claude-0/gapwf/fin/R5/klb/klb5.py\",\"meshes_dir\":\"/tmp/claude-0/gapwf/fin/R5/klb/stl\",\"variants\":[{\"id\":\"J1\",\"name_sk\":\"J1 – pôvodný kĺb R08\",\"idea_sk\":\"Ako na R01 a R08: z trupu vystupuje čierny prechodový krúžok 05 so skosením a na ruke je veľký čierny kryt kĺbu 04 so stupňom. Spolu pôsobia ako jeden čierny valec Ø26,8 s drážkou. Ruka je o 3 mm ďalej od trupu, takže valec je dobre…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 4,
+      "label": "overenie: ruky",
+      "phaseIndex": 2,
+      "phaseTitle": "Overenie",
+      "agentId": "ac4159c598492a053",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795883584231,
+      "queuedAt": 1795883584222,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I reproduced most of the shape claims with my own scripts, …",
+      "promptPreview": "PROJECT: NOVA mini desktop robot. User language Slovak; every text on images in Slovak WITH diacritics. The user is a hobbyist who judges by LOOK: modern, clean, beautiful, like the target image R01. Be visual; keep text on images short.\nFrame B: mm, Z up, FRONT = -Y, robot LEFT = +X. Shoulder axis parallel to X through (y 3.0, z -17.0). Torso surface on the axis x 46.756. Left side values; right …",
+      "promptFramed": true,
+      "lastProgressAt": 1795887727930,
+      "tokens": 325597,
+      "toolCalls": 65,
+      "durationMs": 4143698,
+      "resultPreview": "{\"checked\":[{\"id\":\"P\",\"ok\":true,\"numbers\":\"Own checks: thickness 23.021 x width 33.557, ratio 0.686. Identical to R3 '0': 0.0 deviation in section, profile, pebble_rows, both half_rows, tip plane, to_world/to_local (both arms); 0 inside_local mismatches on 400k random points, also at inset 1.2. Gap with real meshes (T_bok_L.stl white + R2c zatka.stl black plug face, exact point-triangle distance):…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 5,
+      "label": "overenie: kĺby",
+      "phaseIndex": 2,
+      "phaseTitle": "Overenie",
+      "agentId": "acaadc63b5c88ab0f",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795883584231,
+      "queuedAt": 1795883584223,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "I would not show J1, J3 or J5 to the user as buildable in t…",
+      "promptPreview": "PROJECT: NOVA mini desktop robot. User language Slovak; every text on images in Slovak WITH diacritics. The user is a hobbyist who judges by LOOK: modern, clean, beautiful, like the target image R01. Be visual; keep text on images short.\nFrame B: mm, Z up, FRONT = -Y, robot LEFT = +X. Shoulder axis parallel to X through (y 3.0, z -17.0). Torso surface on the axis x 46.756. Left side values; right …",
+      "promptFramed": true,
+      "lastProgressAt": 1795887779819,
+      "tokens": 429749,
+      "toolCalls": 133,
+      "durationMs": 4193419,
+      "resultPreview": "{\"checked\":[{\"id\":\"J1\",\"ok\":false,\"numbers\":\"I verified these with my own scripts. Rotating cover 04, (x,r) distance on the mesh (pose-independent): T_bok_L 1.08, plug + ring 05 0.90 (seam 48.0 -> 48.9), plug screws 2.48. All meet the >= 0.8 rule. Arm sweep -51..140.5 deg in 1-deg steps. White gap arm-torso, rest / min(-45..135) / +140.5: B1 6.73 / 4.39 / 4.37 and R 6.71 / 4.22 / 4.02. The claimed…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 6,
+      "label": "obrázky",
+      "phaseIndex": 3,
+      "phaseTitle": "Obrázky",
+      "agentId": "aae60530bf28c2dc4",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795887779829,
+      "queuedAt": 1795887779824,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "lastToolSummary": "Odporúčam N3 – vajíčko s kĺbom J4 – čierny pánt. Ruka je pl…",
+      "promptPreview": "PROJECT: NOVA mini desktop robot. User language Slovak; every text on images in Slovak WITH diacritics. The user is a hobbyist who judges by LOOK: modern, clean, beautiful, like the target image R01. Be visual; keep text on images short.\nFrame B: mm, Z up, FRONT = -Y, robot LEFT = +X. Shoulder axis parallel to X through (y 3.0, z -17.0). Torso surface on the axis x 46.756. Left side values; right …",
+      "promptFramed": true,
+      "lastProgressAt": 1795889899049,
+      "tokens": 306249,
+      "toolCalls": 71,
+      "durationMs": 2119219,
+      "resultPreview": "{\"images\":[{\"path\":\"/tmp/claude-0/gapwf/fin/R5/img/final/v5_ruky.png\",\"title_sk\":\"NOVA mini · ruky: plnšie, nie ploché, nie široké\",\"content\":\"2400x2047. Six columns: P (original T3), B1 (the user's last pick), N1–N4 (new, rounder). Every arm has today's thin K0 joint and each row uses one scale. Rows: 1) upper robot from the front (ortho, top of the base faded); 2) 3/4 upper robot with the head t…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 7,
+      "label": "kontrola",
+      "phaseIndex": 4,
+      "phaseTitle": "Kontrola",
+      "agentId": "a22429601bf766ca1",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795889899059,
+      "queuedAt": 1795889899054,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "PROJECT: NOVA mini desktop robot. User language Slovak; every text on images in Slovak WITH diacritics. The user is a hobbyist who judges by LOOK: modern, clean, beautiful, like the target image R01. Be visual; keep text on images short.\nFrame B: mm, Z up, FRONT = -Y, robot LEFT = +X. Shoulder axis parallel to X through (y 3.0, z -17.0). Torso surface on the axis x 46.756. Left side values; right …",
+      "promptFramed": true,
+      "lastProgressAt": 1795890568710,
+      "tokens": 218667,
+      "toolCalls": 59,
+      "durationMs": 669650,
+      "resultPreview": "{\"ok\":true,\"fixed\":[\"v5_kombinacie.png: in all three hero renders the base touched the bottom edge of the tile, so the robot looked cropped (span 1.10, target z -12.25). I re-rendered the three heroes at 1000x1200 px and 48 samples with target (6,-4,-19) and span 1.16. Same R01 camera direction, head turned 15°, arms hanging. They now have floor below the base and headroom above, like R01. The lef…"
+    }
+  ],
+  "totalTokens": 2692524,
+  "totalToolCalls": 688
+}

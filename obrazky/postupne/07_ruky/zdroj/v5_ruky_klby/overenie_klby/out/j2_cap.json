@@ -1,0 +1,110 @@
+{
+ "B1": {
+  "dx": -1.0,
+  "cap_thick_min": 1.395,
+  "cap_thick_rim": 1.395,
+  "cap_back_min_x": 62.61,
+  "cover_inner_skin_at_cap": [
+   62.96,
+   66.462
+  ],
+  "cap_back_below_inner_skin": 0.35,
+  "pocket_floor_x": 62.31,
+  "pocket_through_cover_wall": true,
+  "cap_vs_C2_disc": 0.66,
+  "C2_disc_r": 9.6,
+  "cap_vs_M2b_drive": 0.689,
+  "cap_max_x": 67.869,
+  "arm_max_x": 71.8
+ },
+ "R": {
+  "dx": -1.0,
+  "cap_thick_min": 1.395,
+  "cap_thick_rim": 1.395,
+  "cap_back_min_x": 64.585,
+  "cover_inner_skin_at_cap": [
+   64.935,
+   68.935
+  ],
+  "cap_back_below_inner_skin": 0.35,
+  "pocket_floor_x": 64.285,
+  "pocket_through_cover_wall": true,
+  "cap_vs_C2_disc": 2.635,
+  "C2_disc_r": 9.6,
+  "cap_vs_M2b_drive": 2.946,
+  "cap_max_x": 70.338,
+  "arm_max_x": 74.29
+ },
+ "N1": {
+  "dx": -1.0,
+  "cap_thick_min": 1.395,
+  "cap_thick_rim": 1.395,
+  "cap_back_min_x": 64.557,
+  "cover_inner_skin_at_cap": [
+   64.907,
+   69.078
+  ],
+  "cap_back_below_inner_skin": 0.35,
+  "pocket_floor_x": 64.257,
+  "pocket_through_cover_wall": true,
+  "cap_vs_C2_disc": 2.607,
+  "C2_disc_r": 9.6,
+  "cap_vs_M2b_drive": 3.018,
+  "cap_max_x": 70.487,
+  "arm_max_x": 74.18
+ },
+ "N2": {
+  "dx": -1.0,
+  "cap_thick_min": 1.395,
+  "cap_thick_rim": 1.395,
+  "cap_back_min_x": 63.721,
+  "cover_inner_skin_at_cap": [
+   64.071,
+   68.776
+  ],
+  "cap_back_below_inner_skin": 0.35,
+  "pocket_floor_x": 63.421,
+  "pocket_through_cover_wall": true,
+  "cap_vs_C2_disc": 1.771,
+  "C2_disc_r": 9.6,
+  "cap_vs_M2b_drive": 2.84,
+  "cap_max_x": 70.186,
+  "arm_max_x": 73.94
+ },
+ "N3": {
+  "dx": -1.0,
+  "cap_thick_min": 1.395,
+  "cap_thick_rim": 1.395,
+  "cap_back_min_x": 64.899,
+  "cover_inner_skin_at_cap": [
+   65.249,
+   69.108
+  ],
+  "cap_back_below_inner_skin": 0.35,
+  "pocket_floor_x": 64.599,
+  "pocket_through_cover_wall": true,
+  "cap_vs_C2_disc": 2.949,
+  "C2_disc_r": 9.6,
+  "cap_vs_M2b_drive": 3.335,
+  "cap_max_x": 70.531,
+  "arm_max_x": 73.41
+ },
+ "N4": {
+  "dx": -1.0,
+  "cap_thick_min": 1.395,
+  "cap_thick_rim": 1.395,
+  "cap_back_min_x": 65.028,
+  "cover_inner_skin_at_cap": [
+   65.378,
+   68.772
+  ],
+  "cap_back_below_inner_skin": 0.35,
+  "pocket_floor_x": 64.728,
+  "pocket_through_cover_wall": true,
+  "cap_vs_C2_disc": 3.078,
+  "C2_disc_r": 9.6,
+  "cap_vs_M2b_drive": 3.1,
+  "cap_max_x": 70.188,
+  "arm_max_x": 73.49
+ }
+}

@@ -1,0 +1,562 @@
+{
+ "N1": {
+  "name": "N1 – menší kamienok",
+  "dx": -1.0,
+  "thickness_max": 18.4,
+  "thickness_max_at_u": 0.244,
+  "width_max": 26.9,
+  "width_max_at_u": 0.357,
+  "ratio_t_w": 0.684,
+  "thickness_at_joint_u022": 18.38,
+  "width_at_joint_u022": 25.82,
+  "inner_half_at_joint": 9.19,
+  "outer_half_at_joint": 9.19,
+  "seam_x_local_at_joint": -2.14,
+  "inner_face_x_local_at_joint": -11.331,
+  "table": [
+   {
+    "u": 0.05,
+    "thick": 15.01,
+    "width": 17.8,
+    "seam_x": -2.14,
+    "inner_face_x": -9.65
+   },
+   {
+    "u": 0.1,
+    "thick": 17.03,
+    "width": 21.75,
+    "seam_x": -2.14,
+    "inner_face_x": -10.66
+   },
+   {
+    "u": 0.22,
+    "thick": 18.38,
+    "width": 25.82,
+    "seam_x": -2.14,
+    "inner_face_x": -11.33
+   },
+   {
+    "u": 0.3,
+    "thick": 18.3,
+    "width": 26.74,
+    "seam_x": -2.14,
+    "inner_face_x": -11.29
+   },
+   {
+    "u": 0.4,
+    "thick": 17.83,
+    "width": 26.82,
+    "seam_x": -2.14,
+    "inner_face_x": -11.06
+   },
+   {
+    "u": 0.5,
+    "thick": 17.16,
+    "width": 26.36,
+    "seam_x": -2.14,
+    "inner_face_x": -10.72
+   },
+   {
+    "u": 0.6,
+    "thick": 16.19,
+    "width": 25.43,
+    "seam_x": -2.14,
+    "inner_face_x": -10.24
+   },
+   {
+    "u": 0.7,
+    "thick": 14.83,
+    "width": 23.81,
+    "seam_x": -2.14,
+    "inner_face_x": -9.56
+   },
+   {
+    "u": 0.8,
+    "thick": 12.93,
+    "width": 21.19,
+    "seam_x": -2.14,
+    "inner_face_x": -8.61
+   },
+   {
+    "u": 0.9,
+    "thick": 10.09,
+    "width": 16.8,
+    "seam_x": -2.14,
+    "inner_face_x": -7.19
+   },
+   {
+    "u": 0.95,
+    "thick": 7.83,
+    "width": 13.07,
+    "seam_x": -2.14,
+    "inner_face_x": -6.06
+   }
+  ],
+  "innermost_world_x": 48.887,
+  "innermost_u": 0.09,
+  "outermost_world_x": 74.183,
+  "outermost_u": 0.871,
+  "robot_width_over_arms": 148.37,
+  "arm_z_range_world": [
+   -71.09,
+   -0.03
+  ],
+  "front_view_gap_at_axis": 2.99,
+  "axis_skin_x": [
+   49.85,
+   68.61
+  ],
+  "axis_inside_wall1.2_x": [
+   51.07,
+   67.39
+  ],
+  "axis_inside_wall1.6_x": [
+   51.48,
+   66.98
+  ],
+  "gap_rest": 3.715,
+  "gap_rest_at": [
+   49.26,
+   1.54,
+   -30.92
+  ],
+  "gap_min_-45_135": 1.774,
+  "gap_min_angle": 135.0,
+  "gap_min_at": [
+   48.57,
+   8.29,
+   -29.96
+  ],
+  "gap_at_-45": 3.671,
+  "gap_at_135": 1.774,
+  "gap_at_140.5": 1.552,
+  "gap_min_-51_142": 1.496,
+  "gap_min_-51_142_angle": 142.0,
+  "gap_per_10deg": {
+   "0": 3.72,
+   "130": 2.0,
+   "140": 1.57
+  },
+  "fast": true
+ },
+ "N2": {
+  "name": "N2 – oblý valček",
+  "dx": -1.0,
+  "thickness_max": 18.4,
+  "thickness_max_at_u": 0.21,
+  "width_max": 24.4,
+  "width_max_at_u": 0.238,
+  "ratio_t_w": 0.754,
+  "thickness_at_joint_u022": 18.39,
+  "width_at_joint_u022": 24.37,
+  "inner_half_at_joint": 9.2,
+  "outer_half_at_joint": 9.2,
+  "seam_x_local_at_joint": -2.29,
+  "inner_face_x_local_at_joint": -11.488,
+  "table": [
+   {
+    "u": 0.05,
+    "thick": 13.21,
+    "width": 16.78,
+    "seam_x": -2.29,
+    "inner_face_x": -8.9
+   },
+   {
+    "u": 0.1,
+    "thick": 16.59,
+    "width": 21.35,
+    "seam_x": -2.29,
+    "inner_face_x": -10.59
+   },
+   {
+    "u": 0.22,
+    "thick": 18.39,
+    "width": 24.37,
+    "seam_x": -2.29,
+    "inner_face_x": -11.49
+   },
+   {
+    "u": 0.3,
+    "thick": 18.05,
+    "width": 24.23,
+    "seam_x": -2.29,
+    "inner_face_x": -11.32
+   },
+   {
+    "u": 0.4,
+    "thick": 17.53,
+    "width": 23.81,
+    "seam_x": -2.29,
+    "inner_face_x": -11.06
+   },
+   {
+    "u": 0.5,
+    "thick": 16.91,
+    "width": 23.28,
+    "seam_x": -2.29,
+    "inner_face_x": -10.75
+   },
+   {
+    "u": 0.6,
+    "thick": 16.07,
+    "width": 22.45,
+    "seam_x": -2.29,
+    "inner_face_x": -10.33
+   },
+   {
+    "u": 0.7,
+    "thick": 14.82,
+    "width": 21.04,
+    "seam_x": -2.29,
+    "inner_face_x": -9.7
+   },
+   {
+    "u": 0.8,
+    "thick": 12.88,
+    "width": 18.6,
+    "seam_x": -2.29,
+    "inner_face_x": -8.73
+   },
+   {
+    "u": 0.9,
+    "thick": 9.68,
+    "width": 14.22,
+    "seam_x": -2.29,
+    "inner_face_x": -7.13
+   },
+   {
+    "u": 0.95,
+    "thick": 7.04,
+    "width": 10.44,
+    "seam_x": -2.29,
+    "inner_face_x": -5.81
+   }
+  ],
+  "innermost_world_x": 48.914,
+  "innermost_u": 0.119,
+  "outermost_world_x": 73.936,
+  "outermost_u": 0.845,
+  "robot_width_over_arms": 147.87,
+  "arm_z_range_world": [
+   -71.03,
+   -0.47
+  ],
+  "front_view_gap_at_axis": 2.82,
+  "axis_skin_x": [
+   49.67,
+   68.39
+  ],
+  "axis_inside_wall1.2_x": [
+   50.89,
+   67.17
+  ],
+  "axis_inside_wall1.6_x": [
+   51.3,
+   66.77
+  ],
+  "gap_rest": 3.718,
+  "gap_rest_at": [
+   49.26,
+   1.97,
+   -30.96
+  ],
+  "gap_min_-45_135": 2.244,
+  "gap_min_angle": 135.0,
+  "gap_min_at": [
+   47.02,
+   5.6,
+   -24.8
+  ],
+  "gap_at_-45": 3.549,
+  "gap_at_135": 2.244,
+  "gap_at_140.5": 2.136,
+  "gap_min_-51_142": 2.106,
+  "gap_min_-51_142_angle": 142.0,
+  "gap_per_10deg": {
+   "0": 3.72,
+   "130": 2.35,
+   "140": 2.15
+  },
+  "fast": true
+ },
+ "N3": {
+  "name": "N3 – vajíčko",
+  "dx": -1.0,
+  "thickness_max": 19.0,
+  "thickness_max_at_u": 0.221,
+  "width_max": 27.6,
+  "width_max_at_u": 0.246,
+  "ratio_t_w": 0.688,
+  "thickness_at_joint_u022": 19.0,
+  "width_at_joint_u022": 27.51,
+  "inner_half_at_joint": 9.88,
+  "outer_half_at_joint": 9.12,
+  "seam_x_local_at_joint": -1.37,
+  "inner_face_x_local_at_joint": -11.255,
+  "table": [
+   {
+    "u": 0.05,
+    "thick": 12.87,
+    "width": 17.88,
+    "seam_x": -1.37,
+    "inner_face_x": -8.07
+   },
+   {
+    "u": 0.1,
+    "thick": 16.55,
+    "width": 23.23,
+    "seam_x": -1.37,
+    "inner_face_x": -9.98
+   },
+   {
+    "u": 0.22,
+    "thick": 19.0,
+    "width": 27.51,
+    "seam_x": -1.37,
+    "inner_face_x": -11.25
+   },
+   {
+    "u": 0.3,
+    "thick": 18.58,
+    "width": 27.31,
+    "seam_x": -1.37,
+    "inner_face_x": -11.03
+   },
+   {
+    "u": 0.4,
+    "thick": 17.76,
+    "width": 26.3,
+    "seam_x": -1.37,
+    "inner_face_x": -10.61
+   },
+   {
+    "u": 0.5,
+    "thick": 16.69,
+    "width": 24.94,
+    "seam_x": -1.37,
+    "inner_face_x": -10.05
+   },
+   {
+    "u": 0.6,
+    "thick": 15.3,
+    "width": 23.08,
+    "seam_x": -1.37,
+    "inner_face_x": -9.33
+   },
+   {
+    "u": 0.7,
+    "thick": 13.5,
+    "width": 20.57,
+    "seam_x": -1.37,
+    "inner_face_x": -8.4
+   },
+   {
+    "u": 0.8,
+    "thick": 11.18,
+    "width": 17.2,
+    "seam_x": -1.37,
+    "inner_face_x": -7.19
+   },
+   {
+    "u": 0.9,
+    "thick": 7.97,
+    "width": 12.39,
+    "seam_x": -1.37,
+    "inner_face_x": -5.52
+   },
+   {
+    "u": 0.95,
+    "thick": 5.65,
+    "width": 8.82,
+    "seam_x": -1.37,
+    "inner_face_x": -4.31
+   }
+  ],
+  "innermost_world_x": 49.394,
+  "innermost_u": 0.136,
+  "outermost_world_x": 73.774,
+  "outermost_u": 0.853,
+  "robot_width_over_arms": 147.55,
+  "arm_z_range_world": [
+   -70.82,
+   -0.3
+  ],
+  "front_view_gap_at_axis": 3.06,
+  "axis_skin_x": [
+   49.92,
+   69.25
+  ],
+  "axis_inside_wall1.2_x": [
+   51.14,
+   68.03
+  ],
+  "axis_inside_wall1.6_x": [
+   51.55,
+   67.62
+  ],
+  "gap_rest": 4.077,
+  "gap_rest_at": [
+   45.89,
+   2.4,
+   -17.6
+  ],
+  "gap_min_-45_135": 2.69,
+  "gap_min_angle": 135.0,
+  "gap_min_at": [
+   47.09,
+   4.8,
+   -24.8
+  ],
+  "gap_at_-45": 3.806,
+  "gap_at_135": 2.69,
+  "gap_at_140.5": 2.611,
+  "gap_min_-51_142": 2.591,
+  "gap_min_-51_142_angle": 142.0,
+  "gap_per_10deg": {
+   "0": 4.08,
+   "130": 2.77,
+   "140": 2.62
+  },
+  "fast": true
+ },
+ "N4": {
+  "name": "N4 – fazuľka",
+  "dx": -1.0,
+  "thickness_max": 18.6,
+  "thickness_max_at_u": 0.201,
+  "width_max": 26.4,
+  "width_max_at_u": 0.246,
+  "ratio_t_w": 0.705,
+  "thickness_at_joint_u022": 18.57,
+  "width_at_joint_u022": 26.31,
+  "inner_half_at_joint": 9.28,
+  "outer_half_at_joint": 9.28,
+  "seam_x_local_at_joint": -2.21,
+  "inner_face_x_local_at_joint": -11.492,
+  "table": [
+   {
+    "u": 0.05,
+    "thick": 13.38,
+    "width": 16.94,
+    "seam_x": -2.21,
+    "inner_face_x": -8.9
+   },
+   {
+    "u": 0.1,
+    "thick": 16.85,
+    "width": 22.11,
+    "seam_x": -2.21,
+    "inner_face_x": -10.63
+   },
+   {
+    "u": 0.22,
+    "thick": 18.57,
+    "width": 26.31,
+    "seam_x": -2.21,
+    "inner_face_x": -11.49
+   },
+   {
+    "u": 0.3,
+    "thick": 18.22,
+    "width": 26.23,
+    "seam_x": -2.21,
+    "inner_face_x": -11.32
+   },
+   {
+    "u": 0.4,
+    "thick": 17.69,
+    "width": 25.78,
+    "seam_x": -2.21,
+    "inner_face_x": -11.06
+   },
+   {
+    "u": 0.5,
+    "thick": 16.94,
+    "width": 25.06,
+    "seam_x": -2.34,
+    "inner_face_x": -10.8
+   },
+   {
+    "u": 0.6,
+    "thick": 15.86,
+    "width": 23.9,
+    "seam_x": -2.64,
+    "inner_face_x": -10.57
+   },
+   {
+    "u": 0.7,
+    "thick": 14.35,
+    "width": 22.03,
+    "seam_x": -3.11,
+    "inner_face_x": -10.29
+   },
+   {
+    "u": 0.8,
+    "thick": 12.19,
+    "width": 19.1,
+    "seam_x": -3.77,
+    "inner_face_x": -9.87
+   },
+   {
+    "u": 0.9,
+    "thick": 8.94,
+    "width": 14.3,
+    "seam_x": -4.6,
+    "inner_face_x": -9.07
+   },
+   {
+    "u": 0.95,
+    "thick": 6.43,
+    "width": 10.4,
+    "seam_x": -5.08,
+    "inner_face_x": -8.3
+   }
+  ],
+  "innermost_world_x": 48.862,
+  "innermost_u": 0.119,
+  "outermost_world_x": 72.283,
+  "outermost_u": 0.716,
+  "robot_width_over_arms": 144.57,
+  "arm_z_range_world": [
+   -71.71,
+   -0.44
+  ],
+  "front_view_gap_at_axis": 2.8,
+  "axis_skin_x": [
+   49.65,
+   68.55
+  ],
+  "axis_inside_wall1.2_x": [
+   50.88,
+   67.34
+  ],
+  "axis_inside_wall1.6_x": [
+   51.29,
+   66.93
+  ],
+  "gap_rest": 3.714,
+  "gap_rest_at": [
+   49.26,
+   1.39,
+   -30.91
+  ],
+  "gap_min_-45_135": 2.026,
+  "gap_min_angle": 135.0,
+  "gap_min_at": [
+   47.16,
+   4.8,
+   -25.2
+  ],
+  "gap_at_-45": 3.391,
+  "gap_at_135": 2.026,
+  "gap_at_140.5": 1.942,
+  "gap_min_-51_142": 1.92,
+  "gap_min_-51_142_angle": 142.0,
+  "gap_per_10deg": {
+   "0": 3.71,
+   "130": 2.11,
+   "140": 1.95
+  },
+  "fast": true
+ }
+}

@@ -1,0 +1,462 @@
+{
+ "B1": {
+  "DRV_unasac": {
+   "outside_pts": 0,
+   "wall_out": 2.095,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_1": {
+   "outside_pts": 0,
+   "wall_out": 2.255,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_2": {
+   "outside_pts": 0,
+   "wall_out": 2.906,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_3": {
+   "outside_pts": 0,
+   "wall_out": 3.904,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_4": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_5": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_6": {
+   "outside_pts": 0,
+   "wall_out": 3.778,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_7": {
+   "outside_pts": 0,
+   "wall_out": 2.798,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "BRG_6700_vonk": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 2.184,
+   "req": [
+    1.2,
+    1.2
+   ]
+  },
+  "ARM_podlozka_M8": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.2,
+    1.2
+   ]
+  }
+ },
+ "N1": {
+  "DRV_unasac": {
+   "outside_pts": 0,
+   "wall_out": 2.933,
+   "wall_in": 3.408,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_1": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_2": {
+   "outside_pts": 0,
+   "wall_out": 3.498,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_3": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_4": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_5": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_6": {
+   "outside_pts": 0,
+   "wall_out": 3.778,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_7": {
+   "outside_pts": 0,
+   "wall_out": 3.619,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "BRG_6700_vonk": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 2.072,
+   "req": [
+    1.2,
+    1.2
+   ]
+  },
+  "ARM_podlozka_M8": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.2,
+    1.2
+   ]
+  }
+ },
+ "N2": {
+  "DRV_unasac": {
+   "outside_pts": 0,
+   "wall_out": 2.055,
+   "wall_in": 2.665,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_1": {
+   "outside_pts": 0,
+   "wall_out": 3.983,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_2": {
+   "outside_pts": 0,
+   "wall_out": 2.81,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_3": {
+   "outside_pts": 0,
+   "wall_out": 2.85,
+   "wall_in": 3.509,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_4": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_5": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_6": {
+   "outside_pts": 0,
+   "wall_out": 2.663,
+   "wall_in": 3.391,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_7": {
+   "outside_pts": 0,
+   "wall_out": 2.973,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "BRG_6700_vonk": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 1.54,
+   "req": [
+    1.2,
+    1.2
+   ]
+  },
+  "ARM_podlozka_M8": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.2,
+    1.2
+   ]
+  }
+ },
+ "N3": {
+  "DRV_unasac": {
+   "outside_pts": 0,
+   "wall_out": 3.67,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_1": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_2": {
+   "outside_pts": 0,
+   "wall_out": 3.992,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_3": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_4": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_5": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_6": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_7": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "BRG_6700_vonk": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 2.098,
+   "req": [
+    1.2,
+    1.2
+   ]
+  },
+  "ARM_podlozka_M8": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.2,
+    1.2
+   ]
+  }
+ },
+ "N4": {
+  "DRV_unasac": {
+   "outside_pts": 0,
+   "wall_out": 3.937,
+   "wall_in": 3.981,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_1": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_2": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_3": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_4": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_5": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_6": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "DRV_magnet_5x2_7": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.5,
+    1.5
+   ]
+  },
+  "BRG_6700_vonk": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 2.068,
+   "req": [
+    1.2,
+    1.2
+   ]
+  },
+  "ARM_podlozka_M8": {
+   "outside_pts": 0,
+   "wall_out": 4.0,
+   "wall_in": 4.0,
+   "req": [
+    1.2,
+    1.2
+   ]
+  }
+ }
+}

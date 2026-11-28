@@ -1,0 +1,999 @@
+{
+ "P": {
+  "name": "P – pôvodná ruka (T3)",
+  "thickness_max": 23.02,
+  "width_max": 33.56,
+  "ratio_t_w": 0.686,
+  "thickness_joint": 23.01,
+  "width_joint": 33.11,
+  "cover_joint": 11.51,
+  "inner_joint": 11.51,
+  "gap_rest": 3.702,
+  "gap_min_m45_135": 1.001,
+  "gap_min_angle": 135.0,
+  "gap_at_140p5": 0.862,
+  "gap_at_m45": 3.332,
+  "arm_dx": -1.0,
+  "shell_shift_out_xin": 0.0,
+  "robot_width_over_arms": 155.34,
+  "outermost_world_x": 77.67,
+  "outermost_u": 0.823,
+  "innermost_world_x": 48.498,
+  "axis_skin_x": [
+   49.65,
+   73.09
+  ],
+  "axis_inside_wall1_2_x": [
+   50.87,
+   71.87
+  ],
+  "joint_room_max_disc_r_wall1_2": 15.25,
+  "joint_room_x_range_wall1_2": {
+   "5.0": [
+    52.05,
+    70.85
+   ],
+   "7.5": [
+    52.7,
+    70.25
+   ],
+   "9.5": [
+    53.2,
+    69.7
+   ],
+   "10.0": [
+    53.35,
+    69.5
+   ],
+   "11.0": [
+    53.8,
+    68.95
+   ],
+   "12.0": [
+    54.4,
+    68.3
+   ],
+   "13.0": [
+    55.25,
+    67.45
+   ]
+  },
+  "fit": {
+   "M1": {
+    "fits": true,
+    "drv_wall_out": 3.5,
+    "drv_wall_in": 3.5,
+    "worst_out": {
+     "part": "ARM_naboj",
+     "wall": 1.361,
+     "req": 1.2,
+     "margin": 0.161
+    },
+    "worst_in": {
+     "part": "ARM_naboj",
+     "wall": 0.989,
+     "req": 0.0,
+     "margin": 0.989
+    },
+    "points_outside": 0,
+    "governing": {
+     "margin": 0.161,
+     "where": "ARM_naboj wall_out"
+    }
+   },
+   "M2b": {
+    "fits": true,
+    "drv_wall_out": 3.5,
+    "drv_wall_in": 3.129,
+    "worst_out": {
+     "part": "PLG_cap",
+     "wall": 3.5,
+     "req": 1.5,
+     "margin": 2.0
+    },
+    "worst_in": {
+     "part": "ARM_naboj",
+     "wall": 0.795,
+     "req": 0.0,
+     "margin": 0.795
+    },
+    "points_outside": 0,
+    "governing": {
+     "margin": -0.0,
+     "where": "pair PLG_kruzok | ARM_rebro"
+    }
+   }
+  },
+  "look": {
+   "z_top": 0.87,
+   "z_tip": -70.71,
+   "front_x_extent_z-10": 23.19,
+   "side_y_extent_z-10": 31.61,
+   "front_x_extent_z-17": 23.51,
+   "side_y_extent_z-17": 33.36,
+   "front_x_extent_z-30": 22.54,
+   "side_y_extent_z-30": 33.28,
+   "front_x_extent_z-45": 20.02,
+   "side_y_extent_z-45": 31.07,
+   "front_x_extent_z-60": 14.89,
+   "side_y_extent_z-60": 24.23
+  },
+  "params": {}
+ },
+ "B1": {
+  "name": "B1 – squircle",
+  "thickness_max": 16.11,
+  "width_max": 30.9,
+  "ratio_t_w": 0.521,
+  "thickness_joint": 16.05,
+  "width_joint": 30.9,
+  "cover_joint": 6.87,
+  "inner_joint": 9.18,
+  "gap_rest": 3.724,
+  "gap_min_m45_135": 1.345,
+  "gap_min_angle": 135.0,
+  "gap_at_140p5": 1.317,
+  "gap_at_m45": 3.259,
+  "arm_dx": -1.0,
+  "shell_shift_out_xin": 0.0,
+  "robot_width_over_arms": 143.61,
+  "outermost_world_x": 71.803,
+  "outermost_u": 0.879,
+  "innermost_world_x": 48.546,
+  "axis_skin_x": [
+   49.67,
+   66.01
+  ],
+  "axis_inside_wall1_2_x": [
+   50.9,
+   64.79
+  ],
+  "joint_room_max_disc_r_wall1_2": 14.0,
+  "joint_room_x_range_wall1_2": {
+   "5.0": [
+    52.1,
+    63.85
+   ],
+   "7.5": [
+    52.7,
+    63.3
+   ],
+   "9.5": [
+    53.2,
+    62.75
+   ],
+   "10.0": [
+    53.35,
+    62.55
+   ],
+   "11.0": [
+    53.6,
+    62.15
+   ],
+   "12.0": [
+    54.0,
+    61.7
+   ],
+   "13.0": [
+    54.9,
+    61.15
+   ]
+  },
+  "fit": {
+   "M1": {
+    "fits": false,
+    "drv_wall_out": -2.273,
+    "drv_wall_in": -2.273,
+    "worst_out": {
+     "part": "ARM_naboj",
+     "wall": -3.5,
+     "req": 1.2,
+     "margin": -4.7
+    },
+    "worst_in": {
+     "part": "DRV_unasac",
+     "wall": -2.273,
+     "req": 1.5,
+     "margin": -3.773
+    },
+    "points_outside": 20233,
+    "governing": {
+     "margin": -4.7,
+     "where": "ARM_naboj wall_out"
+    }
+   },
+   "M2b": {
+    "fits": true,
+    "drv_wall_out": 2.203,
+    "drv_wall_in": 2.427,
+    "worst_out": {
+     "part": "DRV_unasac",
+     "wall": 2.203,
+     "req": 1.5,
+     "margin": 0.703
+    },
+    "worst_in": {
+     "part": "ARM_naboj",
+     "wall": 0.768,
+     "req": 0.0,
+     "margin": 0.768
+    },
+    "points_outside": 0,
+    "governing": {
+     "margin": -0.0,
+     "where": "pair PLG_kruzok | ARM_rebro"
+    }
+   }
+  },
+  "look": {
+   "z_top": -0.41,
+   "z_tip": -71.1,
+   "front_x_extent_z-10": 16.2,
+   "side_y_extent_z-10": 29.56,
+   "front_x_extent_z-17": 16.45,
+   "side_y_extent_z-17": 30.94,
+   "front_x_extent_z-30": 15.62,
+   "side_y_extent_z-30": 30.39,
+   "front_x_extent_z-45": 13.67,
+   "side_y_extent_z-45": 28.38,
+   "front_x_extent_z-60": 9.12,
+   "side_y_extent_z-60": 21.9
+  },
+  "params": {}
+ },
+ "N1": {
+  "name": "N1 – menší kamienok",
+  "thickness_max": 18.4,
+  "width_max": 26.9,
+  "ratio_t_w": 0.684,
+  "thickness_joint": 18.38,
+  "width_joint": 25.82,
+  "cover_joint": 9.19,
+  "inner_joint": 9.19,
+  "gap_rest": 3.715,
+  "gap_min_m45_135": 1.773,
+  "gap_min_angle": 135.0,
+  "gap_at_140p5": 1.551,
+  "gap_at_m45": 3.67,
+  "arm_dx": -1.0,
+  "shell_shift_out_xin": 0.0,
+  "robot_width_over_arms": 148.37,
+  "outermost_world_x": 74.183,
+  "outermost_u": 0.868,
+  "innermost_world_x": 48.887,
+  "axis_skin_x": [
+   49.85,
+   68.61
+  ],
+  "axis_inside_wall1_2_x": [
+   51.07,
+   67.39
+  ],
+  "joint_room_max_disc_r_wall1_2": 11.5,
+  "joint_room_x_range_wall1_2": {
+   "5.0": [
+    52.15,
+    66.25
+   ],
+   "7.5": [
+    52.8,
+    65.5
+   ],
+   "9.5": [
+    53.95,
+    64.25
+   ],
+   "10.0": [
+    54.45,
+    63.75
+   ],
+   "11.0": [
+    55.8,
+    62.4
+   ],
+   "12.0": null,
+   "13.0": null
+  },
+  "fit": {
+   "M1": {
+    "fits": false,
+    "drv_wall_out": -0.995,
+    "drv_wall_in": -0.995,
+    "worst_out": {
+     "part": "ARM_naboj",
+     "wall": -3.392,
+     "req": 1.2,
+     "margin": -4.592
+    },
+    "worst_in": {
+     "part": "ARM_naboj",
+     "wall": -3.392,
+     "req": 0.0,
+     "margin": -3.392
+    },
+    "points_outside": 14548,
+    "governing": {
+     "margin": -4.592,
+     "where": "ARM_naboj wall_out"
+    }
+   },
+   "M2b": {
+    "fits": false,
+    "drv_wall_out": -0.123,
+    "drv_wall_in": -0.123,
+    "worst_out": {
+     "part": "DRV_unasac",
+     "wall": -0.123,
+     "req": 1.5,
+     "margin": -1.623
+    },
+    "worst_in": {
+     "part": "DRV_unasac",
+     "wall": -0.123,
+     "req": 1.5,
+     "margin": -1.623
+    },
+    "points_outside": 322,
+    "governing": {
+     "margin": -1.623,
+     "where": "DRV_unasac wall_out"
+    }
+   }
+  },
+  "look": {
+   "z_top": -0.03,
+   "z_tip": -71.09,
+   "front_x_extent_z-10": 18.08,
+   "side_y_extent_z-10": 23.59,
+   "front_x_extent_z-17": 18.85,
+   "side_y_extent_z-17": 26.13,
+   "front_x_extent_z-30": 18.19,
+   "side_y_extent_z-30": 26.82,
+   "front_x_extent_z-45": 16.26,
+   "side_y_extent_z-45": 25.1,
+   "front_x_extent_z-60": 12.23,
+   "side_y_extent_z-60": 19.74
+  },
+  "params": {
+   "W": [
+    "b",
+    0.4,
+    2.1,
+    2.6,
+    0.12,
+    26.9
+   ],
+   "T": [
+    "b",
+    0.34,
+    2.3,
+    2.7,
+    0.24,
+    18.4
+   ],
+   "FI": 0.5,
+   "NI": [
+    2.3,
+    2.3,
+    0.1,
+    0.9
+   ],
+   "NO": [
+    2.3,
+    2.3,
+    0.1,
+    0.9
+   ],
+   "UTIP": 0.86
+  }
+ },
+ "N2": {
+  "name": "N2 – oblý valček",
+  "thickness_max": 18.4,
+  "width_max": 24.4,
+  "ratio_t_w": 0.754,
+  "thickness_joint": 18.39,
+  "width_joint": 24.37,
+  "cover_joint": 9.2,
+  "inner_joint": 9.2,
+  "gap_rest": 3.718,
+  "gap_min_m45_135": 2.244,
+  "gap_min_angle": 135.0,
+  "gap_at_140p5": 2.135,
+  "gap_at_m45": 3.548,
+  "arm_dx": -1.0,
+  "shell_shift_out_xin": 0.0,
+  "robot_width_over_arms": 147.87,
+  "outermost_world_x": 73.936,
+  "outermost_u": 0.846,
+  "innermost_world_x": 48.914,
+  "axis_skin_x": [
+   49.67,
+   68.39
+  ],
+  "axis_inside_wall1_2_x": [
+   50.89,
+   67.17
+  ],
+  "joint_room_max_disc_r_wall1_2": 10.75,
+  "joint_room_x_range_wall1_2": {
+   "5.0": [
+    52.15,
+    66.05
+   ],
+   "7.5": [
+    53.3,
+    64.85
+   ],
+   "9.5": [
+    55.05,
+    63.1
+   ],
+   "10.0": [
+    55.75,
+    62.4
+   ],
+   "11.0": null,
+   "12.0": null,
+   "13.0": null
+  },
+  "fit": {
+   "M1": {
+    "fits": false,
+    "drv_wall_out": -1.798,
+    "drv_wall_in": -1.798,
+    "worst_out": {
+     "part": "ARM_naboj",
+     "wall": -3.5,
+     "req": 1.2,
+     "margin": -4.7
+    },
+    "worst_in": {
+     "part": "ARM_naboj",
+     "wall": -3.5,
+     "req": 0.0,
+     "margin": -3.5
+    },
+    "points_outside": 21930,
+    "governing": {
+     "margin": -4.7,
+     "where": "ARM_naboj wall_out"
+    }
+   },
+   "M2b": {
+    "fits": false,
+    "drv_wall_out": -0.842,
+    "drv_wall_in": -0.842,
+    "worst_out": {
+     "part": "DRV_unasac",
+     "wall": -0.842,
+     "req": 1.5,
+     "margin": -2.342
+    },
+    "worst_in": {
+     "part": "DRV_unasac",
+     "wall": -0.842,
+     "req": 1.5,
+     "margin": -2.342
+    },
+    "points_outside": 2030,
+    "governing": {
+     "margin": -2.342,
+     "where": "DRV_unasac wall_out"
+    }
+   }
+  },
+  "look": {
+   "z_top": -0.47,
+   "z_tip": -71.03,
+   "front_x_extent_z-10": 17.98,
+   "side_y_extent_z-10": 23.08,
+   "front_x_extent_z-17": 18.78,
+   "side_y_extent_z-17": 24.43,
+   "front_x_extent_z-30": 17.9,
+   "side_y_extent_z-30": 23.78,
+   "front_x_extent_z-45": 16.17,
+   "side_y_extent_z-45": 22.17,
+   "front_x_extent_z-60": 12.08,
+   "side_y_extent_z-60": 17.19
+  },
+  "params": {
+   "W": [
+    "f",
+    0.3,
+    3.2,
+    2.0,
+    3.6,
+    2.0,
+    0.16,
+    24.4
+   ],
+   "T": [
+    "f",
+    0.28,
+    3.2,
+    2.0,
+    3.6,
+    2.0,
+    0.26,
+    18.4
+   ],
+   "FI": 0.5,
+   "NI": [
+    2.05,
+    2.05,
+    0.1,
+    0.9
+   ],
+   "NO": [
+    2.05,
+    2.05,
+    0.1,
+    0.9
+   ],
+   "UTIP": 0.85
+  }
+ },
+ "N3": {
+  "name": "N3 – vajíčko",
+  "thickness_max": 19.0,
+  "width_max": 27.6,
+  "ratio_t_w": 0.688,
+  "thickness_joint": 19.0,
+  "width_joint": 27.51,
+  "cover_joint": 9.12,
+  "inner_joint": 9.88,
+  "gap_rest": 3.706,
+  "gap_min_m45_135": 2.339,
+  "gap_min_angle": 135.0,
+  "gap_at_140p5": 2.262,
+  "gap_at_m45": 3.439,
+  "arm_dx": -1.0,
+  "shell_shift_out_xin": 0.1,
+  "robot_width_over_arms": 146.83,
+  "outermost_world_x": 73.413,
+  "outermost_u": 0.853,
+  "innermost_world_x": 49.032,
+  "axis_skin_x": [
+   49.54,
+   68.87
+  ],
+  "axis_inside_wall1_2_x": [
+   50.76,
+   67.66
+  ],
+  "joint_room_max_disc_r_wall1_2": 12.5,
+  "joint_room_x_range_wall1_2": {
+   "5.0": [
+    52.0,
+    66.55
+   ],
+   "7.5": [
+    52.75,
+    65.75
+   ],
+   "9.5": [
+    53.85,
+    64.8
+   ],
+   "10.0": [
+    54.2,
+    64.45
+   ],
+   "11.0": [
+    55.2,
+    63.55
+   ],
+   "12.0": [
+    56.75,
+    62.15
+   ],
+   "13.0": null
+  },
+  "fit": {
+   "M1": {
+    "fits": false,
+    "drv_wall_out": -0.538,
+    "drv_wall_in": -0.538,
+    "worst_out": {
+     "part": "ARM_naboj",
+     "wall": -2.919,
+     "req": 1.2,
+     "margin": -4.119
+    },
+    "worst_in": {
+     "part": "ARM_naboj",
+     "wall": -2.919,
+     "req": 0.0,
+     "margin": -2.919
+    },
+    "points_outside": 12764,
+    "governing": {
+     "margin": -4.119,
+     "where": "ARM_naboj wall_out"
+    }
+   },
+   "M2b": {
+    "fits": false,
+    "drv_wall_out": 0.782,
+    "drv_wall_in": 0.709,
+    "worst_out": {
+     "part": "DRV_unasac",
+     "wall": 0.782,
+     "req": 1.5,
+     "margin": -0.718
+    },
+    "worst_in": {
+     "part": "DRV_unasac",
+     "wall": 0.709,
+     "req": 1.5,
+     "margin": -0.791
+    },
+    "points_outside": 0,
+    "governing": {
+     "margin": -0.791,
+     "where": "DRV_unasac wall_in"
+    }
+   }
+  },
+  "look": {
+   "z_top": -0.38,
+   "z_tip": -70.9,
+   "front_x_extent_z-10": 18.17,
+   "side_y_extent_z-10": 25.54,
+   "front_x_extent_z-17": 19.41,
+   "side_y_extent_z-17": 27.62,
+   "front_x_extent_z-30": 18.07,
+   "side_y_extent_z-30": 26.15,
+   "front_x_extent_z-45": 15.18,
+   "side_y_extent_z-45": 22.45,
+   "front_x_extent_z-60": 10.26,
+   "side_y_extent_z-60": 15.49
+  },
+  "params": {
+   "W": [
+    "f",
+    0.3,
+    2.5,
+    2.0,
+    2.5,
+    2.0,
+    0.3,
+    27.6
+   ],
+   "T": [
+    "f",
+    0.27,
+    2.5,
+    2.0,
+    2.5,
+    2.0,
+    0.34,
+    19.0
+   ],
+   "FI": 0.52,
+   "XIN": 0.1,
+   "NI": [
+    2.15,
+    2.15,
+    0.1,
+    0.9
+   ],
+   "NO": [
+    2.15,
+    2.15,
+    0.1,
+    0.9
+   ],
+   "UTIP": 0.84
+  }
+ },
+ "N4": {
+  "name": "N4 – plný squircle",
+  "thickness_max": 18.6,
+  "width_max": 27.2,
+  "ratio_t_w": 0.684,
+  "thickness_joint": 18.42,
+  "width_joint": 27.19,
+  "cover_joint": 8.84,
+  "inner_joint": 9.58,
+  "gap_rest": 3.706,
+  "gap_min_m45_135": 1.593,
+  "gap_min_angle": 135.0,
+  "gap_at_140p5": 1.512,
+  "gap_at_m45": 3.2,
+  "arm_dx": -1.0,
+  "shell_shift_out_xin": 0.18,
+  "robot_width_over_arms": 146.99,
+  "outermost_world_x": 73.495,
+  "outermost_u": 0.855,
+  "innermost_world_x": 48.571,
+  "axis_skin_x": [
+   49.67,
+   68.43
+  ],
+  "axis_inside_wall1_2_x": [
+   50.91,
+   67.22
+  ],
+  "joint_room_max_disc_r_wall1_2": 12.25,
+  "joint_room_x_range_wall1_2": {
+   "5.0": [
+    52.2,
+    66.3
+   ],
+   "7.5": [
+    52.85,
+    65.75
+   ],
+   "9.5": [
+    53.4,
+    65.1
+   ],
+   "10.0": [
+    53.75,
+    64.95
+   ],
+   "11.0": [
+    54.65,
+    64.5
+   ],
+   "12.0": [
+    56.45,
+    63.1
+   ],
+   "13.0": null
+  },
+  "fit": {
+   "M1": {
+    "fits": false,
+    "drv_wall_out": -0.104,
+    "drv_wall_in": -0.104,
+    "worst_out": {
+     "part": "ARM_naboj",
+     "wall": -2.373,
+     "req": 1.2,
+     "margin": -3.573
+    },
+    "worst_in": {
+     "part": "ARM_naboj",
+     "wall": -2.373,
+     "req": 0.0,
+     "margin": -2.373
+    },
+    "points_outside": 7630,
+    "governing": {
+     "margin": -3.573,
+     "where": "ARM_naboj wall_out"
+    }
+   },
+   "M2b": {
+    "fits": false,
+    "drv_wall_out": 0.578,
+    "drv_wall_in": 0.562,
+    "worst_out": {
+     "part": "DRV_unasac",
+     "wall": 0.578,
+     "req": 1.5,
+     "margin": -0.922
+    },
+    "worst_in": {
+     "part": "DRV_unasac",
+     "wall": 0.562,
+     "req": 1.5,
+     "margin": -0.938
+    },
+    "points_outside": 0,
+    "governing": {
+     "margin": -0.938,
+     "where": "DRV_unasac wall_in"
+    }
+   }
+  },
+  "look": {
+   "z_top": -0.35,
+   "z_tip": -70.93,
+   "front_x_extent_z-10": 18.64,
+   "side_y_extent_z-10": 26.1,
+   "front_x_extent_z-17": 18.87,
+   "side_y_extent_z-17": 27.23,
+   "front_x_extent_z-30": 17.69,
+   "side_y_extent_z-30": 26.64,
+   "front_x_extent_z-45": 15.28,
+   "side_y_extent_z-45": 24.76,
+   "front_x_extent_z-60": 10.67,
+   "side_y_extent_z-60": 18.93
+  },
+  "params": {
+   "W": [
+    "f",
+    0.225,
+    2.4,
+    2.0,
+    3.4,
+    2.0,
+    0.09,
+    27.2
+   ],
+   "T": [
+    "f",
+    0.21,
+    2.9,
+    2.0,
+    2.8,
+    2.0,
+    0.26,
+    18.6
+   ],
+   "FI": 0.52,
+   "XIN": 0.18,
+   "NI": [
+    2.6,
+    2.4,
+    0.1,
+    0.85
+   ],
+   "NO": [
+    3.2,
+    2.4,
+    0.1,
+    0.85
+   ],
+   "UTIP": 0.85
+  }
+ },
+ "X1": {
+  "name": "X1 – fazuľka (vyradená)",
+  "thickness_max": 18.6,
+  "width_max": 26.4,
+  "ratio_t_w": 0.705,
+  "thickness_joint": 18.57,
+  "width_joint": 26.31,
+  "cover_joint": 9.28,
+  "inner_joint": 9.28,
+  "gap_rest": 3.714,
+  "gap_min_m45_135": 2.025,
+  "gap_min_angle": 135.0,
+  "gap_at_140p5": 1.94,
+  "gap_at_m45": 3.391,
+  "arm_dx": -1.0,
+  "shell_shift_out_xin": 0.0,
+  "robot_width_over_arms": 144.57,
+  "outermost_world_x": 72.283,
+  "outermost_u": 0.715,
+  "innermost_world_x": 48.862,
+  "axis_skin_x": [
+   49.65,
+   68.55
+  ],
+  "axis_inside_wall1_2_x": [
+   50.88,
+   67.34
+  ],
+  "joint_room_max_disc_r_wall1_2": 11.75,
+  "joint_room_x_range_wall1_2": {
+   "5.0": [
+    52.1,
+    66.35
+   ],
+   "7.5": [
+    52.7,
+    65.6
+   ],
+   "9.5": [
+    53.7,
+    64.35
+   ],
+   "10.0": [
+    54.1,
+    63.95
+   ],
+   "11.0": [
+    55.25,
+    62.75
+   ],
+   "12.0": null,
+   "13.0": null
+  },
+  "fit": {
+   "M1": {
+    "fits": false,
+    "drv_wall_out": -0.888,
+    "drv_wall_in": -0.888,
+    "worst_out": {
+     "part": "ARM_naboj",
+     "wall": -3.282,
+     "req": 1.2,
+     "margin": -4.482
+    },
+    "worst_in": {
+     "part": "ARM_naboj",
+     "wall": -3.282,
+     "req": 0.0,
+     "margin": -3.282
+    },
+    "points_outside": 14838,
+    "governing": {
+     "margin": -4.482,
+     "where": "ARM_naboj wall_out"
+    }
+   },
+   "M2b": {
+    "fits": false,
+    "drv_wall_out": 0.165,
+    "drv_wall_in": 0.167,
+    "worst_out": {
+     "part": "DRV_unasac",
+     "wall": 0.165,
+     "req": 1.5,
+     "margin": -1.335
+    },
+    "worst_in": {
+     "part": "DRV_unasac",
+     "wall": 0.167,
+     "req": 1.5,
+     "margin": -1.333
+    },
+    "points_outside": 0,
+    "governing": {
+     "margin": -1.335,
+     "where": "DRV_unasac wall_out"
+    }
+   }
+  },
+  "look": {
+   "z_top": -0.44,
+   "z_tip": -71.71,
+   "front_x_extent_z-10": 18.24,
+   "side_y_extent_z-10": 24.34,
+   "front_x_extent_z-17": 18.97,
+   "side_y_extent_z-17": 26.41,
+   "front_x_extent_z-30": 18.01,
+   "side_y_extent_z-30": 25.74,
+   "front_x_extent_z-45": 15.69,
+   "side_y_extent_z-45": 23.53,
+   "front_x_extent_z-60": 11.2,
+   "side_y_extent_z-60": 17.76
+  },
+  "params": {
+   "W": [
+    "f",
+    0.27,
+    2.4,
+    2.0,
+    3.0,
+    2.0,
+    0.14,
+    26.4
+   ],
+   "T": [
+    "f",
+    0.24,
+    2.8,
+    2.0,
+    2.8,
+    2.0,
+    0.22,
+    18.6
+   ],
+   "FI": 0.5,
+   "BEND": [
+    3.4,
+    0.38
+   ],
+   "NI": [
+    2.4,
+    2.3,
+    0.1,
+    0.9
+   ],
+   "NO": [
+    2.25,
+    2.25,
+    0.1,
+    0.9
+   ],
+   "UTIP": 0.86
+  }
+ }
+}

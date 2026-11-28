@@ -1,0 +1,389 @@
+{
+ "K0/PLG_zatka_K0": {
+  "valid": true,
+  "volume": 3051.22,
+  "bbox": [
+   38.6,
+   -10.5,
+   -30.5,
+   57.5,
+   16.5,
+   -3.5
+  ],
+  "solids": 1
+ },
+ "K0/PLG_skrutky": {
+  "valid": true,
+  "volume": 112.08,
+  "bbox": [
+   34.0,
+   -6.644,
+   -23.35,
+   46.416,
+   12.644,
+   -6.15
+  ],
+  "solids": 3
+ },
+ "J1/PLG_zatka_J1": {
+  "valid": true,
+  "volume": 3552.28,
+  "bbox": [
+   38.6,
+   -10.5,
+   -30.5,
+   57.5,
+   16.5,
+   -3.5
+  ],
+  "solids": 1
+ },
+ "J1/PLG_skrutky": {
+  "valid": true,
+  "volume": 112.08,
+  "bbox": [
+   34.0,
+   -6.644,
+   -23.35,
+   46.416,
+   12.644,
+   -6.15
+  ],
+  "solids": 3
+ },
+ "J1/ARM_kryt04_J1": {
+  "valid": true,
+  "volume": 2287.66,
+  "bbox": [
+   48.9,
+   -10.4,
+   -30.4,
+   55.0,
+   16.4,
+   -3.6
+  ],
+  "solids": 1
+ },
+ "J2/PLG_zatka_K0": {
+  "valid": true,
+  "volume": 3051.22,
+  "bbox": [
+   38.6,
+   -10.5,
+   -30.5,
+   57.5,
+   16.5,
+   -3.5
+  ],
+  "solids": 1
+ },
+ "J2/PLG_skrutky": {
+  "valid": true,
+  "volume": 112.08,
+  "bbox": [
+   34.0,
+   -6.644,
+   -23.35,
+   46.416,
+   12.644,
+   -6.15
+  ],
+  "solids": 3
+ },
+ "J2/ARM_disk_J2_B1": {
+  "valid": true,
+  "volume": 516.3,
+  "bbox": [
+   62.61,
+   -6.0,
+   -26.0,
+   67.869,
+   12.0,
+   -8.0
+  ],
+  "closed": true,
+  "top_min": 64.005,
+  "top_max": 67.869,
+  "back_min": 62.61,
+  "back_at_r_max": 62.61
+ },
+ "J2/ARM_disk_J2_R": {
+  "valid": true,
+  "volume": 516.3,
+  "bbox": [
+   64.585,
+   -6.0,
+   -26.0,
+   70.338,
+   12.0,
+   -8.0
+  ],
+  "closed": true,
+  "top_min": 65.98,
+  "top_max": 70.338,
+  "back_min": 64.585,
+  "back_at_r_max": 64.585
+ },
+ "J3/PLG_zatka_J3": {
+  "valid": true,
+  "volume": 2600.87,
+  "bbox": [
+   38.6,
+   -10.5,
+   -30.5,
+   57.5,
+   16.5,
+   -3.5
+  ],
+  "solids": 1
+ },
+ "J3/PLG_skrutky_J3": {
+  "valid": true,
+  "volume": 112.59,
+  "bbox": [
+   34.0,
+   -6.298,
+   -23.15,
+   46.405,
+   12.298,
+   -6.55
+  ],
+  "solids": 3
+ },
+ "J3/PLG_svetlovod_J3": {
+  "valid": true,
+  "volume": 416.12,
+  "bbox": [
+   41.6,
+   -9.1,
+   -29.1,
+   47.6,
+   15.1,
+   -4.9
+  ],
+  "solids": 1
+ },
+ "J3/PLG_dps_J3": {
+  "valid": true,
+  "volume": 122.75,
+  "bbox": [
+   40.75,
+   -9.2,
+   -29.2,
+   41.55,
+   15.2,
+   -4.8
+  ],
+  "solids": 1
+ },
+ "J4/PLG_zatka_J4": {
+  "valid": true,
+  "volume": 2898.7,
+  "bbox": [
+   38.6,
+   -10.5,
+   -30.5,
+   57.5,
+   16.5,
+   -3.5
+  ],
+  "solids": 1
+ },
+ "J4/PLG_skrutky": {
+  "valid": true,
+  "volume": 108.85,
+  "bbox": [
+   34.0,
+   -6.644,
+   -23.35,
+   45.43,
+   12.644,
+   -6.15
+  ],
+  "solids": 3
+ },
+ "J4/ARM_bubon_J4_B1": {
+  "valid": true,
+  "volume": 10640.8,
+  "bbox": [
+   48.2,
+   -11.04,
+   -31.04,
+   68.501,
+   17.04,
+   -2.96
+  ],
+  "closed": true,
+  "rd": 14.04,
+  "outer_min": 60.959,
+  "outer_max": 68.501
+ },
+ "J4/ARM_bubon_J4_R": {
+  "valid": true,
+  "volume": 8554.27,
+  "bbox": [
+   48.2,
+   -8.87,
+   -28.87,
+   70.587,
+   14.87,
+   -5.13
+  ],
+  "closed": true,
+  "rd": 11.87,
+  "outer_min": 62.869,
+  "outer_max": 70.587
+ },
+ "J5/PLG_zatka_J5": {
+  "valid": true,
+  "volume": 3198.58,
+  "bbox": [
+   38.6,
+   -10.5,
+   -30.5,
+   57.5,
+   16.5,
+   -3.5
+  ],
+  "solids": 1
+ },
+ "J4/ARM_golier_J4": {
+  "valid": true,
+  "volume": 1149.04,
+  "bbox": [
+   46.4,
+   -8.0,
+   -28.0,
+   52.0,
+   14.0,
+   -6.0
+  ],
+  "solids": 1
+ },
+ "J4k/PLG_zatka_J4k": {
+  "valid": true,
+  "volume": 3023.53,
+  "bbox": [
+   38.6,
+   -10.5,
+   -30.5,
+   57.5,
+   16.5,
+   -3.5
+  ],
+  "solids": 1
+ },
+ "J4k/PLG_skrutky": {
+  "valid": true,
+  "volume": 112.08,
+  "bbox": [
+   34.0,
+   -6.644,
+   -23.35,
+   46.416,
+   12.644,
+   -6.15
+  ],
+  "solids": 3
+ },
+ "J4k/ARM_bubon_J4k_B1": {
+  "valid": true,
+  "volume": 10640.8,
+  "bbox": [
+   48.2,
+   -11.04,
+   -31.04,
+   68.501,
+   17.04,
+   -2.96
+  ],
+  "closed": true,
+  "rd": 14.04,
+  "outer_min": 60.959,
+  "outer_max": 68.501
+ },
+ "J4k/ARM_bubon_J4k_R": {
+  "valid": true,
+  "volume": 8554.27,
+  "bbox": [
+   48.2,
+   -8.87,
+   -28.87,
+   70.587,
+   14.87,
+   -5.13
+  ],
+  "closed": true,
+  "rd": 11.87,
+  "outer_min": 62.869,
+  "outer_max": 70.587
+ },
+ "J2/ARM_disk_J2_N1": {
+  "valid": true,
+  "volume": 516.3,
+  "bbox": [
+   64.557,
+   -6.0,
+   -26.0,
+   70.487,
+   12.0,
+   -8.0
+  ],
+  "closed": true,
+  "top_min": 65.952,
+  "top_max": 70.487,
+  "back_min": 64.557,
+  "back_at_r_max": 64.557
+ },
+ "J2/ARM_disk_J2_N2": {
+  "valid": true,
+  "volume": 516.3,
+  "bbox": [
+   63.721,
+   -6.0,
+   -26.0,
+   70.186,
+   12.0,
+   -8.0
+  ],
+  "closed": true,
+  "top_min": 65.116,
+  "top_max": 70.186,
+  "back_min": 63.721,
+  "back_at_r_max": 63.721
+ },
+ "J2/ARM_disk_J2_N3": {
+  "valid": true,
+  "volume": 516.3,
+  "bbox": [
+   64.899,
+   -6.0,
+   -26.0,
+   70.531,
+   12.0,
+   -8.0
+  ],
+  "closed": true,
+  "top_min": 66.294,
+  "top_max": 70.531,
+  "back_min": 64.899,
+  "back_at_r_max": 64.899
+ },
+ "J2/ARM_disk_J2_N4": {
+  "valid": true,
+  "volume": 516.3,
+  "bbox": [
+   65.028,
+   -6.0,
+   -26.0,
+   70.188,
+   12.0,
+   -8.0
+  ],
+  "closed": true,
+  "top_min": 66.423,
+  "top_max": 70.188,
+  "back_min": 65.028,
+  "back_at_r_max": 65.028
+ }
+}
