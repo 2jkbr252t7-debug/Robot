@@ -174,6 +174,22 @@ def sector(name, prof, az, key, n=48):
     return ob
 
 
+CAP_RULES = [("zatka_skrutky", (0.36, 0.37, 0.40)), ("zatka", (0.20, 0.32, 0.58)), ("C2_PLG", (0.20, 0.32, 0.58)),
+             ("J1_05", (0.50, 0.33, 0.70)), ("J1_04", (0.06, 0.52, 0.56)), ("C2_ARM_naboj", (0.06, 0.52, 0.56)),
+             ("C2_ARM_rebro", (0.06, 0.52, 0.56)), ("C2_DRV_unasac", (0.90, 0.56, 0.18)), ("C2_DRV_magnet", (0.78, 0.80, 0.84)),
+             ("C2_M4", (0.62, 0.64, 0.68)), ("C2_BRG", (0.78, 0.80, 0.84)), ("C2_ARM_podlozka", (0.62, 0.64, 0.68)),
+             ("C2_ORING", (0.15, 0.15, 0.16)), ("T_spodok", (0.42, 0.54, 0.70)), ("T_bok_L", (0.93, 0.70, 0.42)),
+             ("T_stred", (0.90, 0.68, 0.40)), ("A_vonk", (0.98, 0.80, 0.55)), ("A_vnut", (0.95, 0.70, 0.40)),
+             ("A_spicka", (0.25, 0.25, 0.27))]
+
+
+def cap_colour(n):
+    for pre, c in CAP_RULES:
+        if n.startswith(pre):
+            return c
+    return None
+
+
 def plug_for_section():
     """GLB plug minus its v2 ring / bore (the C2 ring, 694 and seat are drawn as stack parts)"""
     z = L.STATIC["zatka_L"]
@@ -202,6 +218,10 @@ for vid in B6.vids.split(","):
                 if o.type == "MESH" and (o.name.startswith(("AP_", "T_bok_P", "zatka_P", "zatka_skrutky_P")) or o.name.endswith("_P")):
                     o.hide_render = True
             objs = [o for o in sc.objects if o.type == "MESH" and not o.hide_render]
+            for o in objs:
+                c = cap_colour(o.name)
+                if c:
+                    L.CAPN[o.name] = c
             L.section_box(objs, (30.0, 3.0, -48.0), (90.0, 60.0, 14.0), plane=(1, 3.0))
         render(f"{shot}_{vid}")
         MANI[f"{shot}_{vid}"] = dict(deg=deg)
