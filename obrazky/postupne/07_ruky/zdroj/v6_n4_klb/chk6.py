@@ -17,14 +17,8 @@ sys.path.insert(0, L.FIN + "/R5/mech")
 import stack as ST
 
 YA, ZA = K6.YA, K6.ZA
-L.load_static(0.0, base=False)
 TOR = ["T_bok_L", "T_stred"]
-t_tor = L.bvh([L.STATIC[n] for n in TOR])
 res = {}
-# plug without its ring (r < 6.85) (the ring + seat run inside the arm hub: clearances of the C2 stack, 0.30 by design)
-ZCUT = L.copy(L.STATIC["zatka_L"], "_zatka_cut")
-_c = L.xcyl_key("_rc", 0, 6.85, 40.0, 70.0, "tien", n=128)
-L.boolean(ZCUT, _c); L.remove(_c); ZCUT.hide_render = True
 
 
 def xr(P):
@@ -65,7 +59,16 @@ def line_hits(tree, th, r, x0=90.0, x1=20.0):
 
 for jid in C.vids.split(","):
     t0 = time.time()
+    for o in list(L.bpy.data.objects):
+        L.bpy.data.objects.remove(o, do_unlink=True)
+    L.STATIC.clear(); L.OBJ.clear(); L.ARM_OBJS.clear()
+    L.load_static(0.0, base=False)
+    t_tor = L.bvh([L.STATIC[n] for n in TOR])
     v, arms = L.build(jid, right=False)
+    # plug (after the J1 face trim) without its ring r < 6.85 (ring + seat run inside the arm hub: C2 stack, 0.30 by design)
+    ZCUT = L.copy(L.STATIC["zatka_L"], "_zatka_cut")
+    _c = L.xcyl_key("_rc", 0, 6.85, 40.0, 70.0, "tien", n=128)
+    L.boolean(ZCUT, _c); L.remove(_c); ZCUT.hide_render = True
     Lw = arms[1]
     R = dict(name=v["name_sk"], shift=v["shift"], dx=v["dx"], stack=round(v["stack"], 3))
     # ---- static black parts (plug, screws, 05)
@@ -165,14 +168,22 @@ for jid in C.vids.split(","):
         # 05 vs the arm hub parts (rotating) and 05 vs the arm at all poses = covered by the sweep (t_blk includes 05)
         armp = [p for p in stk["parts"] if p.role == "arm"]
         R["krúžok05_vs_náboj_C2"] = round(min(float(min(poly_dist(p05, p.outline_xr()).min(), poly_dist(p.outline_xr(), p05).min())) for p in armp), 3)
-        # screws under 05: access holes
-        R["skrutky_pod_05"] = dict(x05=c["x05"], otvor=f"Ø{ACC}" if (ACC := K6.ACCESS["d"]) else "", hĺbka_otvoru_max=None)
+        # ring 05: thickness over the plug face, screws under it
+        t05 = L.bvh([o for o in L.JOINT[1] if o.name.startswith("J1_05")])
+        th05 = []
+        for az in range(0, 360, 3):
+            for rr in np.arange(K6.R05_IN + 0.1, c["r04"] - c["ch05"] - 0.05, 0.4):
+                xs = line_hits(t05, az, rr)
+                if len(xs) >= 2:
+                    th05.append((max(xs) - min(xs), az, rr))
+        mn = min(th05)
         sxs = []
-        for az in K6.ACCESS["az"]:
-            xs = line_hits(L.bvh([L.STATIC["zatka_skrutky_L"]]), az, K6.ACCESS["r"])
+        for az in K6.SCREW_AZ:
+            xs = line_hits(L.bvh([L.STATIC["zatka_skrutky_L"]]), az, K6.SCREW_R)
             sxs.append(max(xs) if xs else float("nan"))
-        R["skrutky_pod_05"]["hlava_x"] = [round(x, 2) for x in sxs]
-        R["skrutky_pod_05"]["hĺbka_otvoru_max"] = round(c["x05"] - min(sxs), 2)
+        R["kruzok05"] = dict(hrubka_min=round(mn[0], 2), kde_az=mn[1], kde_r=round(mn[2], 1), hrubka_max=round(max(th05)[0], 2),
+                             cielo_zatky_zrovnane_na=c.get("trim"), hlavy_skrutiek_x=[round(x, 2) for x in sxs],
+                             hlavy_pod_05=bool(max(sxs) < c["x05"]))
         # ---- seat of cover 04 in the arm: per azimuth, along the hole wall r_h
         rh = v["arm_hole_r"]
         # inner half before the hole: rebuild a clean inner half for the measurement

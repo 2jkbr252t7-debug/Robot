@@ -113,6 +113,72 @@ def clear_all_arms():
     ARMS.clear()
 
 
+def ring05(name, c, key, nt=288, nr=14):
+    """ring 05 as a polar-grid solid: flat chamfered top x05, underside = the (trimmed) plug face / screw heads"""
+    tree = bvh([STATIC[n] for n in ("zatka_L", "zatka_skrutky_L") if n in STATIC])
+    r0, r1, x1, ch = K6.R05_IN, c["r04"], c["x05"], c["ch05"]
+    rs = np.linspace(r0, r1, nr)
+    th = np.linspace(0, 2 * np.pi, nt, endpoint=False)
+    top = np.where(rs <= r1 - ch, x1, x1 - (rs - (r1 - ch)))
+    V_ = []
+    bot = np.zeros((nt, nr))
+    for i, t in enumerate(th):
+        for j, r in enumerate(rs):
+            y = K6.YA + r * math.cos(t); z = K6.ZA + r * math.sin(t)
+            h = tree.ray_cast(Vector((x1 + 1.0, y, z)), Vector((-1, 0, 0)), 30.0)
+            bot[i, j] = min(h[0].x, top[j] - 0.3) if h[0] is not None else top[j] - 1.0
+    for i, t in enumerate(th):
+        for j, r in enumerate(rs):
+            V_.append((top[j], K6.YA + r * math.cos(t), K6.ZA + r * math.sin(t)))
+    for i, t in enumerate(th):
+        for j, r in enumerate(rs):
+            V_.append((bot[i, j], K6.YA + r * math.cos(t), K6.ZA + r * math.sin(t)))
+    T = lambda i, j: (i % nt) * nr + j
+    Bo = lambda i, j: nt * nr + (i % nt) * nr + j
+    F = []
+    for i in range(nt):
+        for j in range(nr - 1):
+            F.append((T(i, j), T(i, j + 1), T(i + 1, j + 1), T(i + 1, j)))
+            F.append((Bo(i, j), Bo(i + 1, j), Bo(i + 1, j + 1), Bo(i, j + 1)))
+        F.append((T(i, 0), T(i + 1, 0), Bo(i + 1, 0), Bo(i, 0)))
+        F.append((T(i, nr - 1), Bo(i, nr - 1), Bo(i + 1, nr - 1), T(i + 1, nr - 1)))
+    ob = make(name, np.array(V_), F, key)
+    fix_normals(ob)
+    smooth(ob, 30)
+    return ob
+
+
+def keep_top_island(o):
+    """drop the loose pieces of a boolean result that do not reach its highest x (remnants inside plug cavities)"""
+    bm = bmesh.new(); bm.from_mesh(o.data)
+    bm.verts.ensure_lookup_table()
+    seen = set(); islands = []
+    for v0 in bm.verts:
+        if v0.index in seen:
+            continue
+        stack_, isl = [v0], []
+        seen.add(v0.index)
+        while stack_:
+            v = stack_.pop(); isl.append(v)
+            for e in v.link_edges:
+                w = e.other_vert(v)
+                if w.index not in seen:
+                    seen.add(w.index); stack_.append(w)
+        islands.append(isl)
+    best = max(islands, key=lambda isl: max(v.co.x for v in isl))
+    kill = [v for isl in islands if isl is not best for v in isl]
+    if kill:
+        bmesh.ops.delete(bm, geom=kill, context="VERTS")
+    bm.to_mesh(o.data); bm.free()
+
+
+def tube_x(name, r0, r1, x0, x1, sx=1, n=256):
+    o = xcyl_key(name, r0, r1, x0, x1, "tien", n=n)
+    if sx == -1:
+        o.data.transform(Matrix.Diagonal((-1, 1, 1, 1))); o.data.flip_normals(); o.data.update()
+    return o
+
+
 def cut_hole(o, r, x0, x1, n=256):
     c = xcyl_key("_hole", 0, r, x0, x1, "tien", n=n)
     apply_mods(o)
@@ -131,6 +197,14 @@ def build(jid, arm="N4", right=True, plug_from_glb=True):
         for k in ("vnut",):
             bevel(L[k], 0.3, 3, 40); smooth(L[k], 40)
     parts = {}
+    # J1: plug face trimmed flat under ring 05 (annulus only: the plug ring r 6.7 goes on), then 05 = envelope - plug
+    if v["id"] != "K0" and "zatka_L" in STATIC:
+        c = v["params"]
+        if c.get("trim"):
+            for n, sx in (("zatka_L", 1), ("zatka_P", -1)):
+                if n in STATIC:
+                    cut = tube_x("_trim", K6.R05_IN - 0.05, c["r04"] + 0.3, c["trim"], 70.0, sx)
+                    boolean(STATIC[n], cut); remove(cut)
     for p in v["parts"]:
         if p.get("glb"):
             src = STATIC.get(p["glb"])
@@ -138,7 +212,10 @@ def build(jid, arm="N4", right=True, plug_from_glb=True):
                 continue
             src.hide_render = False
             continue
-        o = revolve(p["id"] + "_L", p["profile"], p["mat"])
+        if p["id"].startswith("J1_05") and "zatka_L" in STATIC:
+            o = ring05(p["id"] + "_L", v["params"], p["mat"])
+        else:
+            o = revolve(p["id"] + "_L", p["profile"], p["mat"])
         parts[p["id"]] = (o, p["role"] == "rotating")
     # hide the GLB plug when the variant brings its own
     for n in ("zatka_L", "zatka_P", "zatka_skrutky_L", "zatka_skrutky_P"):

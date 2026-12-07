@@ -15,8 +15,11 @@ Spoločné pre všetky verzie (stav v5, ruka N4):
   * pevné dorazy C2: −51,0° / +135,5°, firmvér −45° … +130°.
 
 J1 pre N4 (nový návrh namiesto pôvodného J1 Ø26,8):
-  * 05 = vyvýšené čelo zátky (statické, čierne, jeden výtlačok so zátkou): valec Ø2·r04 s plochým čelom x05 a skosením;
-    na dnešných skrutkách zátky (r 9, az 90 / 210 / 330) sú v ňom 3 prístupové otvory Ø4,2 pre skrutkovač.
+  * 05 = samostatný čierny krúžok (statický, výtlačok zo živice) nasunutý na krúžok zátky r 6,7 (tesné uloženie) po
+    dotiahnutí 3 skrutiek zátky (r 9, az 90 / 210 / 330), ktoré zakryje; spodkom sedí na šikmom čele zátky (natočenie drží
+    samo čelo), vrch je ploché čelo x05 so skosením.  Pri servise sa po zložení ruky stiahne prstami.
+    J1a: čelo zátky sa pod 05 zrovná na x05 − 1,2 (dole uberie ≤ 0,9 mm), aby mal krúžok všade ≥ 1,2 mm.
+    (Diel jedného výtlačku so zátkou nejde: otvor Ø4,2 na hlavu skrutky M2 pri r 9 by prerazil bok valca r 10,6.)
   * 04 = kryt kĺbu na ruke (točí sa, čierny, jeden výtlačok s nábojom ruky ARM_naboj_rebro): rúra r 7,6 … r04 od x04
     (škára 0,8 za 05) do x_back; na prednom konci zúžený lem (drážka), vzadu prechádza do náboja.
     Ruka má v A_vnut otvor r04 + 0,15 (lepená škára).
@@ -86,18 +89,19 @@ def mirror_matrix(M):
 
 # --------------------------------------------------------------------------------------------- J1 parameters
 J1 = {
-    "J1a": dict(shift=0.8, r04=10.6, x05=48.0, ch05=0.6, seam=0.8, lip=1.0, lip_len=0.9, back=56.3, r_in=7.6, screw="M4x16"),
-    "J1b": dict(shift=2.5, r04=11.4, x05=49.0, ch05=0.7, seam=0.8, lip=1.1, lip_len=1.0, back=58.4, r_in=7.6, screw="M4x20"),
+    "J1a": dict(shift=0.8, r04=10.6, x05=48.0, ch05=0.6, trim=46.8, seam=0.8, lip=1.0, lip_len=0.9, back=56.3, r_in=7.6, screw="M4x16"),
+    "J1b": dict(shift=2.5, r04=11.4, x05=49.0, ch05=0.7, trim=None, seam=0.8, lip=1.1, lip_len=1.0, back=58.4, r_in=7.6, screw="M4x20"),
 }
-ACCESS = dict(r=9.0, d=4.2, az=(90.0, 210.0, 330.0))   # prístupové otvory k skrutkám zátky v 05
+SCREW_R, SCREW_AZ, SCREW_HEAD_D = 9.0, (90.0, 210.0, 330.0), 3.8   # skrutky zátky M2 DIN 7991 (pod krúžkom 05)
+R05_IN = 6.75                                          # 05 na krúžku zátky C2 r 6,7 (tesné uloženie)
 GLUE = 0.15                                            # lepená škára kryt 04 – otvor v ruke
 
 
 def j1_05_profile(jid):
-    """vyvýšené čelo zátky (05): od vnútra zátky (x 41,5) po x05, r 6,9 … r04 – plný prstenec okolo krúžku zátky"""
+    """krúžok 05 (obálka; spodok sa v scéne oreže čelom zátky): r 6,75 … r04, vrch x05 so skosením"""
     c = J1[jid]
     r1, x1, ch = c["r04"], c["x05"], c["ch05"]
-    pts = [(41.5, 6.9), (x1, 6.9), (x1, r1 - ch), (x1 - ch, r1), (41.5, r1)]
+    pts = [(41.5, R05_IN), (x1, R05_IN), (x1, r1 - ch), (x1 - ch, r1), (41.5, r1)]
     return round_poly(pts, [0, 0.25, 0.15, 0.15, 0], 8)
 
 
