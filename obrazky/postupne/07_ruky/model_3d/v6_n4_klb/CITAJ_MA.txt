@@ -1,0 +1,18 @@
+NOVA mini · ruka N4 · kĺb ramena K0 / J1a / J1b (v6, 7. 12. 2026)
+====================================================================
+
+Tri zipy, v každom jeden súbor GLB (celý robot, obe ruky N4, ruka visí, hlava rovno):
+
+  NOVA_mini_N4_K0_dnesny_kruzok.zip   – K0: dnešný tenký krúžok, šírka robota 147,0 mm
+  NOVA_mini_N4_J1a_valec_plus0p8.zip  – J1a: čierny valec Ø21,2, ruka von o 0,8 mm, 148,6 mm, skrutka M4×16
+  NOVA_mini_N4_J1b_valec_plus2p5.zip  – J1b: čierny valec Ø22,8, ruka von o 2,5 mm, 152,0 mm, skrutka M4×20
+
+Súradnice: metre, os Y hore, podlaha y = 0, predok robota = −Z (štandard glTF).
+Otvorenie: Windows 3D Viewer, https://gltf-viewer.donmccurdy.com, Blender (File → Import → glTF).
+
+Názvy objektov:
+  T_*  trup, Z_* podstavec, B_* hlava a krk, ruka_L_* / ruka_P_* ruky,
+  klb_05_celo_zatky_L/P = pevný čierny krúžok 05 na zátke (zakrýva jej skrutky),
+  klb_04_kryt_na_ruke_L/P = čierny kryt 04 vlepený v ruke (točí sa s rukou),
+  zatka / zatka_skrutky = zátka kĺbu na trupe (pri J1a s čelom zarovnaným pod krúžkom 05).
+Podrobný zoznam: glb_report.json.

@@ -5,6 +5,8 @@ model na tlač. Neoverené veci sú tak označené.
 Súradnice: mm, Z hore, predok −Y, ľavá strana robota +X. Os ramena je rovnobežná s X a ide bodom (y 3, z −17). Čísla
 platia pre ľavú stranu; pravá je zrkadlová a bola prepočítaná zvlášť.
 
+> **7. 12. 2026 – v6: kĺb ramena pre ruku N4 (K0 / J1a / J1b).** Pozri `NAVRH_klb_ramena_v6_N4.md`.
+
 Pôvodný návrh v1 so servom v ruke je zamietnutý (`NAVRH_ruky_v1_zamietnute.md`).
 
 > **Medzistav 26. 11. 2026: v2b – len bežné diely, žiadna práca s kovom.**
